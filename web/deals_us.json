@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-28T22:15:38+00:00",
+  "generated_at": "2026-11-28T22:30:38+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0HG288YWV",
+      "title": "Ninja DualBrew Prestige Espresso & Coffee Maker (CFN801)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 199.99,
+      "price_old": 299.99,
+      "currency": "USD",
+      "discount_pct": 33.3,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/8/6/7/1/9/450x450/22668249.thumb",
+      "url": "https://amazon.com/dp/B0HG288YWV/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20429871",
+      "published_at": "2026-11-28T22:30:38+00:00",
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
+    },
     {
       "asin": "B07RWNRJ32",
       "title": "3-Quart Rachael Ray Create Delicious Nonstick Saute Pan (Teal Shimmer)",
@@ -14,11 +36,11 @@
       "price_old": 39.99,
       "currency": "USD",
       "discount_pct": 51.0,
-      "rating": null,
+      "rating": 4.6,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22665705.thumb",
+      "image": "https://m.media-amazon.com/images/I/81hnl7dO88L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B07RWNRJ32/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20428428",
@@ -36,11 +58,11 @@
       "price_old": 129.99,
       "currency": "USD",
       "discount_pct": 31.5,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": "0DSCDC9Y",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22665321.thumb",
+      "image": "https://m.media-amazon.com/images/I/81LzjTDsnlL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0C27CF6JC/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20428305",
@@ -397,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20420787",
       "published_at": "2026-11-28T20:30:43+00:00",
-      "revalidated_at": "2026-11-28T20:30:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B09BDL522H",
@@ -419,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20429658",
       "published_at": "2026-11-28T20:30:43+00:00",
-      "revalidated_at": "2026-11-28T20:30:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0D436JMZT",
@@ -727,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20428707",
       "published_at": "2026-11-28T18:30:43+00:00",
-      "revalidated_at": "2026-11-28T20:30:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0B6WRLJ4S",
@@ -749,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20428758",
       "published_at": "2026-11-28T18:30:43+00:00",
-      "revalidated_at": "2026-11-28T20:30:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0H8SZ945Y",
@@ -771,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20428824",
       "published_at": "2026-11-28T18:15:43+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0H7587TMF",
@@ -1211,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20427879",
       "published_at": "2026-11-28T16:15:53+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0DDTSXJDV",
@@ -1233,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20427837",
       "published_at": "2026-11-28T16:15:53+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0B6GHW1SX",
@@ -1255,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20425692",
       "published_at": "2026-11-28T16:15:53+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B01N05APQY",
@@ -1277,7 +1299,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20426283",
       "published_at": "2026-11-28T16:15:53+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B004KEHHNK",
@@ -1739,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20426376",
       "published_at": "2026-11-28T14:00:49+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0CH45852J",
@@ -1805,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20425758",
       "published_at": "2026-11-28T13:45:54+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0HQ4D7WZF",
@@ -2113,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20426385",
       "published_at": "2026-11-28T12:00:54+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0HK6658R8",
@@ -2421,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20424450",
       "published_at": "2026-11-28T09:45:47+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B07BY3HJPT",
@@ -2465,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20425821",
       "published_at": "2026-11-28T09:30:48+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
+      "revalidated_at": "2026-11-28T22:30:38+00:00"
     },
     {
       "asin": "B0HKL4CT1J",
@@ -2620,28 +2642,6 @@
       "deal_key": "sd:20408322",
       "published_at": "2026-11-28T07:45:46+00:00",
       "revalidated_at": "2026-11-28T20:30:43+00:00"
-    },
-    {
-      "asin": "B0BNDN87NX",
-      "title": "[Prime] 14-Count Muchcute Black Micro Fineliner Drawing Pen Set w/ 0.15mm–3.0mm & Brush Tips",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 0.61,
-      "price_old": 8.49,
-      "currency": "USD",
-      "discount_pct": 92.8,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/814bPnGX7ZL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0BNDN87NX/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20424963",
-      "published_at": "2026-11-28T07:31:03+00:00",
-      "revalidated_at": "2026-11-28T20:15:43+00:00"
     }
   ]
 }
