@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T00:15:42+00:00",
+  "generated_at": "2026-11-29T00:30:25+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
     {
       "asin": "B079FXP68X",
@@ -177,7 +177,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20429871",
       "published_at": "2026-11-28T22:30:38+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B07RWNRJ32",
@@ -551,7 +551,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20420787",
       "published_at": "2026-11-28T20:30:43+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B09BDL522H",
@@ -573,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20429658",
       "published_at": "2026-11-28T20:30:43+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0D436JMZT",
@@ -862,28 +862,6 @@
       "revalidated_at": "2026-11-28T23:15:47+00:00"
     },
     {
-      "asin": "B0CP6CP872",
-      "title": "OXO Good Grips Silicone Reusable Bag – Stand-Up Snack (12 oz) – Lagoon at Amazon",
-      "title_es": "Bolsa reutilizable de silicona OXO Good Grips – Snack (12 oz) – Lagoon",
-      "headline": null,
-      "post": "La bolsa reutilizable de silicona OXO Good Grips es ideal para almacenar snacks y alimentos de forma ecológica. Su diseño Stand-Up de 12 oz en color Lagoon la hace práctica y atractiva para el uso diario.",
-      "post_en": "The OXO Good Grips reusable silicone bag is ideal for storing snacks and food in an eco-friendly way. Its 12 oz Stand-Up design in Lagoon color makes it practical and attractive for daily use.",
-      "price_new": 7.5,
-      "price_old": 14.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.5,
-      "condition": null,
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/71bogde9CdL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CP6CP872/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20428707",
-      "published_at": "2026-11-28T18:30:43+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
-    },
-    {
       "asin": "B0B6WRLJ4S",
       "title": "42mm Citizen Men's Chronograph Stainless Steel Bracelet Watch (3 Color Dials) at Amazon",
       "title_es": "Reloj cronógrafo Citizen de hombre, 42mm, con correa de acero inoxidable (3 colores de esfera)",
@@ -903,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20428758",
       "published_at": "2026-11-28T18:30:43+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0H8SZ945Y",
@@ -925,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20428824",
       "published_at": "2026-11-28T18:15:43+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0H7587TMF",
@@ -952,10 +930,10 @@
     {
       "asin": "B0F5BSVSVB",
       "title": "toothbrush Philips Sonicare 9900 Prestige 5 Brush Head",
-      "title_es": null,
+      "title_es": "Cepillo de dientes Philips Sonicare 9900 Prestige con 5 cabezales",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este cepillo eléctrico de alta gama Philips Sonicare 9900 Prestige ofrece una limpieza dental superior con sus 5 cabezales. Ideal para quienes buscan tecnología avanzada y un cuidado bucal exhaustivo en casa. ✨",
+      "post_en": "This high-end Philips Sonicare 9900 Prestige electric toothbrush offers superior dental cleaning with its 5 brush heads. Perfect for those seeking advanced technology and comprehensive oral care at home. ✨",
       "price_new": 230.0,
       "price_old": 429.99,
       "currency": "USD",
@@ -974,10 +952,10 @@
     {
       "asin": "B094Q1GJSD",
       "title": "Razer DeathAdder Essential Gaming Mouse: 6400 DPI Optical Sensor - Mercury White",
-      "title_es": null,
+      "title_es": "Ratón Gaming Razer DeathAdder Essential: Sensor Óptico 6400 DPI - Mercury White",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "El Razer DeathAdder Essential es un ratón gaming con sensor óptico de 6400 DPI, diseñado para precisión y respuesta. Es perfecto para jugadores que buscan fiabilidad y un rendimiento sólido en sus partidas.",
+      "post_en": "The Razer DeathAdder Essential is a gaming mouse featuring a 6400 DPI optical sensor, engineered for precision and responsiveness. It's perfect for gamers seeking reliability and solid performance in their matches.",
       "price_new": 13.79,
       "price_old": 29.99,
       "currency": "USD",
@@ -996,10 +974,10 @@
     {
       "asin": "B0GHXQTLMR",
       "title": "DREAME Aero Wet Dry Self-Cleaning Cordless Vacuum & Mop w/ 25kPa Suction at Amazon",
-      "title_es": null,
+      "title_es": "Aspiradora y fregona sin cable DREAME Aero Wet Dry con autolimpieza y 25kPa",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "La DREAME Aero es una aspiradora y fregona sin cable que limpia en húmedo y seco, con función de autolimpieza y una potente succión de 25kPa. Es ideal para mantener tu hogar impecable con un solo dispositivo.",
+      "post_en": "The DREAME Aero is a cordless wet and dry vacuum and mop with self-cleaning function and powerful 25kPa suction. It's ideal for keeping your home spotless with a single device.",
       "price_new": 159.99,
       "price_old": 299.99,
       "currency": "USD",
@@ -1018,10 +996,10 @@
     {
       "asin": "B0GGHVZCZF",
       "title": "Phomemo D420D 4x6 Bluetooth Thermal Shipping Label Printer",
-      "title_es": null,
+      "title_es": "Impresora térmica Bluetooth Phomemo D420D 4x6 para etiquetas de envío",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta impresora térmica Phomemo D420D permite imprimir etiquetas de envío de 4x6 pulgadas de forma inalámbrica vía Bluetooth. Es una solución eficiente para pequeños negocios o usuarios que envían paquetes con frecuencia.",
+      "post_en": "This Phomemo D420D thermal printer allows you to print 4x6 inch shipping labels wirelessly via Bluetooth. It's an efficient solution for small businesses or users who frequently ship packages.",
       "price_new": 69.99,
       "price_old": 199.99,
       "currency": "USD",
@@ -1040,10 +1018,10 @@
     {
       "asin": "B0BGN6M9TM",
       "title": "Amerock Emerge Double Prong Matte Black Wall-Mounted Hook",
-      "title_es": null,
+      "title_es": "Gancho de pared doble Amerock Emerge Matte Black",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "El gancho de pared doble Amerock Emerge en negro mate es un accesorio robusto y elegante para organizar tu espacio. Ideal para colgar abrigos, toallas o bolsos en cualquier habitación de tu hogar.",
+      "post_en": "The Amerock Emerge Double Prong Matte Black Wall-Mounted Hook is a robust and stylish accessory to organize your space. Ideal for hanging coats, towels, or bags in any room of your home.",
       "price_new": 3.94,
       "price_old": 8.0,
       "currency": "USD",
@@ -1062,10 +1040,10 @@
     {
       "asin": "B0G8JCH5MD",
       "title": "SHOKZ OpenDots ONE Open-Ear Clip-On Bluetooth Earbuds, Red, Dolby Audio at Amazon",
-      "title_es": null,
+      "title_es": "Auriculares Bluetooth SHOKZ OpenDots ONE de clip, abiertos, rojos, con Dolby Audio",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Los SHOKZ OpenDots ONE son auriculares Bluetooth de clip con diseño de oído abierto y sonido Dolby Audio, perfectos para escuchar música manteniendo la conciencia del entorno. Son ideales para deportistas o para quienes buscan comodidad y seguridad al aire libre. 🎧",
+      "post_en": "The SHOKZ OpenDots ONE are clip-on Bluetooth earbuds with an open-ear design and Dolby Audio sound, perfect for listening to music while staying aware of your surroundings. They are ideal for athletes or anyone seeking comfort and safety outdoors. 🎧",
       "price_new": 99.97,
       "price_old": 199.95,
       "currency": "USD",
@@ -1084,10 +1062,10 @@
     {
       "asin": "B07D22CYQX",
       "title": "Men's Stainless Steel Nail Cross Pendant Necklace w/ 24\" Chain from",
-      "title_es": null,
+      "title_es": "Collar con colgante de cruz de clavos de acero inoxidable para hombre, con cadena de 24\"",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este collar para hombre presenta un colgante de cruz de clavos en acero inoxidable, acompañado de una cadena de 24 pulgadas. Es un accesorio discreto y significativo para añadir un toque personal a tu estilo.",
+      "post_en": "This men's necklace features a stainless steel nail cross pendant, accompanied by a 24-inch chain. It's a discreet and meaningful accessory to add a personal touch to your style.",
       "price_new": 4.94,
       "price_old": 35.0,
       "currency": "USD",
@@ -1106,10 +1084,10 @@
     {
       "asin": "B07YFF9GKP",
       "title": "Powerbuilt 23-Pc Master A/C Clutch Removal & Installation Tool Kit - 647756 at Amazon",
-      "title_es": null,
+      "title_es": "Kit de herramientas Powerbuilt 23 piezas para extracción e instalación de embragues de A/C - 647756",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "El kit Powerbuilt 647756 es un conjunto de 23 herramientas diseñado para la extracción e instalación de embragues de compresores de aire acondicionado. Es una solución completa para mecánicos y entusiastas del bricolaje automotriz.",
+      "post_en": "The Powerbuilt 647756 kit is a 23-piece tool set designed for removing and installing A/C compressor clutches. It's a comprehensive solution for mechanics and DIY automotive enthusiasts.",
       "price_new": 68.31,
       "price_old": 105.77,
       "currency": "USD",
@@ -1128,10 +1106,10 @@
     {
       "asin": "B0FMYWMB4X",
       "title": "215 Pcs LEGO Star Wars SMART Play: Luke’s Landspeeder (75420)",
-      "title_es": null,
+      "title_es": "LEGO Star Wars SMART Play: Landspeeder de Luke (75420) de 215 piezas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Construye el icónico Landspeeder de Luke Skywalker con este set LEGO Star Wars (75420) de 215 piezas, que incluye elementos SMART Play. Es perfecto para fans de Star Wars y constructores de LEGO de todas las edades.",
+      "post_en": "Build Luke Skywalker's iconic Landspeeder with this 215-piece LEGO Star Wars set (75420), featuring SMART Play elements. It's perfect for Star Wars fans and LEGO builders of all ages.",
       "price_new": 22.74,
       "price_old": 35.0,
       "currency": "USD",
@@ -1150,10 +1128,10 @@
     {
       "asin": "B00LUKGEVS",
       "title": "Calvin & Hobbes: Attack of the Deranged Mutant Killer Monster Snow Goons (Kindle eBook)",
-      "title_es": null,
+      "title_es": "Calvin & Hobbes: Attack of the Deranged Mutant Killer Monster Snow Goons (eBook Kindle)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Disfruta de las divertidas y creativas aventuras de Calvin y Hobbes en este eBook Kindle, \"Attack of the Deranged Mutant Killer Monster Snow Goons\". Ideal para lectores que buscan humor clásico y nostalgia en formato digital. 📚",
+      "post_en": "Enjoy the funny and creative adventures of Calvin and Hobbes in this Kindle eBook, \"Attack of the Deranged Mutant Killer Monster Snow Goons\". Ideal for readers seeking classic humor and nostalgia in digital format. 📚",
       "price_new": 1.99,
       "price_old": 9.99,
       "currency": "USD",
@@ -1172,10 +1150,10 @@
     {
       "asin": "B074VLKTGY",
       "title": "Samsonite Centric Hardside Expandable Luggage with Spinner Wheels, Blue Slate, Checked-Large 28-Inch at Amazon",
-      "title_es": null,
+      "title_es": "Maleta Samsonite Centric Hardside Expandible con Ruedas Spinner, Azul Pizarra, Grande 28 pulgadas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta maleta Samsonite Centric de 28 pulgadas ofrece un diseño rígido y expandible, ideal para viajes largos. Sus ruedas spinner facilitan el transporte, perfecta para viajeros que buscan durabilidad y comodidad. ✈️",
+      "post_en": "This 28-inch Samsonite Centric suitcase features a hard-sided and expandable design, ideal for long trips. Its spinner wheels ensure effortless mobility, perfect for travelers seeking durability and convenience. ✈️",
       "price_new": 94.38,
       "price_old": 249.99,
       "currency": "USD",
@@ -1194,10 +1172,10 @@
     {
       "asin": "B0F7X4QB5Z",
       "title": "6-Pack Solar Christmas String Lights, 234FT 600 LED (Multicolor)",
-      "title_es": null,
+      "title_es": "Pack de 6 Guirnaldas Solares de Luces de Navidad, 234FT 600 LED (Multicolor)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Ilumina tu hogar con este pack de 6 guirnaldas solares de luces de Navidad, con 600 LED multicolor y 234 pies de longitud. Son perfectas para decorar exteriores sin necesidad de enchufes, creando un ambiente festivo. ✨",
+      "post_en": "Brighten your home with this 6-pack of solar Christmas string lights, featuring 600 multicolor LEDs and 234 feet in length. They are perfect for outdoor decoration without outlets, creating a festive atmosphere. ✨",
       "price_new": 19.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1216,10 +1194,10 @@
     {
       "asin": "B0FRL54NB9",
       "title": "adidas PHNM 28L School Backpack w/ 16-In. Laptop Sleeve (Off White/Black)",
-      "title_es": null,
+      "title_es": "Mochila Escolar adidas PHNM 28L con Compartimento para Portátil de 16 pulgadas (Blanco Roto/Negro)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "La mochila adidas PHNM de 28L es ideal para estudiantes, con un compartimento acolchado para portátiles de hasta 16 pulgadas. Su diseño en blanco roto y negro la hace práctica y estilosa para el día a día.",
+      "post_en": "The adidas PHNM 28L backpack is ideal for students, featuring a padded sleeve for laptops up to 16 inches. Its off-white and black design makes it practical and stylish for daily use.",
       "price_new": 22.67,
       "price_old": 35.0,
       "currency": "USD",
@@ -1238,10 +1216,10 @@
     {
       "asin": "B0GV2J2R33",
       "title": "BAGSMART Women's Puffer Crossbody Bag w/ RFID Blocking Card Slots (Various Colors) from",
-      "title_es": null,
+      "title_es": "Bandolera BAGSMART Puffer para Mujer con Ranuras RFID (Varios Colores)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta bandolera BAGSMART Puffer combina estilo y seguridad con su diseño acolchado y ranuras para tarjetas con bloqueo RFID. Es un accesorio versátil para llevar tus esenciales protegidos con un toque moderno.",
+      "post_en": "This BAGSMART Puffer crossbody bag combines style and security with its padded design and RFID blocking card slots. It's a versatile accessory to carry your essentials protected with a modern touch.",
       "price_new": 12.82,
       "price_old": 35.0,
       "currency": "USD",
@@ -1260,10 +1238,10 @@
     {
       "asin": "B00OYKFV1K",
       "title": "Viking 3-Ply Stainless Steel Roasting Pan with Non Stick Rack, 16 x 13 Inch at Amazon",
-      "title_es": null,
+      "title_es": "Fuente para Asar Viking 3-Ply de Acero Inoxidable con Rejilla Antiadherente, 16 x 13 pulgadas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "La fuente para asar Viking 3-Ply de acero inoxidable de 16x13 pulgadas incluye una rejilla antiadherente, perfecta para preparar carnes y aves. Su construcción de triple capa asegura una cocción uniforme, ideal para cocineros caseros exigentes. 👨‍🍳",
+      "post_en": "The Viking 3-Ply stainless steel roasting pan, 16x13 inches, includes a non-stick rack, perfect for preparing meats and poultry. Its triple-ply construction ensures even cooking, ideal for demanding home cooks. 👨‍🍳",
       "price_new": 109.99,
       "price_old": 279.99,
       "currency": "USD",
@@ -1282,10 +1260,10 @@
     {
       "asin": "B0000CF35N",
       "title": "AC/DC: The Razors Edge (Vinyl w/ AutoRip MP3) at Amazon",
-      "title_es": null,
+      "title_es": "AC/DC: The Razors Edge (Vinilo con AutoRip MP3)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Revive el clásico de AC/DC, \"The Razors Edge\", en formato vinilo, que además incluye la descarga digital MP3 con AutoRip. Es una pieza imprescindible para coleccionistas y fans de la banda que aprecian la calidad del sonido analógico. 🎸",
+      "post_en": "Relive the AC/DC classic, \"The Razors Edge,\" on vinyl, which also includes the AutoRip MP3 digital download. It's an essential item for collectors and fans of the band who appreciate analog sound quality. 🎸",
       "price_new": 15.66,
       "price_old": 25.98,
       "currency": "USD",
@@ -1304,10 +1282,10 @@
     {
       "asin": "B0FL76HLMP",
       "title": "UGREEN AX1800 WiFi Adapter for Desktop PC, Only Compatible with Windows 10/11 at Amazon",
-      "title_es": null,
+      "title_es": "Adaptador WiFi UGREEN AX1800 para PC de Escritorio, Solo Compatible con Windows 10/11",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "El adaptador WiFi UGREEN AX1800 mejora la conectividad de tu PC de escritorio, ofreciendo velocidades rápidas y estables. Es compatible exclusivamente con Windows 10/11, ideal para usuarios que buscan una actualización de red.",
+      "post_en": "The UGREEN AX1800 WiFi adapter enhances your desktop PC's connectivity, offering fast and stable speeds. It is exclusively compatible with Windows 10/11, ideal for users seeking a network upgrade.",
       "price_new": 16.99,
       "price_old": 25.99,
       "currency": "USD",
@@ -1326,10 +1304,10 @@
     {
       "asin": "B08P4QMDT8",
       "title": "$10 AMZ Kids Portable Charger, for Fire Kids & Kids Pro Tablets",
-      "title_es": null,
+      "title_es": "Cargador Portátil AMZ Kids de $10, para Tablets Fire Kids y Kids Pro",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este cargador portátil AMZ Kids es perfecto para mantener las tablets Fire Kids y Kids Pro siempre con batería. Su diseño robusto y seguro está pensado para los más pequeños, garantizando que nunca se queden sin energía.",
+      "post_en": "This AMZ Kids portable charger is perfect for keeping Fire Kids and Kids Pro tablets powered up. Its robust and safe design is made for children, ensuring they never run out of battery.",
       "price_new": 10.0,
       "price_old": 60.0,
       "currency": "USD",
@@ -1343,15 +1321,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20427879",
       "published_at": "2026-11-28T16:15:53+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0DDTSXJDV",
       "title": "eufy Security Video Doorbell E340 2K FHD Dual Camera w/ Rechargeable Battery & 8GB Local Storage",
-      "title_es": null,
+      "title_es": "Videoportero eufy Security E340 2K FHD con Doble Cámara, Batería Recargable y 8GB Almacenamiento Local",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "El videoportero eufy Security E340 ofrece seguridad avanzada con doble cámara 2K FHD y batería recargable. Incluye 8GB de almacenamiento local, ideal para quienes buscan monitorear su entrada con alta calidad y sin suscripciones. 🔔",
+      "post_en": "The eufy Security Video Doorbell E340 provides advanced security with a 2K FHD dual camera and a rechargeable battery. It includes 8GB of local storage, ideal for those looking to monitor their entrance with high quality and no subscriptions. 🔔",
       "price_new": 108.99,
       "price_old": 199.99,
       "currency": "USD",
@@ -1365,15 +1343,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20427837",
       "published_at": "2026-11-28T16:15:53+00:00",
-      "revalidated_at": "2026-11-28T22:30:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0B6GHW1SX",
       "title": "Sennheiser MOMENTUM 4 Wireless Over-Ear Headphones w/ ANC & 60-Hr Battery (Black)",
-      "title_es": null,
+      "title_es": "Auriculares Inalámbricos Sennheiser MOMENTUM 4 Over-Ear con ANC y 60h de Batería (Negro)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Los auriculares Sennheiser MOMENTUM 4 Wireless ofrecen una experiencia de audio premium con cancelación activa de ruido y hasta 60 horas de batería. Son perfectos para audiófilos y usuarios que buscan comodidad y sonido inmersivo durante todo el día. 🎧",
+      "post_en": "The Sennheiser MOMENTUM 4 Wireless headphones offer a premium audio experience with active noise cancellation and up to 60 hours of battery life. They are perfect for audiophiles and users seeking comfort and immersive sound all day long. 🎧",
       "price_new": 173.84,
       "price_old": 299.99,
       "currency": "USD",
@@ -1392,10 +1370,10 @@
     {
       "asin": "B01N05APQY",
       "title": "Nespresso Vertuo Capsules, Variety Pack, MELOZIO, ODACIO, STORMIO - 30 Count for",
-      "title_es": null,
+      "title_es": "Cápsulas Nespresso Vertuo, Pack Variado MELOZIO, ODACIO, STORMIO - 30 unidades",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Disfruta de una selección de cafés Nespresso Vertuo con este pack variado de 30 cápsulas. Incluye los sabores MELOZIO, ODACIO y STORMIO para diferentes momentos del día.",
+      "post_en": "Enjoy a selection of Nespresso Vertuo coffees with this 30-count variety pack. It includes MELOZIO, ODACIO, and STORMIO flavors for different moments of the day.",
       "price_new": 35.7,
       "price_old": 57.0,
       "currency": "USD",
@@ -1414,10 +1392,10 @@
     {
       "asin": "B004KEHHNK",
       "title": "Powerbuilt 1/2-Inch Drive Beam Torque Wrench, 0–150 ft-lbs, High-Visibility Scale at Amazon",
-      "title_es": null,
+      "title_es": "Llave dinamométrica de viga Powerbuilt 1/2\", 0–150 ft-lbs, escala de alta visibilidad",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta llave dinamométrica de viga Powerbuilt de 1/2 pulgada ofrece mediciones precisas de 0 a 150 ft-lbs. Su escala de alta visibilidad facilita la lectura, ideal para trabajos mecánicos. 🛠️",
+      "post_en": "This Powerbuilt 1/2-Inch drive beam torque wrench provides precise measurements from 0 to 150 ft-lbs. Its high-visibility scale makes reading easy, perfect for mechanical tasks. 🛠️",
       "price_new": 28.47,
       "price_old": 59.99,
       "currency": "USD",
@@ -1436,10 +1414,10 @@
     {
       "asin": "B00BBQVL5U",
       "title": "Greenworks Push Electric Lawn Mower Kit, 40V, 16-Inch | Includes a 4Ah battery & charger, single handle height adjust, cuts up to 1/3 acre, (2-In-1) mulching & bagging",
-      "title_es": null,
+      "title_es": "Cortacésped eléctrico Greenworks Push, 40V, 16 pulgadas con batería y cargador",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Mantén tu jardín impecable con este cortacésped eléctrico Greenworks de 40V y 16 pulgadas. Incluye batería de 4Ah y cargador, ofreciendo funciones de mulching y ensacado para un cuidado completo.",
+      "post_en": "Keep your lawn pristine with this Greenworks 40V 16-inch electric push lawn mower. It includes a 4Ah battery and charger, offering mulching and bagging functions for complete lawn care.",
       "price_new": 218.0,
       "price_old": 349.99,
       "currency": "USD",
@@ -1458,10 +1436,10 @@
     {
       "asin": "B0F32DLZL5",
       "title": "5.5-Qt NZQXJXZ Enameled Cast Iron Dutch Oven & Bread Baking Set w/ Proofing Basket & Accessories (Red)",
-      "title_es": null,
+      "title_es": "Horno holandés de hierro fundido esmaltado NZQXJXZ de 5.5-Qt y set para hornear pan (Rojo)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este horno holandés de hierro fundido esmaltado NZQXJXZ de 5.5 cuartos es perfecto para cocinar y hornear pan. Viene con una cesta de fermentación y accesorios, ideal para amantes de la cocina casera.",
+      "post_en": "This 5.5-Qt NZQXJXZ enameled cast iron Dutch oven is perfect for cooking and baking bread. It comes with a proofing basket and accessories, ideal for home cooking enthusiasts.",
       "price_new": 44.6,
       "price_old": 79.95,
       "currency": "USD",
@@ -1480,10 +1458,10 @@
     {
       "asin": "B09WQKDKFG",
       "title": "DURATECH 20V 4-1/2\" Brushless Cordless Angle Grinder Kit w/ 4.0Ah Battery, Fast Charger & Caser",
-      "title_es": null,
+      "title_es": "Kit amoladora angular sin cable DURATECH 20V 4-1/2\" sin escobillas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Equípate con esta amoladora angular sin cable DURATECH de 20V y 4-1/2 pulgadas con motor sin escobillas. Incluye batería de 4.0Ah, cargador rápido y estuche, perfecta para trabajos de corte y desbaste.",
+      "post_en": "Get equipped with this DURATECH 20V 4-1/2\" brushless cordless angle grinder. It includes a 4.0Ah battery, fast charger, and case, perfect for cutting and grinding tasks.",
       "price_new": 40.0,
       "price_old": 119.99,
       "currency": "USD",
@@ -1502,10 +1480,10 @@
     {
       "asin": "B08J8GZXKZ",
       "title": "2-Pack KitchenAid Ribbed Soft Silicone Oven Mitts 7.5\"x13\" (Milkshake Tan)",
-      "title_es": null,
+      "title_es": "Pack de 2 manoplas de horno KitchenAid de silicona acanalada (Milkshake Tan)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Protege tus manos con este pack de dos manoplas de horno KitchenAid de silicona suave y acanalada. Su diseño ergonómico y material resistente al calor son ideales para manipular utensilios calientes en la cocina.",
+      "post_en": "Protect your hands with this 2-pack of KitchenAid ribbed soft silicone oven mitts. Their ergonomic design and heat-resistant material are ideal for handling hot cookware in the kitchen.",
       "price_new": 11.49,
       "price_old": 35.0,
       "currency": "USD",
@@ -1524,10 +1502,10 @@
     {
       "asin": "B00MVX3PME",
       "title": "Rachael Ray Cucina 12-Piece Nonstick Cookware Set, Gray/Blue Handles at Amazon",
-      "title_es": null,
+      "title_es": "Set de utensilios de cocina antiadherente Rachael Ray Cucina de 12 piezas, asas gris/azul",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Renueva tu cocina con este completo set de 12 piezas Rachael Ray Cucina con revestimiento antiadherente. Incluye una variedad de sartenes y ollas con asas en gris y azul, ideal para preparar tus recetas favoritas.",
+      "post_en": "Refresh your kitchen with this complete 12-piece Rachael Ray Cucina nonstick cookware set. It includes a variety of pans and pots with gray and blue handles, ideal for preparing your favorite recipes.",
       "price_new": 69.6,
       "price_old": 199.99,
       "currency": "USD",
@@ -1541,15 +1519,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20426940",
       "published_at": "2026-11-28T15:30:52+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0FY9BBRJS",
       "title": "Resident Evil Requiem Amazon Exclusive Edition (Xbox Series X) at Amazon",
-      "title_es": null,
+      "title_es": "Resident Evil Requiem Edición Exclusiva Amazon (Xbox Series X)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Sumérgete en el terror con Resident Evil Requiem, una edición exclusiva para Xbox Series X. Prepárate para una experiencia de juego inmersiva y llena de acción. 🎮",
+      "post_en": "Dive into terror with Resident Evil Requiem, an Amazon exclusive edition for Xbox Series X. Get ready for an immersive and action-packed gaming experience. 🎮",
       "price_new": 39.99,
       "price_old": 69.99,
       "currency": "USD",
@@ -1563,15 +1541,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20427510",
       "published_at": "2026-11-28T15:30:52+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B00UXI3PEM",
       "title": "Lindt LINDOR Assorted Chocolate Candy Truffles, 15.2 oz. Bag~$10.15 With S&S @ Amazon",
-      "title_es": null,
+      "title_es": "Bolsa de trufas de chocolate variadas Lindt LINDOR, 15.2 oz.",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Date un capricho o comparte la dulzura con esta bolsa de trufas de chocolate variadas Lindt LINDOR de 15.2 oz. Cada trufa ofrece una experiencia suave y deliciosa, ideal para cualquier momento.",
+      "post_en": "Treat yourself or share the sweetness with this 15.2 oz. bag of Lindt LINDOR assorted chocolate truffles. Each truffle offers a smooth and delicious experience, perfect for any moment.",
       "price_new": 10.15,
       "price_old": 59.0,
       "currency": "USD",
@@ -1590,10 +1568,10 @@
     {
       "asin": "B0GGNFZHXC",
       "title": "Styx Blades of Greed - PlayStation 5 at Amazon",
-      "title_es": null,
+      "title_es": "Styx Blades of Greed - PlayStation 5",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Adéntrate en el mundo de sigilo y fantasía con Styx Blades of Greed para PlayStation 5. Asume el papel de Styx en una aventura oscura llena de desafíos.",
+      "post_en": "Delve into the world of stealth and fantasy with Styx Blades of Greed for PlayStation 5. Take on the role of Styx in a dark adventure full of challenges.",
       "price_new": 23.74,
       "price_old": 49.99,
       "currency": "USD",
@@ -1893,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20402490",
       "published_at": "2026-11-28T13:45:54+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0H1H3JW2T",
@@ -1937,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20426532",
       "published_at": "2026-11-28T13:30:54+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0CSWS9RRT",
@@ -2311,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20398026",
       "published_at": "2026-11-28T11:45:49+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0D86SCPH3",
@@ -2355,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20424408",
       "published_at": "2026-11-28T11:30:46+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0HJRFC4DG",
@@ -2597,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20425764",
       "published_at": "2026-11-28T09:15:41+00:00",
-      "revalidated_at": "2026-11-28T22:15:38+00:00"
+      "revalidated_at": "2026-11-29T00:30:25+00:00"
     },
     {
       "asin": "B0000302YN",
