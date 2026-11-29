@@ -1,8 +1,140 @@
 {
-  "generated_at": "2026-11-29T17:30:43+00:00",
+  "generated_at": "2026-11-29T17:45:53+00:00",
   "market": "us",
-  "count": 118,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B009MGKQ0W",
+      "title": "$2.98 or less S&S Goody Ouchless Elastic Hair Ties - 50 Ct, Assorted Neutrals, 2MM Rubber Bands for Hair, Pain-Free Hair Accessories for Women & Men,",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 2.98,
+      "price_old": 57.0,
+      "currency": "USD",
+      "discount_pct": 94.8,
+      "rating": 4.5,
+      "condition": "sns",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/81Ud2xmyUSL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B009MGKQ0W/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20434665",
+      "published_at": "2026-11-29T17:45:53+00:00",
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
+    },
+    {
+      "asin": "B0H2CHKPDG",
+      "title": "200' Brightown RGB+IC+W Permanent Outdoor Lights Pro w/ 100 Modes & App/Remote Control",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 79.99,
+      "price_old": 349.99,
+      "currency": "USD",
+      "discount_pct": 77.1,
+      "rating": 4.4,
+      "condition": "code",
+      "code": "SXCTSJ67",
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81U+fyrPq+L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0H2CHKPDG/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20435043",
+      "published_at": "2026-11-29T17:45:53+00:00",
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
+    },
+    {
+      "asin": "B0DRW49G7P",
+      "title": "546-Piece LEGO Fortnite - Durrr Burger Restaurant (77076, 2025) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 32.49,
+      "price_old": 64.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22679637.thumb",
+      "url": "https://amazon.com/dp/B0DRW49G7P/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20435013",
+      "published_at": "2026-11-29T17:45:53+00:00",
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
+    },
+    {
+      "asin": "B003BIFMK6",
+      "title": "Dremel A679-02 Sharpening Attachment Kit at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 11.25,
+      "price_old": 19.97,
+      "currency": "USD",
+      "discount_pct": 43.7,
+      "rating": 4.5,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/61xSb2dYN9L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B003BIFMK6/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20434824",
+      "published_at": "2026-11-29T17:45:53+00:00",
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
+    },
+    {
+      "asin": "B0GXGW5XQH",
+      "title": "Carhartt Men's Paxton 1889 Graphic Hoodie (4 Colors) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 39.99,
+      "price_old": 66.99,
+      "currency": "USD",
+      "discount_pct": 40.3,
+      "rating": 4.7,
+      "condition": null,
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/716-EtIPgqL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GXGW5XQH/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20434800",
+      "published_at": "2026-11-29T17:45:53+00:00",
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
+    },
+    {
+      "asin": "B0DQL3TPZG",
+      "title": "DIGIERA 128GB CT100 microSDXC UHS-I Memory Card with Adapter",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.99,
+      "price_old": 31.99,
+      "currency": "USD",
+      "discount_pct": 37.5,
+      "rating": 4.5,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81B-mAhNwAL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DQL3TPZG/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20434689",
+      "published_at": "2026-11-29T17:45:53+00:00",
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
+    },
     {
       "asin": "B0FXGSDNL4",
       "title": "UGREEN Qi2.2 25W 2-in-1 Magnetic Wireless Charging Station at Amazon",
@@ -287,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20434095",
       "published_at": "2026-11-29T15:45:59+00:00",
-      "revalidated_at": "2026-11-29T15:45:59+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0G2T3BVS1",
@@ -309,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20434281",
       "published_at": "2026-11-29T15:45:59+00:00",
-      "revalidated_at": "2026-11-29T15:45:59+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B004LQ05SQ",
@@ -331,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20431392",
       "published_at": "2026-11-29T15:45:59+00:00",
-      "revalidated_at": "2026-11-29T15:45:59+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B08FN2KD3B",
@@ -353,7 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20432889",
       "published_at": "2026-11-29T15:45:59+00:00",
-      "revalidated_at": "2026-11-29T15:45:59+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0DN2PWKFM",
@@ -2135,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20388417",
       "published_at": "2026-11-29T03:15:50+00:00",
-      "revalidated_at": "2026-11-29T15:31:05+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0DT7JZB8W",
@@ -2157,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430399",
       "published_at": "2026-11-29T03:15:50+00:00",
-      "revalidated_at": "2026-11-29T15:31:05+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0D6X6CKBX",
@@ -2179,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20427810",
       "published_at": "2026-11-29T03:00:47+00:00",
-      "revalidated_at": "2026-11-29T15:31:05+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0DFVTP6NF",
@@ -2201,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430939",
       "published_at": "2026-11-29T03:00:47+00:00",
-      "revalidated_at": "2026-11-29T15:31:05+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0GGYZB137",
@@ -2487,7 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430249",
       "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T15:31:05+00:00"
+      "revalidated_at": "2026-11-29T17:45:53+00:00"
     },
     {
       "asin": "B0F7RXTN1Y",
@@ -2509,94 +2641,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20430516",
       "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T15:45:59+00:00"
-    },
-    {
-      "asin": "B0F2H6VKP8",
-      "title": "8Bitdo Ultimate 2 Bluetooth Controller for Switch/Switch 2 & Windows PC (White)",
-      "title_es": "Mando Bluetooth 8Bitdo Ultimate 2 para Switch/Switch 2 y PC con Windows (Blanco).",
-      "headline": null,
-      "post": "Mejora tu experiencia de juego con el controlador Bluetooth 8Bitdo Ultimate 2. Compatible con Nintendo Switch, Switch 2 y PC con Windows, ofrece precisión y comodidad.",
-      "post_en": "Enhance your gaming experience with the 8Bitdo Ultimate 2 Bluetooth Controller. Compatible with Nintendo Switch, Switch 2, and Windows PC, it offers precision and comfort.",
-      "price_new": 46.0,
-      "price_old": 70.0,
-      "currency": "USD",
-      "discount_pct": 34.3,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61U9nlF1bJL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F2H6VKP8/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20347269",
-      "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T16:00:38+00:00"
-    },
-    {
-      "asin": "B0CD7NT4Y9",
-      "title": "eufy Security E340 2K Video Doorbell w/ Night Vision",
-      "title_es": "Timbre con video eufy Security E340 2K con visión nocturna.",
-      "headline": null,
-      "post": "Mejora la seguridad de tu hogar con el timbre con video eufy Security E340 2K. Cuenta con visión nocturna avanzada para una vigilancia clara en cualquier momento.",
-      "post_en": "Enhance your home security with the eufy Security E340 2K Video Doorbell. It features advanced night vision for clear surveillance at any time.",
-      "price_new": 90.0,
-      "price_old": 169.99,
-      "currency": "USD",
-      "discount_pct": 47.1,
-      "rating": 4.1,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61Sfuf3fyEL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CD7NT4Y9/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20396121",
-      "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T16:00:38+00:00"
-    },
-    {
-      "asin": "B004GDQZZ6",
-      "title": "Bio Bidet Bliss BB1000 Elongated Electric Bidet Toilet Seat w/ Remote",
-      "title_es": "Asiento de inodoro bidé eléctrico alargado Bio Bidet Bliss BB1000 con control remoto.",
-      "headline": null,
-      "post": "Transforma tu baño con el asiento de inodoro bidé eléctrico Bio Bidet Bliss BB1000. Ofrece una limpieza higiénica y personalizada con control remoto para mayor comodidad.",
-      "post_en": "Transform your bathroom with the Bio Bidet Bliss BB1000 Elongated Electric Bidet Toilet Seat. It offers hygienic and personalized cleaning with a remote control for added convenience.",
-      "price_new": 244.7,
-      "price_old": 399.0,
-      "currency": "USD",
-      "discount_pct": 38.7,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61zM2vgwDbL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B004GDQZZ6/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20339589",
-      "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T16:00:38+00:00"
-    },
-    {
-      "asin": "B077PQHH86",
-      "title": "Dockers Men's Straight Fit Jean Cut All Seasons Tech Pants (Various Sizes)",
-      "title_es": "Pantalones Dockers para hombre de corte recto estilo jean con tecnología All Seasons",
-      "headline": null,
-      "post": "Estos pantalones Dockers ofrecen un corte recto estilo jean, diseñados con tecnología All Seasons para adaptarse a diferentes climas. Son ideales para hombres que buscan comodidad y versatilidad en su vestuario diario.",
-      "post_en": "These Dockers pants feature a straight jean-cut design, engineered with All Seasons Tech to adapt to various climates. They are ideal for men seeking comfort and versatility in their daily wardrobe.",
-      "price_new": 17.64,
-      "price_old": 80.0,
-      "currency": "USD",
-      "discount_pct": 78.0,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/61DvNeGFOeL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B077PQHH86/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20429931",
-      "published_at": "2026-11-29T01:01:00+00:00",
       "revalidated_at": "2026-11-29T15:45:59+00:00"
     }
   ]
