@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T15:45:59+00:00",
+  "generated_at": "2026-11-29T16:00:38+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
     {
       "asin": "B09MGC868K",
@@ -58,11 +58,11 @@
       "price_old": 39.99,
       "currency": "USD",
       "discount_pct": 48.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/8/6/7/1/9/450x450/22671933.thumb",
+      "image": "https://m.media-amazon.com/images/I/71eI5jqX4pL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B004LQ05SQ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20431392",
@@ -80,11 +80,11 @@
       "price_old": 239.99,
       "currency": "USD",
       "discount_pct": 37.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/9/8/1/5/7/1/1/450x450/22675458.thumb",
+      "image": "https://m.media-amazon.com/images/I/61LxAHwonqL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B08FN2KD3B/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20432889",
@@ -422,28 +422,6 @@
       "revalidated_at": "2026-11-29T14:15:54+00:00"
     },
     {
-      "asin": "B0BL6QFZ7X",
-      "title": "S&S Monster Rehab Peach Tea + Energy, Energy Drink, 15.5 Ounce | Energy Iced Tea, Pack of 15 for",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 9.01,
-      "price_old": 30.0,
-      "currency": "USD",
-      "discount_pct": 70.0,
-      "rating": 4.5,
-      "condition": "sns",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/61JkkrvP6OL._SL1200_.jpg",
-      "url": "https://amazon.com/dp/B0BL6QFZ7X/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20433876",
-      "published_at": "2026-11-29T14:00:37+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
-    },
-    {
       "asin": "B0FVNTHFVH",
       "title": "6.7-Oz Hydro Flask Micro Hydro Insulated Mini Water Bottle (Glimmer Pink)",
       "title_es": null,
@@ -463,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20433819",
       "published_at": "2026-11-29T14:00:37+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0GRK8MJ8R",
@@ -485,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20433126",
       "published_at": "2026-11-29T14:00:37+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0FQXHW8BV",
@@ -793,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20432742",
       "published_at": "2026-11-29T12:01:03+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B01F36JBDM",
@@ -815,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430603",
       "published_at": "2026-11-29T12:01:03+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0GMQ48M4D",
@@ -837,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430600",
       "published_at": "2026-11-29T12:01:03+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0DMV3BMGP",
@@ -991,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20433162",
       "published_at": "2026-11-29T10:10:07+00:00",
-      "revalidated_at": "2026-11-29T14:00:37+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0D3J7TNTJ",
@@ -1035,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20432160",
       "published_at": "2026-11-29T10:00:48+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0D5BHK437",
@@ -2223,29 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20428107",
       "published_at": "2026-11-29T01:31:00+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
-    },
-    {
-      "asin": "B0GRK5D3RW",
-      "title": "65\" LG OLED evo AI 4K C6 Series Smart TV (2026) + 10% Back w/ Prime Visa Card at Amazon",
-      "title_es": "Smart TV LG OLED evo AI 4K C6 Series de 65\" (2026)",
-      "headline": null,
-      "post": "Disfruta de una experiencia visual inmersiva con este Smart TV LG OLED evo AI 4K de 65 pulgadas, que ofrece colores vibrantes y negros puros. Es perfecto para aficionados al cine y gamers que buscan la máxima calidad de imagen en su salón.",
-      "post_en": "Enjoy an immersive visual experience with this 65-inch LG OLED evo AI 4K Smart TV, offering vibrant colors and pure blacks. It's perfect for movie buffs and gamers seeking the highest image quality in their living room.",
-      "price_new": 129.0,
-      "price_old": 757.0,
-      "currency": "USD",
-      "discount_pct": 83.0,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71yWq9hpvmL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GRK5D3RW/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20430639",
-      "published_at": "2026-11-29T01:31:00+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0H7QWPWGH",
@@ -2267,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430177",
       "published_at": "2026-11-29T01:31:00+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0F9487MZM",
@@ -2289,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430657",
       "published_at": "2026-11-29T01:31:00+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0GYDLM5TV",
@@ -2355,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20347269",
       "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B0CD7NT4Y9",
@@ -2377,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20396121",
       "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B004GDQZZ6",
@@ -2399,7 +2355,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20339589",
       "published_at": "2026-11-29T01:15:52+00:00",
-      "revalidated_at": "2026-11-29T13:45:36+00:00"
+      "revalidated_at": "2026-11-29T16:00:38+00:00"
     },
     {
       "asin": "B077PQHH86",
