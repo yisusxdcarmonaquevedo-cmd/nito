@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-11-29T09:45:31+00:00",
+  "generated_at": "2026-11-29T10:00:48+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B0D3J7TNTJ",
+      "title": "Apple iPad Pro: 11\", M4, 512GB, Wi-Fi 6E + 5G Cellular",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 112.0,
+      "price_old": 762.0,
+      "currency": "USD",
+      "discount_pct": 85.3,
+      "rating": 4.6,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/61I7xveZKhL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0D3J7TNTJ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20433036",
+      "published_at": "2026-11-29T10:00:48+00:00",
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
+    },
+    {
+      "asin": "B0FL2BZX2R",
+      "title": "[Prime] Ufree Men's Cordless Hair Clipper & Trimmer Set",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 28.49,
+      "price_old": 59.99,
+      "currency": "USD",
+      "discount_pct": 52.5,
+      "rating": 4.4,
+      "condition": "code",
+      "code": "1NSCFKX9",
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/71iL0cYl3EL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FL2BZX2R/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20432160",
+      "published_at": "2026-11-29T10:00:48+00:00",
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
+    },
     {
       "asin": "B0D5BHK437",
       "title": "Casotime Men's Leather Chronograph Watch (Various Colors)",
@@ -331,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20431356",
       "published_at": "2026-11-29T08:00:43+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0FQQ3B4G7",
@@ -353,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20431134",
       "published_at": "2026-11-29T08:00:43+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0F65ZBSXY",
@@ -586,11 +630,11 @@
       "price_old": 39.0,
       "currency": "USD",
       "discount_pct": 74.4,
-      "rating": null,
+      "rating": 4.2,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/4/0/4/3/1/7/8/450x450/22667451.thumb",
+      "image": "https://m.media-amazon.com/images/I/81UF1P5Y3XL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FZ2TYG5G/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20429553",
@@ -1145,7 +1189,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430690",
       "published_at": "2026-11-29T02:00:35+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0FJ2BW36N",
@@ -1673,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20422764",
       "published_at": "2026-11-29T00:15:42+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B07VWZWWRP",
@@ -1695,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430252",
       "published_at": "2026-11-29T00:15:42+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0F3NRQ991",
@@ -1739,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20424714",
       "published_at": "2026-11-28T23:46:10+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B078GX6FKR",
@@ -2069,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20429532",
       "published_at": "2026-11-28T21:15:43+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B01MZE341P",
@@ -2333,7 +2377,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20424975",
       "published_at": "2026-11-28T19:30:33+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B09NW9CP9H",
@@ -2355,7 +2399,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20424729",
       "published_at": "2026-11-28T19:15:36+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0HC7K69ZG",
@@ -2377,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20427018",
       "published_at": "2026-11-28T19:15:36+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B00008I8NN",
@@ -2399,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20426163",
       "published_at": "2026-11-28T19:01:25+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B00HZ6WFZA",
@@ -2421,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20423046",
       "published_at": "2026-11-28T19:01:25+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0CVRGCGWJ",
@@ -2443,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20390979",
       "published_at": "2026-11-28T19:01:25+00:00",
-      "revalidated_at": "2026-11-29T07:45:30+00:00"
+      "revalidated_at": "2026-11-29T10:00:48+00:00"
     },
     {
       "asin": "B0CSPHXJYM",
@@ -2596,28 +2640,6 @@
       "url": "https://amazon.com/dp/B094Q1GJSD/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20428176",
-      "published_at": "2026-11-28T17:30:53+00:00",
-      "revalidated_at": "2026-11-29T08:00:43+00:00"
-    },
-    {
-      "asin": "B0GHXQTLMR",
-      "title": "DREAME Aero Wet Dry Self-Cleaning Cordless Vacuum & Mop w/ 25kPa Suction at Amazon",
-      "title_es": "Aspiradora y fregona sin cable DREAME Aero Wet Dry con autolimpieza y 25kPa",
-      "headline": null,
-      "post": "La DREAME Aero es una aspiradora y fregona sin cable que limpia en húmedo y seco, con función de autolimpieza y una potente succión de 25kPa. Es ideal para mantener tu hogar impecable con un solo dispositivo.",
-      "post_en": "The DREAME Aero is a cordless wet and dry vacuum and mop with self-cleaning function and powerful 25kPa suction. It's ideal for keeping your home spotless with a single device.",
-      "price_new": 159.99,
-      "price_old": 299.99,
-      "currency": "USD",
-      "discount_pct": 46.7,
-      "rating": 4.6,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61vpkAPkPlL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GHXQTLMR/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20374878",
       "published_at": "2026-11-28T17:30:53+00:00",
       "revalidated_at": "2026-11-29T08:00:43+00:00"
     }
