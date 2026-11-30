@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-11-30T16:45:53+00:00",
+  "generated_at": "2026-11-30T17:01:31+00:00",
   "market": "us",
   "count": 119,
   "deals": [
+    {
+      "asin": "B0000CF3IA",
+      "title": "ZWILLING TWIN L Kitchen Shears",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 9.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 71.5,
+      "rating": 4.6,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71MORKIBwoL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0000CF3IA/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20429034",
+      "published_at": "2026-11-30T17:01:31+00:00",
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
+    },
+    {
+      "asin": "B0DHLH39JV",
+      "title": "1048-Piece LEGO Star Wars: The Mandalorian - Grogu with Hover Pram (75403, 2025) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 47.99,
+      "price_old": 99.99,
+      "currency": "USD",
+      "discount_pct": 52.0,
+      "rating": 4.9,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81NVZ37oONL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DHLH39JV/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20444931",
+      "published_at": "2026-11-30T17:01:31+00:00",
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
+    },
+    {
+      "asin": "B0DRW7PFQV",
+      "title": "682-Piece LEGO City: Construction - Bulldozer (60466, 2025) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 36.39,
+      "price_old": 64.99,
+      "currency": "USD",
+      "discount_pct": 44.0,
+      "rating": 4.8,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/81J17098rYL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DRW7PFQV/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20444427",
+      "published_at": "2026-11-30T17:01:31+00:00",
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
+    },
     {
       "asin": "B0C4YTB56H",
       "title": "Anker 67w 3-Port GaN USB Charger",
@@ -617,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20441127",
       "published_at": "2026-11-30T15:00:54+00:00",
-      "revalidated_at": "2026-11-30T15:00:54+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B0H98FHCYQ",
@@ -639,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20438589",
       "published_at": "2026-11-30T15:00:54+00:00",
-      "revalidated_at": "2026-11-30T15:00:54+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B0DXPBRK9N",
@@ -1409,7 +1475,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442282",
       "published_at": "2026-11-30T12:30:46+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B099BHDMPZ",
@@ -1431,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430372",
       "published_at": "2026-11-30T12:30:46+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B00KWRM78E",
@@ -1453,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20440677",
       "published_at": "2026-11-30T12:30:46+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B002S4DI2S",
@@ -1742,28 +1808,6 @@
       "revalidated_at": "2026-11-30T15:16:07+00:00"
     },
     {
-      "asin": "B09XWQ7X53",
-      "title": "1082-Piece LEGO Star Wars: Episode III - AT-TE Walker (75337, 2022) at Amazon",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 97.99,
-      "price_old": 139.99,
-      "currency": "USD",
-      "discount_pct": 30.0,
-      "rating": 4.8,
-      "condition": null,
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/81ne8tvOq7L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B09XWQ7X53/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20440479",
-      "published_at": "2026-11-30T08:45:41+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
-    },
-    {
       "asin": "B0D7FVQ1ZB",
       "title": "Apple EarPods Wired Ear Buds w/ Built-in Remote (Lightning) at Amazon",
       "title_es": null,
@@ -1893,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20435352",
       "published_at": "2026-11-30T06:45:37+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B0H94GYSDT",
@@ -1915,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20377290",
       "published_at": "2026-11-30T06:45:37+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B0GT1MMV7V",
@@ -2223,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20434251",
       "published_at": "2026-11-30T04:46:09+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B0D1CXL52G",
@@ -2245,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20438451",
       "published_at": "2026-11-30T04:46:09+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B07NXRRM1J",
@@ -2267,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20434290",
       "published_at": "2026-11-30T04:46:09+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B0FK1GFWP2",
@@ -2289,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20434548",
       "published_at": "2026-11-30T04:46:09+00:00",
-      "revalidated_at": "2026-11-30T14:45:45+00:00"
+      "revalidated_at": "2026-11-30T17:01:31+00:00"
     },
     {
       "asin": "B07L41PKC2",
@@ -2574,50 +2618,6 @@
       "url": "https://amazon.com/dp/B0DFM4WPXT/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20421390",
-      "published_at": "2026-11-30T04:00:58+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
-    },
-    {
-      "asin": "B0FS1YMTM8",
-      "title": "Turtle Beach PlayTrek Hard Shell Travel Case for Nintendo Switch 2 / Switch OLED (Stellar White, TBA-8202-15)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 17.49,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.8,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/813mvPmCWbL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FS1YMTM8/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20436816",
-      "published_at": "2026-11-30T04:00:58+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
-    },
-    {
-      "asin": "B0FFQCS68Z",
-      "title": "Lacoste Kids' Core Fleece Pullover Hoodie (Various Colors & Sizes)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 34.99,
-      "price_old": 70.0,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/71lD4HRWvYL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FFQCS68Z/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20437881",
       "published_at": "2026-11-30T04:00:58+00:00",
       "revalidated_at": "2026-11-30T16:15:46+00:00"
     }
