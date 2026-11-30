@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-11-30T18:30:54+00:00",
+  "generated_at": "2026-11-30T18:45:42+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0G5RRPGFF",
+      "title": "SAROS (PlayStation 5) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 29.99,
+      "price_old": 69.99,
+      "currency": "USD",
+      "discount_pct": 57.2,
+      "rating": 4.6,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81kJJcc+71L._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0G5RRPGFF/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20446614",
+      "published_at": "2026-11-30T18:45:42+00:00",
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
+    },
+    {
+      "asin": "B0CSGZGRM4",
+      "title": "3-Pack Dr Teal's Pink Himalayan Salt Body Scrub (Various Scents)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 10.5,
+      "price_old": 21.97,
+      "currency": "USD",
+      "discount_pct": 52.2,
+      "rating": 4.8,
+      "condition": "coupon",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/81nKq6HgtqL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CSGZGRM4/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20444046",
+      "published_at": "2026-11-30T18:45:42+00:00",
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
+    },
     {
       "asin": "B0HJ8KZ4T2",
       "title": "Amazon - Portable Power Bank, 10000mAh, 22.5W Fast Charging with Built-in USB-C Cable -",
@@ -14,11 +58,11 @@
       "price_old": 15.99,
       "currency": "USD",
       "discount_pct": 37.5,
-      "rating": null,
+      "rating": 4.8,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/8/9/8/9/5/2/450x450/22700301.thumb",
+      "image": "https://m.media-amazon.com/images/I/71p93YXNNGL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HJ8KZ4T2/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20443416",
@@ -80,11 +124,11 @@
       "price_old": 60.0,
       "currency": "USD",
       "discount_pct": 95.0,
-      "rating": null,
+      "rating": 4.8,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22698990.thumb",
+      "image": "https://m.media-amazon.com/images/I/813k7s4mikL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B084ZQJP8C/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20442855",
@@ -705,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443443",
       "published_at": "2026-11-30T16:30:42+00:00",
-      "revalidated_at": "2026-11-30T16:30:42+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B07V8MXJB1",
@@ -727,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20433063",
       "published_at": "2026-11-30T16:30:42+00:00",
-      "revalidated_at": "2026-11-30T16:30:42+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0DHLHBGSF",
@@ -793,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20444310",
       "published_at": "2026-11-30T16:15:46+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B00IZEUFIA",
@@ -815,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20444379",
       "published_at": "2026-11-30T16:15:46+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B06XBTVYT1",
@@ -837,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442591",
       "published_at": "2026-11-30T16:15:46+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0GHH3VVBB",
@@ -1409,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20439564",
       "published_at": "2026-11-30T14:30:49+00:00",
-      "revalidated_at": "2026-11-30T16:30:42+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0DCNKDS5B",
@@ -1431,7 +1475,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443194",
       "published_at": "2026-11-30T14:30:49+00:00",
-      "revalidated_at": "2026-11-30T16:30:42+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0GF84GW8D",
@@ -1453,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20441895",
       "published_at": "2026-11-30T14:30:49+00:00",
-      "revalidated_at": "2026-11-30T16:30:42+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0DHLHMK9V",
@@ -1475,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442189",
       "published_at": "2026-11-30T14:16:02+00:00",
-      "revalidated_at": "2026-11-30T16:30:42+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0GTWS2JNF",
@@ -1563,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443065",
       "published_at": "2026-11-30T14:01:00+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0CGYVLMRD",
@@ -1585,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20441802",
       "published_at": "2026-11-30T14:01:00+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0FMS779RQ",
@@ -1607,7 +1651,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442336",
       "published_at": "2026-11-30T14:01:00+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0F3C5JXP2",
@@ -2157,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442141",
       "published_at": "2026-11-30T12:00:50+00:00",
-      "revalidated_at": "2026-11-30T16:15:46+00:00"
+      "revalidated_at": "2026-11-30T18:45:42+00:00"
     },
     {
       "asin": "B0G36958CL",
@@ -2598,50 +2642,6 @@
       "deal_key": "sd:20439054",
       "published_at": "2026-11-30T06:15:59+00:00",
       "revalidated_at": "2026-11-30T16:30:42+00:00"
-    },
-    {
-      "asin": "B0CXQ6QP2B",
-      "title": "15-Ct 2.4-Oz CLIF Crunchy Peanut Butter Protein Energy Bars",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 9.95,
-      "price_old": 17.27,
-      "currency": "USD",
-      "discount_pct": 42.4,
-      "rating": 4.6,
-      "condition": "sns",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/81UauOrS8ML._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CXQ6QP2B/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20438664",
-      "published_at": "2026-11-30T05:45:42+00:00",
-      "revalidated_at": "2026-11-30T18:30:54+00:00"
-    },
-    {
-      "asin": "B0B8QRPWBK",
-      "title": "10' 240W Ainope USB-C to USB-C Fast Charging Cable w/ USB-A Adapter & 90 Deg Right Angle Connector (Grey)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 5.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 82.9,
-      "rating": 4.5,
-      "condition": "code",
-      "code": "X61W5B11",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71EQGBffL6L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0B8QRPWBK/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20439081",
-      "published_at": "2026-11-30T05:31:04+00:00",
-      "revalidated_at": "2026-11-30T18:15:50+00:00"
     }
   ]
 }
