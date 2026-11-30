@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-11-30T23:30:53+00:00",
+  "generated_at": "2026-11-30T23:45:47+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B0DKW2H52M",
+      "title": "Resident Evil 2 (PlayStation 5) -",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 12.99,
+      "price_old": 29.99,
+      "currency": "USD",
+      "discount_pct": 56.7,
+      "rating": 4.9,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81w7DlVxvDL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DKW2H52M/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20449449",
+      "published_at": "2026-11-30T23:45:47+00:00",
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
+    },
+    {
+      "asin": "B08C73KK4R",
+      "title": "niupipo Pickleball Paddle Set w/ Balls & Bag",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.87,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 43.2,
+      "rating": 4.7,
+      "condition": "code",
+      "code": "6GZXD5VU",
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/61jMt6ZrehL._AC_SL1280_.jpg",
+      "url": "https://amazon.com/dp/B08C73KK4R/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20418087",
+      "published_at": "2026-11-30T23:45:47+00:00",
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
+    },
     {
       "asin": "B01APTZQWW",
       "title": "OGX Quenching + Coconut Curl-Defining Shampoo 13 fl oz",
@@ -146,11 +190,11 @@
       "price_old": 59.99,
       "currency": "USD",
       "discount_pct": 37.0,
-      "rating": null,
+      "rating": 4.2,
       "condition": "prime",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/3/7/1/0/1/3/4/450x450/22705356.thumb",
+      "image": "https://m.media-amazon.com/images/I/71zyxz96tXL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0G38WVNS6/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20445393",
@@ -356,28 +400,6 @@
       "revalidated_at": "2026-11-30T23:30:53+00:00"
     },
     {
-      "asin": "B0G2T5PP7W",
-      "title": "761-Pc. LEGO Up-Scaled Santa Minifigure Building Set",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 35.99,
-      "price_old": 59.99,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 5.0,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71XAotKCBaL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G2T5PP7W/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20448537",
-      "published_at": "2026-11-30T21:45:44+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
-    },
-    {
       "asin": "B0CFCQS5VP",
       "title": "Skechers Men's Oak Canyon Consistent Winne Hands Free Slip-in Sneakers, Gyor, Size 11.5 Extra Wide",
       "title_es": null,
@@ -397,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20447493",
       "published_at": "2026-11-30T21:45:44+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B00027D0DU",
@@ -793,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20439159",
       "published_at": "2026-11-30T19:45:56+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0H3MGH1Z8",
@@ -815,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446746",
       "published_at": "2026-11-30T19:45:56+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B000QWDYQY",
@@ -1387,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442813",
       "published_at": "2026-11-30T17:31:05+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0H7YPF966",
@@ -1409,7 +1431,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442774",
       "published_at": "2026-11-30T17:31:05+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0F646BKHZ",
@@ -1431,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442732",
       "published_at": "2026-11-30T17:31:05+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0CPKS9YNK",
@@ -1519,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20413767",
       "published_at": "2026-11-30T17:15:59+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0GS1Y27ZS",
@@ -1541,29 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20445309",
       "published_at": "2026-11-30T17:15:59+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
-    },
-    {
-      "asin": "B0DCVX5QL5",
-      "title": "[Prime] 10-Pack decorUhome 8x10 Picture Frames (Black)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 12.74,
-      "price_old": 29.99,
-      "currency": "USD",
-      "discount_pct": 57.5,
-      "rating": null,
-      "condition": "coupon",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/5/5/9/8/9/2/7/450x450/22703931.thumb",
-      "url": "https://amazon.com/dp/B0DCVX5QL5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20444907",
-      "published_at": "2026-11-30T17:15:59+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0GF3F9BMY",
@@ -1585,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442351",
       "published_at": "2026-11-30T17:15:59+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B0000CF3IA",
@@ -2245,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443329",
       "published_at": "2026-11-30T15:00:54+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B08D7D47P2",
@@ -2267,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443062",
       "published_at": "2026-11-30T15:00:54+00:00",
-      "revalidated_at": "2026-11-30T21:45:44+00:00"
+      "revalidated_at": "2026-11-30T23:45:47+00:00"
     },
     {
       "asin": "B07BF2XW1H",
@@ -2596,50 +2596,6 @@
       "url": "https://amazon.com/dp/B00AINMFAC/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20442123",
-      "published_at": "2026-11-30T13:45:52+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
-    },
-    {
-      "asin": "B0G2T3J4M3",
-      "title": "747-Piece LEGO Marvel Super Heroes: The Fantastic Four: First Steps - The Fantastic Four H.E.R.B.I.E. (76339, 2026) at Amazon",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 44.99,
-      "price_old": 74.99,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 4.2,
-      "condition": null,
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/81HAKPvd7mL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G2T3J4M3/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20442822",
-      "published_at": "2026-11-30T13:45:52+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
-    },
-    {
-      "asin": "B0H1M4SH3K",
-      "title": "1-Kg Polymaker Panchroma Matte PLA Filament Refill (Various Colors)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 10.63,
-      "price_old": 17.99,
-      "currency": "USD",
-      "discount_pct": 40.9,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22698375.thumb",
-      "url": "https://amazon.com/dp/B0H1M4SH3K/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20442627",
       "published_at": "2026-11-30T13:45:52+00:00",
       "revalidated_at": "2026-11-30T22:56:37+00:00"
     }
