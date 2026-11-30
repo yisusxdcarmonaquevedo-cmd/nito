@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-11-30T05:00:41+00:00",
+  "generated_at": "2026-11-30T05:15:46+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B01EZV35QU",
+      "title": "$10.50 AMAZON Kasa Smart Light Switch, Single Pole, Need Neutral Wire, HS200 2.4GHz Wi-Fi, Works with Alexa & Google Home, UL",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 10.5,
+      "price_old": 57.0,
+      "currency": "USD",
+      "discount_pct": 81.6,
+      "rating": 4.6,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/611JGGx4DPL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B01EZV35QU/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20438796",
+      "published_at": "2026-11-30T05:15:46+00:00",
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
+    },
+    {
+      "asin": "B092LJQFM1",
+      "title": "Catstages 6.5\" Crunchy Pickle Kicker Catnip Cat Toy 2 for",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 2.17,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 93.8,
+      "rating": null,
+      "condition": "code",
+      "code": "3CA7C0E7",
+      "category": "Entretenimiento y Oficina",
+      "image": "https://slickdeals.net/attachment/6/3/5/4/7/1/450x450/22682526.thumb",
+      "url": "https://amazon.com/dp/B092LJQFM1/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20436468",
+      "published_at": "2026-11-30T05:15:46+00:00",
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
+    },
+    {
+      "asin": "B0FR6937TP",
+      "title": "$20 AMAZON FINAL FANTASY VII REMAKE INTERGRADE - Nintendo Switch 2 (Standard Edition)  Delivery end of 2026",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 20.0,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 66.7,
+      "rating": 4.5,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71NFLuRBUZL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FR6937TP/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20438817",
+      "published_at": "2026-11-30T05:15:46+00:00",
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
+    },
+    {
+      "asin": "B0002J1F76",
+      "title": "3-Count Frontline Plus Flea & Tick Spot Treatment for Cats & Kittens",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.06,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 45.5,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/22688373.thumb",
+      "url": "https://amazon.com/dp/B0002J1F76/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20438670",
+      "published_at": "2026-11-30T05:15:46+00:00",
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
+    },
+    {
+      "asin": "B0BWSLYK5H",
+      "title": "Vitamix Propel Series 510 48-Oz Blender",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 289.95,
+      "price_old": 499.95,
+      "currency": "USD",
+      "discount_pct": 42.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/22687491.thumb",
+      "url": "https://amazon.com/dp/B0BWSLYK5H/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20438295",
+      "published_at": "2026-11-30T05:15:46+00:00",
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
+    },
     {
       "asin": "B0F8W21BH6",
       "title": "Makes Women's Crossbody Purse (Various Colors) from",
@@ -14,11 +124,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 79.4,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/4/2/9/3/0/8/450x450/22678542.thumb",
+      "image": "https://m.media-amazon.com/images/I/81rqGYquURL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0F8W21BH6/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20434542",
@@ -925,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20437224",
       "published_at": "2026-11-30T02:46:15+00:00",
-      "revalidated_at": "2026-11-30T02:46:15+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0GR1XVNM7",
@@ -947,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20431812",
       "published_at": "2026-11-30T02:46:15+00:00",
-      "revalidated_at": "2026-11-30T02:46:15+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0DHDDBT1X",
@@ -969,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20437344",
       "published_at": "2026-11-30T02:46:15+00:00",
-      "revalidated_at": "2026-11-30T02:46:15+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0FFTP24P3",
@@ -1277,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20435946",
       "published_at": "2026-11-30T01:00:44+00:00",
-      "revalidated_at": "2026-11-30T03:00:35+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0H72CJD46",
@@ -1299,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20436369",
       "published_at": "2026-11-30T01:00:44+00:00",
-      "revalidated_at": "2026-11-30T03:00:35+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0FDVZS7M1",
@@ -1585,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20432862",
       "published_at": "2026-11-29T23:00:30+00:00",
-      "revalidated_at": "2026-11-30T03:00:35+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0CT2NQ7WG",
@@ -1783,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20435340",
       "published_at": "2026-11-29T21:00:54+00:00",
-      "revalidated_at": "2026-11-30T03:00:35+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B084WKXP77",
@@ -1805,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20432217",
       "published_at": "2026-11-29T20:45:48+00:00",
-      "revalidated_at": "2026-11-30T02:46:15+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0H2FJGHF6",
@@ -1827,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20431719",
       "published_at": "2026-11-29T20:45:48+00:00",
-      "revalidated_at": "2026-11-30T02:46:15+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B094Q1GJSD",
@@ -2179,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20412750",
       "published_at": "2026-11-29T18:44:50+00:00",
-      "revalidated_at": "2026-11-30T02:46:15+00:00"
+      "revalidated_at": "2026-11-30T05:15:46+00:00"
     },
     {
       "asin": "B0FSGGYHFL",
@@ -2531,94 +2641,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20433780",
       "published_at": "2026-11-29T17:00:53+00:00",
-      "revalidated_at": "2026-11-30T03:15:36+00:00"
-    },
-    {
-      "asin": "B0CNRJ5KVN",
-      "title": "Pixel Panda Water-Resistant Touchscreen Friendly Thermal Winter Gloves (Large)",
-      "title_es": "Guantes térmicos de invierno Pixel Panda resistentes al agua y compatibles con pantalla táctil (Grande)",
-      "headline": null,
-      "post": "Mantén tus manos cálidas y secas este invierno con estos guantes térmicos. Su diseño permite usar dispositivos táctiles sin quitártelos, ideales para el día a día.",
-      "post_en": "Keep your hands warm and dry this winter with these thermal gloves. Their design allows you to use touch devices without removing them, perfect for daily use.",
-      "price_new": 6.0,
-      "price_old": 12.99,
-      "currency": "USD",
-      "discount_pct": 53.8,
-      "rating": 4.3,
-      "condition": "code",
-      "code": "S5TDVDNN",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71Tjps649DL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CNRJ5KVN/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20406051",
-      "published_at": "2026-11-29T17:00:53+00:00",
-      "revalidated_at": "2026-11-30T03:30:57+00:00"
-    },
-    {
-      "asin": "B0DB84CQW6",
-      "title": "Thermal Grizzly 50x40 mm Phase-Change Thermal Pad",
-      "title_es": "Almohadilla térmica de cambio de fase Thermal Grizzly 50x40 mm",
-      "headline": null,
-      "post": "Optimiza la transferencia de calor de tu CPU o GPU con esta almohadilla térmica de cambio de fase. Ofrece un rendimiento superior y duradero para entusiastas del PC.",
-      "post_en": "Optimize your CPU or GPU's heat transfer with this phase-change thermal pad. It offers superior and long-lasting performance for PC enthusiasts.",
-      "price_new": 11.19,
-      "price_old": 57.0,
-      "currency": "USD",
-      "discount_pct": 80.4,
-      "rating": 4.6,
-      "condition": null,
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/712WWfbiYtL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DB84CQW6/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20434248",
-      "published_at": "2026-11-29T16:45:43+00:00",
-      "revalidated_at": "2026-11-30T03:00:35+00:00"
-    },
-    {
-      "asin": "B0HFXFZZSJ",
-      "title": "Finish Ultimate Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 90ct~$16.12 With S&S @ Amazon",
-      "title_es": "Cápsulas de detergente para lavavajillas Finish Ultimate Quantum, aroma fresco, 90 unidades",
-      "headline": null,
-      "post": "Consigue una limpieza impecable en tu lavavajillas con estas cápsulas Finish Ultimate Quantum. Su fórmula potente elimina la suciedad más incrustada y deja un aroma fresco.",
-      "post_en": "Achieve impeccable cleanliness in your dishwasher with these Finish Ultimate Quantum pods. Their powerful formula removes tough grime and leaves a fresh scent.",
-      "price_new": 16.12,
-      "price_old": 60.0,
-      "currency": "USD",
-      "discount_pct": 73.1,
-      "rating": 4.8,
-      "condition": "sns",
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/71k7FwrtdRL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HFXFZZSJ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20429469",
-      "published_at": "2026-11-29T16:45:43+00:00",
-      "revalidated_at": "2026-11-30T03:15:36+00:00"
-    },
-    {
-      "asin": "B0HSMVV5RP",
-      "title": "Tilswall Shark700 Brushless Cordless Paint Sprayer for DeWalt 20V (Tool Only)",
-      "title_es": "Pulverizador de pintura inalámbrico sin escobillas Tilswall Shark700 para DeWalt 20V (Solo herramienta)",
-      "headline": null,
-      "post": "Agiliza tus proyectos de pintura con este pulverizador inalámbrico Tilswall Shark700 compatible con baterías DeWalt 20V. Ideal para profesionales y aficionados al bricolaje que buscan eficiencia.",
-      "post_en": "Speed up your painting projects with this Tilswall Shark700 cordless sprayer compatible with DeWalt 20V batteries. Perfect for DIY enthusiasts and professionals seeking efficiency.",
-      "price_new": 44.99,
-      "price_old": 99.99,
-      "currency": "USD",
-      "discount_pct": 55.0,
-      "rating": 4.3,
-      "condition": "code",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/717HIswBEXL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HSMVV5RP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20394672",
-      "published_at": "2026-11-29T16:45:43+00:00",
       "revalidated_at": "2026-11-30T03:15:36+00:00"
     }
   ]
