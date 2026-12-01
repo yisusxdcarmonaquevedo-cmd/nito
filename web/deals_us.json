@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-01T21:30:58+00:00",
+  "generated_at": "2026-12-01T21:45:45+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0FFMRRFHS",
+      "title": "Neewer 3.8\" Clip-On LED Ring Light for Phones / Laptops at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 5.99,
+      "price_old": 15.99,
+      "currency": "USD",
+      "discount_pct": 62.5,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22729167.thumb",
+      "url": "https://amazon.com/dp/B0FFMRRFHS/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20455119",
+      "published_at": "2026-12-01T21:45:45+00:00",
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
+    },
     {
       "asin": "B0GTRRJXCY",
       "title": "85\" Samsung The Frame LS03HE QLED 4K 120Hz Smart TV (2026)",
@@ -102,11 +124,11 @@
       "price_old": 39.99,
       "currency": "USD",
       "discount_pct": 30.4,
-      "rating": null,
+      "rating": 4.7,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22727010.thumb",
+      "image": "https://m.media-amazon.com/images/I/715nVZZP8NL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FKVQ3PR3/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20454336",
@@ -243,7 +265,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456142",
       "published_at": "2026-12-01T19:45:48+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B08LMJYLPP",
@@ -265,7 +287,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455725",
       "published_at": "2026-12-01T19:45:48+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0GX6S6P5X",
@@ -574,28 +596,6 @@
       "deal_key": "sd:20454429",
       "published_at": "2026-12-01T18:00:53+00:00",
       "revalidated_at": "2026-12-01T20:00:50+00:00"
-    },
-    {
-      "asin": "B0D3VFJP1N",
-      "title": "Carrera Pull & Speed Mario Kart Mario 1:43 Scale Pull-Back Toy Car",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 5.84,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 83.3,
-      "rating": 4.2,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/61B8eVOnbHL._AC_SL1417_.jpg",
-      "url": "https://amazon.com/dp/B0D3VFJP1N/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20455194",
-      "published_at": "2026-12-01T17:45:43+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
     },
     {
       "asin": "B0H8SBLRHM",
@@ -1035,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20454036",
       "published_at": "2026-12-01T15:15:47+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B000IYTCG6",
@@ -1057,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452605",
       "published_at": "2026-12-01T15:15:47+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0CBNX6Q51",
@@ -1079,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453256",
       "published_at": "2026-12-01T15:00:56+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0GGHJJHJL",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453118",
       "published_at": "2026-12-01T13:30:51+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "1328948854",
@@ -1365,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453400",
       "published_at": "2026-12-01T13:30:51+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0HFWXFX52",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20427876",
       "published_at": "2026-12-01T13:15:56+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0FMYWPSL7",
@@ -1409,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452815",
       "published_at": "2026-12-01T13:15:56+00:00",
-      "revalidated_at": "2026-12-01T19:45:48+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0FYR759TB",
@@ -1453,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453304",
       "published_at": "2026-12-01T13:00:59+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0F68TSF1R",
@@ -1629,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20448294",
       "published_at": "2026-12-01T11:15:40+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B07GLCK8HN",
@@ -2399,7 +2399,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20445954",
       "published_at": "2026-12-01T02:46:18+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B07F1LRBCF",
@@ -2553,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20448759",
       "published_at": "2026-12-01T02:31:25+00:00",
-      "revalidated_at": "2026-12-01T19:30:55+00:00"
+      "revalidated_at": "2026-12-01T21:45:45+00:00"
     },
     {
       "asin": "B0D9WJVPXS",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B0CF56WHV4/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20448432",
-      "published_at": "2026-12-01T01:46:07+00:00",
-      "revalidated_at": "2026-12-01T20:31:15+00:00"
-    },
-    {
-      "asin": "B0GR6V2YDC",
-      "title": "27\" ASUS TUF Gaming VG27UQEL5A 4K 80Hz / 1080p 310Hz Dual-Mode Fast IPS Monitor",
-      "title_es": "Monitor ASUS TUF Gaming VG27UQEL5A de 27\" Dual-Mode Fast IPS",
-      "headline": null,
-      "post": "El monitor ASUS TUF Gaming VG27UQEL5A de 27 pulgadas ofrece un modo dual Fast IPS, con 4K a 80Hz o 1080p a 310Hz. Es ideal para gamers que buscan versatilidad y alto rendimiento visual.",
-      "post_en": "The 27-inch ASUS TUF Gaming VG27UQEL5A monitor features a Dual-Mode Fast IPS panel, offering 4K at 80Hz or 1080p at 310Hz. It's ideal for gamers seeking versatility and high visual performance.",
-      "price_new": 179.99,
-      "price_old": 299.0,
-      "currency": "USD",
-      "discount_pct": 39.8,
-      "rating": 4.2,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71XH8L-mZ0L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GR6V2YDC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20450079",
       "published_at": "2026-12-01T01:46:07+00:00",
       "revalidated_at": "2026-12-01T20:31:15+00:00"
     }
