@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-01T11:00:40+00:00",
+  "generated_at": "2026-12-01T11:15:40+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B09R93G8MS",
+      "title": "6-Pack 3.4-Oz Vaseline Intensive Care Hydra Replenish Hand Cream",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 1.54,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 95.6,
+      "rating": 4.8,
+      "condition": "coupon",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/81wJsUS1cCL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B09R93G8MS/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20448294",
+      "published_at": "2026-12-01T11:15:40+00:00",
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
+    },
     {
       "asin": "B07GLCK8HN",
       "title": "DEWALT Spring Assist Opening Pocket Knife w/ 3.19\" Blade at Amazon",
@@ -199,29 +221,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20423460",
       "published_at": "2026-12-01T09:15:38+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
-    },
-    {
-      "asin": "B0B5XJQ7Q8",
-      "title": "Women Swing Double Breast Pea Coat Autumn Lapel Dresses Outwear",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 42.95,
-      "price_old": 75.99,
-      "currency": "USD",
-      "discount_pct": 43.5,
-      "rating": 4.2,
-      "condition": null,
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/51M-b9lrSEL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0B5XJQ7Q8/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20450529",
-      "published_at": "2026-12-01T09:15:38+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B07ZLCNXF8",
@@ -397,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20451912",
       "published_at": "2026-12-01T07:15:47+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B00Z0UWV98",
@@ -419,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20412786",
       "published_at": "2026-12-01T07:15:47+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B076WJXJBG",
@@ -793,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446014",
       "published_at": "2026-12-01T03:15:58+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0FHJ6KPXY",
@@ -815,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20450931",
       "published_at": "2026-12-01T03:15:58+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0FNBZMN5X",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20450055",
       "published_at": "2026-12-01T03:15:58+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0G56M7892",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446038",
       "published_at": "2026-12-01T03:15:58+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0FXNLRG1P",
@@ -881,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20450877",
       "published_at": "2026-12-01T03:15:58+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0DCH8RGDP",
@@ -1431,7 +1431,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20444715",
       "published_at": "2026-12-01T01:15:58+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0H7WVQFV2",
@@ -2113,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446494",
       "published_at": "2026-11-30T22:30:59+00:00",
-      "revalidated_at": "2026-12-01T09:00:46+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0GFT7KG7Q",
@@ -2135,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20445900",
       "published_at": "2026-11-30T22:30:59+00:00",
-      "revalidated_at": "2026-12-01T09:00:46+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B06Y1GGZ51",
@@ -2245,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446059",
       "published_at": "2026-11-30T21:00:50+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0081NLR0K",
@@ -2289,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446953",
       "published_at": "2026-11-30T20:46:30+00:00",
-      "revalidated_at": "2026-12-01T09:15:38+00:00"
+      "revalidated_at": "2026-12-01T11:15:40+00:00"
     },
     {
       "asin": "B0H5R845F5",
@@ -2588,11 +2588,11 @@
       "price_old": 15.49,
       "currency": "USD",
       "discount_pct": 75.8,
-      "rating": null,
+      "rating": 4.5,
       "condition": "coupon",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22698399.thumb",
+      "image": "https://m.media-amazon.com/images/I/71u2W7oRQRL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B085V62B78/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20442633",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B0FXNRM522/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20442402",
-      "published_at": "2026-11-30T19:31:07+00:00",
-      "revalidated_at": "2026-12-01T10:30:32+00:00"
-    },
-    {
-      "asin": "B009B7M4HU",
-      "title": "24-Page Melissa & Doug On the Go ColorBlast! Sea Life Activity Book",
-      "title_es": "Libro de Actividades Melissa & Doug On the Go ColorBlast! Vida Marina (24 Páginas)",
-      "headline": null,
-      "post": "Este libro de actividades sin desorden de Melissa & Doug permite a los niños colorear con un rotulador de agua especial, revelando vibrantes escenas de vida marina. Es perfecto para viajes o para mantener a los pequeños artistas entretenidos en cualquier lugar sin manchas. 🎨",
-      "post_en": "This mess-free activity book from Melissa & Doug lets kids color with a special water pen, revealing vibrant sea life scenes. It's perfect for travel or keeping little artists entertained anywhere without stains. 🎨",
-      "price_new": 4.39,
-      "price_old": 8.99,
-      "currency": "USD",
-      "discount_pct": 51.2,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22698726.thumb",
-      "url": "https://amazon.com/dp/B009B7M4HU/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20442771",
       "published_at": "2026-11-30T19:31:07+00:00",
       "revalidated_at": "2026-12-01T10:30:32+00:00"
     }
