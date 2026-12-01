@@ -1,8 +1,74 @@
 {
-  "generated_at": "2026-12-01T19:15:53+00:00",
+  "generated_at": "2026-12-01T19:30:55+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B0GX6S6P5X",
+      "title": "24-Count EKoBRIT Coffee Machine Cleaner & Descaler Tablets",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 7.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 77.2,
+      "rating": 4.8,
+      "condition": "code",
+      "code": "Z4BAEWQC",
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71z0mYnrTWL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GX6S6P5X/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20455017",
+      "published_at": "2026-12-01T19:30:55+00:00",
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
+    },
+    {
+      "asin": "B0FHW5QN4R",
+      "title": "3-Pack Aocku Girls' Jogger Sweatpants w/ Pockets",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.99,
+      "price_old": 39.99,
+      "currency": "USD",
+      "discount_pct": 62.5,
+      "rating": 4.4,
+      "condition": "code",
+      "code": "IH6BQVOZ",
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81vXM-ZI0lL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FHW5QN4R/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20455488",
+      "published_at": "2026-12-01T19:30:55+00:00",
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
+    },
+    {
+      "asin": "B0C63Y4MLQ",
+      "title": "Hamilton Beach FlexBrew Trio 2-Way 12-Cup Coffee Maker w/ K-Cup Pod & Ground Compatibility (White)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 76.96,
+      "price_old": 129.95,
+      "currency": "USD",
+      "discount_pct": 40.8,
+      "rating": 4.3,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71Geh3-Gp2L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0C63Y4MLQ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20455107",
+      "published_at": "2026-12-01T19:30:55+00:00",
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
+    },
     {
       "asin": "B0HB3FJJM9",
       "title": "Santa Hot Air Balloon Christmas Light Decoration from",
@@ -268,28 +334,6 @@
       "revalidated_at": "2026-12-01T17:45:43+00:00"
     },
     {
-      "asin": "B0BZDZ8CD5",
-      "title": "16-Count Atkins Caramel Chocolate Nut Roll Snack Bars 1.55-Oz",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 1.1,
-      "price_old": 17.54,
-      "currency": "USD",
-      "discount_pct": 93.7,
-      "rating": null,
-      "condition": "coupon",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/4/1/4/5/2/0/2/450x450/22708929.thumb",
-      "url": "https://amazon.com/dp/B0BZDZ8CD5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20446893",
-      "published_at": "2026-12-01T17:30:44+00:00",
-      "revalidated_at": "2026-12-01T17:30:44+00:00"
-    },
-    {
       "asin": "B0H8SBLRHM",
       "title": "2-Pack Aneebart Rechargeable Sonic Electric Toothbrush w/ 12 Brush Heads (Various Colors)",
       "title_es": null,
@@ -300,11 +344,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 77.2,
-      "rating": null,
+      "rating": 3.7,
       "condition": "prime",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/4/0/4/0/3/4/4/450x450/22722039.thumb",
+      "image": "https://m.media-amazon.com/images/I/71BU4DvDUsL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H8SBLRHM/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20452332",
@@ -353,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452908",
       "published_at": "2026-12-01T17:16:03+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B083FC8V74",
@@ -375,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20451981",
       "published_at": "2026-12-01T17:16:03+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B0FF4KV7DZ",
@@ -749,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20454036",
       "published_at": "2026-12-01T15:15:47+00:00",
-      "revalidated_at": "2026-12-01T17:30:44+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B000IYTCG6",
@@ -771,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452605",
       "published_at": "2026-12-01T15:15:47+00:00",
-      "revalidated_at": "2026-12-01T17:30:44+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B0CBNX6Q51",
@@ -793,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453256",
       "published_at": "2026-12-01T15:00:56+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B0GGHJJHJL",
@@ -1148,28 +1192,6 @@
       "revalidated_at": "2026-12-01T17:45:43+00:00"
     },
     {
-      "asin": "1464245363",
-      "title": "95-Pc LEGO Botanicals Tiny Wildflower Bouquet Building Set",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 11.95,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 65.9,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/22724541.thumb",
-      "url": "https://amazon.com/dp/1464245363/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20453295",
-      "published_at": "2026-12-01T13:00:59+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
-    },
-    {
       "asin": "B0DYNX1WYG",
       "title": "2-Pack 16\" Govee Pro RGBIC Wi-Fi LED Gaming Light Bars (H6048)",
       "title_es": null,
@@ -1189,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453304",
       "published_at": "2026-12-01T13:00:59+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B0F68TSF1R",
@@ -1365,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20448294",
       "published_at": "2026-12-01T11:15:40+00:00",
-      "revalidated_at": "2026-12-01T17:30:44+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B07GLCK8HN",
@@ -2179,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20445954",
       "published_at": "2026-12-01T02:46:18+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B07F1LRBCF",
@@ -2333,7 +2355,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20448759",
       "published_at": "2026-12-01T02:31:25+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     },
     {
       "asin": "B0D9WJVPXS",
@@ -2575,51 +2597,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20449488",
       "published_at": "2026-12-01T00:45:46+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
-    },
-    {
-      "asin": "B0DW4B44G9",
-      "title": "Fisher-Price Penguin Potty Training Seat with Removable Bowl",
-      "title_es": "Asiento de Entrenamiento para Orinal Fisher-Price Pingüino con Recipiente Extraíble",
-      "headline": null,
-      "post": "Este asiento de entrenamiento para ir al baño de Fisher-Price con diseño de pingüino ayuda a los más pequeños en su transición. Incluye un recipiente extraíble para facilitar la limpieza y un diseño amigable para los niños.",
-      "post_en": "This Fisher-Price penguin potty training seat helps little ones with their transition. It features a removable bowl for easy cleaning and a child-friendly design.",
-      "price_new": 10.49,
-      "price_old": 19.99,
-      "currency": "USD",
-      "discount_pct": 47.5,
-      "rating": 4.6,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61tHmpAtGkL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DW4B44G9/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20447283",
-      "published_at": "2026-12-01T00:45:46+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
-    },
-    {
-      "asin": "B0H4KW81WP",
-      "title": "Magnetic Power Bank 10000mAh",
-      "title_es": "Batería Externa Magnética 10000mAh",
-      "headline": null,
-      "post": "Esta batería externa magnética de 10000mAh ofrece una carga portátil y cómoda para tus dispositivos. Ideal para usuarios que necesitan energía adicional en movimiento, con la ventaja de la sujeción magnética. 🔋",
-      "post_en": "This 10000mAh magnetic power bank provides convenient portable charging for your devices. Perfect for users who need extra power on the go, with the added benefit of magnetic attachment. 🔋",
-      "price_new": 20.88,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 40.3,
-      "rating": 4.3,
-      "condition": "code",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71aGLJwk4RL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0H4KW81WP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20448570",
-      "published_at": "2026-12-01T00:45:46+00:00",
-      "revalidated_at": "2026-12-01T17:16:03+00:00"
+      "revalidated_at": "2026-12-01T19:30:55+00:00"
     }
   ]
 }
