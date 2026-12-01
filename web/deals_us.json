@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:45:46+00:00",
+  "generated_at": "2026-12-01T01:01:05+00:00",
   "market": "us",
   "count": 120,
   "deals": [
@@ -58,11 +58,11 @@
       "price_old": 19.99,
       "currency": "USD",
       "discount_pct": 47.5,
-      "rating": null,
+      "rating": 4.6,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/4/0/4/3/1/7/8/450x450/22709823.thumb",
+      "image": "https://m.media-amazon.com/images/I/61tHmpAtGkL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0DW4B44G9/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20447283",
@@ -80,11 +80,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 40.3,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/3/4/4/9/450x450/22713135.thumb",
+      "image": "https://m.media-amazon.com/images/I/71aGLJwk4RL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H4KW81WP/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20448570",
@@ -146,11 +146,11 @@
       "price_old": 16.97,
       "currency": "USD",
       "discount_pct": 68.2,
-      "rating": null,
+      "rating": 4.3,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22717764.thumb",
+      "image": "https://m.media-amazon.com/images/I/41EmcUHdDaL._AC_SL1200_.jpg",
       "url": "https://amazon.com/dp/B0B7H99Z7H/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20449983",
@@ -168,11 +168,11 @@
       "price_old": 24.99,
       "currency": "USD",
       "discount_pct": 60.0,
-      "rating": null,
+      "rating": 4.8,
       "condition": "code",
       "code": "PSSZ19BU",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/1/1/3/3/5/6/0/450x450/22673496.thumb",
+      "image": "https://m.media-amazon.com/images/I/615SWXjEWML._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B095XT33T8/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20432103",
@@ -595,7 +595,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20440800",
       "published_at": "2026-11-30T23:00:44+00:00",
-      "revalidated_at": "2026-11-30T23:00:44+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0F48R6RDF",
@@ -617,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20440617",
       "published_at": "2026-11-30T22:56:37+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B07BCYVYNB",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446059",
       "published_at": "2026-11-30T21:00:50+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0081NLR0K",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20447571",
       "published_at": "2026-11-30T21:00:50+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0DDPSMRX2",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20446473",
       "published_at": "2026-11-30T19:00:51+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0BW18CC7B",
@@ -2003,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443443",
       "published_at": "2026-11-30T16:30:42+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B07V8MXJB1",
@@ -2025,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20433063",
       "published_at": "2026-11-30T16:30:42+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0DHLHBGSF",
@@ -2047,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20444814",
       "published_at": "2026-11-30T16:15:46+00:00",
-      "revalidated_at": "2026-11-30T22:46:11+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0B9146LHG",
@@ -2069,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20436573",
       "published_at": "2026-11-30T16:15:46+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B00IZEUFIA",
@@ -2135,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20441961",
       "published_at": "2026-11-30T16:01:10+00:00",
-      "revalidated_at": "2026-11-30T22:46:11+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B004452DPM",
@@ -2157,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20444136",
       "published_at": "2026-11-30T16:01:10+00:00",
-      "revalidated_at": "2026-11-30T22:46:11+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0GSBL68ZS",
@@ -2179,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20436303",
       "published_at": "2026-11-30T16:01:10+00:00",
-      "revalidated_at": "2026-11-30T22:46:11+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0GZ82YD8C",
@@ -2201,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20389329",
       "published_at": "2026-11-30T16:01:10+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0DCH8VDXF",
@@ -2223,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20444622",
       "published_at": "2026-11-30T16:01:10+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B0HJ6XQN94",
@@ -2245,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20443506",
       "published_at": "2026-11-30T16:01:10+00:00",
-      "revalidated_at": "2026-11-30T22:56:37+00:00"
+      "revalidated_at": "2026-12-01T01:01:05+00:00"
     },
     {
       "asin": "B09Z766H35",
@@ -2536,10 +2536,10 @@
     {
       "asin": "B0DXPBRK9N",
       "title": "CMF by Nothing Buds 2 Hybrid ANC Wireless Earbuds at Amazon",
-      "title_es": null,
+      "title_es": "CMF by Nothing Buds 2 Auriculares Inalámbricos Hybrid ANC",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos auriculares inalámbricos ofrecen cancelación de ruido híbrida (ANC) para una experiencia auditiva inmersiva. Son ideales para quienes buscan calidad de sonido y aislamiento en sus desplazamientos diarios o sesiones de trabajo. 🎧",
+      "post_en": "These wireless earbuds feature Hybrid ANC for an immersive listening experience. They are perfect for those seeking quality sound and noise isolation during daily commutes or work sessions. 🎧",
       "price_new": 22.37,
       "price_old": 49.0,
       "currency": "USD",
@@ -2558,10 +2558,10 @@
     {
       "asin": "B08D7D47P2",
       "title": "Greenworks 24V Electric Leaf Blower, 450 CFM, 4.0 Ah Battery and Charger",
-      "title_es": null,
+      "title_es": "Soplador de Hojas Eléctrico Greenworks 24V, 450 CFM, con Batería 4.0 Ah y Cargador",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este soplador de hojas eléctrico Greenworks, con batería de 24V y 4.0 Ah, es potente y eficiente para mantener tu jardín impecable. Es perfecto para tareas de limpieza rápidas y sin cables en exteriores.",
+      "post_en": "This Greenworks 24V electric leaf blower, with a 4.0 Ah battery, offers powerful and efficient performance to keep your garden tidy. It's perfect for quick, cord-free outdoor cleaning tasks.",
       "price_new": 80.51,
       "price_old": 129.99,
       "currency": "USD",
@@ -2580,10 +2580,10 @@
     {
       "asin": "B07BF2XW1H",
       "title": "Crayola Ultimate Light Board w/ 6 Mini Washable Gel Markers",
-      "title_es": null,
+      "title_es": "Pizarra Luminosa Crayola Ultimate Light Board con 6 Marcadores de Gel Lavables",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "La Crayola Ultimate Light Board es una pizarra luminosa que permite a los niños dibujar y exhibir sus creaciones con colores vibrantes. Incluye 6 marcadores de gel lavables, ideal para horas de diversión creativa y sin manchas.",
+      "post_en": "The Crayola Ultimate Light Board is a luminous drawing board that allows children to create and display their artwork with vibrant colors. It includes 6 washable gel markers, perfect for hours of creative and mess-free fun.",
       "price_new": 14.39,
       "price_old": 35.0,
       "currency": "USD",
@@ -2602,10 +2602,10 @@
     {
       "asin": "B09Y67BNTG",
       "title": "Rachael Ray Cook + Create Nonstick Frying Pans/Skillet Set, 9.5 Inch and 11.75 Inch, Red at Amazon",
-      "title_es": null,
+      "title_es": "Set de Sartenes Antiadherentes Rachael Ray Cook + Create (9.5 y 11.75 pulgadas), Rojo",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este set de sartenes antiadherentes Rachael Ray Cook + Create, en tamaños de 9.5 y 11.75 pulgadas, es ideal para cocinar con facilidad y limpiar sin esfuerzo. Son perfectas para chefs caseros que buscan durabilidad y un toque de color en su cocina.",
+      "post_en": "This Rachael Ray Cook + Create nonstick frying pan set, in 9.5 and 11.75 inches, is ideal for easy cooking and effortless cleanup. They are perfect for home cooks seeking durability and a splash of color in their kitchen.",
       "price_new": 24.99,
       "price_old": 54.95,
       "currency": "USD",
@@ -2624,10 +2624,10 @@
     {
       "asin": "B09KC7978S",
       "title": "CMON Massive Darkness 2: Hellscape Cooperative Dungeon-Crawl Board Game",
-      "title_es": null,
+      "title_es": "CMON Massive Darkness 2: Hellscape Juego de Mesa Cooperativo Dungeon-Crawl",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Massive Darkness 2: Hellscape es un emocionante juego de mesa cooperativo de exploración de mazmorras donde los jugadores luchan contra las fuerzas de la oscuridad. Es ideal para grupos de amigos que disfrutan de aventuras fantásticas y estrategia.",
+      "post_en": "Massive Darkness 2: Hellscape is an exciting cooperative dungeon-crawl board game where players battle the forces of darkness. It's perfect for groups of friends who enjoy fantasy adventures and strategic gameplay.",
       "price_new": 65.99,
       "price_old": 109.99,
       "currency": "USD",
