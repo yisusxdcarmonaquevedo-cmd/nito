@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-02T08:00:38+00:00",
+  "generated_at": "2026-12-02T08:15:44+00:00",
   "market": "us",
-  "count": 117,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B0DH9WXJ5K",
+      "title": "79' Nanoleaf 300-LED RGBW Smart String Lights",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 63.17,
+      "price_old": 149.99,
+      "currency": "USD",
+      "discount_pct": 57.9,
+      "rating": 4.2,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71hDOQtMjEL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DH9WXJ5K/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20458110",
+      "published_at": "2026-12-02T08:15:44+00:00",
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
+    },
+    {
+      "asin": "B0B5HRWH1S",
+      "title": "Oral-B iO Series 3 Limited Deep Clean Rechargeable Electric Toothbrush, 2 Replacement Brush Heads, Travel Case (various colors) -",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 59.99,
+      "price_old": 109.99,
+      "currency": "USD",
+      "discount_pct": 45.5,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://slickdeals.net/attachment/2/3/8/5/4/6/4/0/450x450/22639398.thumb",
+      "url": "https://amazon.com/dp/B0B5HRWH1S/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20416995",
+      "published_at": "2026-12-02T08:15:44+00:00",
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
+    },
     {
       "asin": "B00U1YCRD8",
       "title": "8-Oz CeraVe Renewing Cleanser Face Wash w/ Salicylic Acid & Essential Ceramides",
@@ -14,11 +58,11 @@
       "price_old": 15.99,
       "currency": "USD",
       "discount_pct": 51.5,
-      "rating": null,
+      "rating": 4.7,
       "condition": "sns",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22722867.thumb",
+      "image": "https://m.media-amazon.com/images/I/71y4LIPrA5L._SL1500_.jpg",
       "url": "https://amazon.com/dp/B00U1YCRD8/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20452638",
@@ -92,28 +136,6 @@
       "revalidated_at": "2026-12-02T06:30:39+00:00"
     },
     {
-      "asin": "B088CLDV3K",
-      "title": "3.4-Oz Bio-Oil Dry Skin Gel Moisturizer w/ Vitamin B3",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 5.11,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 85.4,
-      "rating": null,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/22731861.thumb",
-      "url": "https://amazon.com/dp/B088CLDV3K/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20456352",
-      "published_at": "2026-12-02T06:15:43+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
-    },
-    {
       "asin": "B0GLYWW3MV",
       "title": "HKHKPI N12 Mini Bluetooth Thermal Label Maker (White or Pink)",
       "title_es": null,
@@ -124,16 +146,16 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 78.6,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": "JI90PUEI",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/9/3/0/4/6/1/9/450x450/22737273.thumb",
+      "image": "https://m.media-amazon.com/images/I/61ef9wiV9ZL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GLYWW3MV/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20458383",
       "published_at": "2026-12-02T06:15:43+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B006IB5T4W",
@@ -485,7 +507,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20458362",
       "published_at": "2026-12-02T04:15:35+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0G87734WB",
@@ -507,7 +529,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20458305",
       "published_at": "2026-12-02T04:15:35+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0FFQRCM37",
@@ -529,7 +551,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20458359",
       "published_at": "2026-12-02T04:15:35+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0D7MGD1BD",
@@ -991,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20457384",
       "published_at": "2026-12-02T02:00:47+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0H868WDFM",
@@ -1519,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20451363",
       "published_at": "2026-12-01T21:30:58+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B086KVWY5K",
@@ -1541,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20449191",
       "published_at": "2026-12-01T21:30:58+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0FJRP5M2G",
@@ -1783,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455017",
       "published_at": "2026-12-01T19:30:55+00:00",
-      "revalidated_at": "2026-12-02T06:15:43+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0FHW5QN4R",
@@ -2113,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452374",
       "published_at": "2026-12-01T17:16:03+00:00",
-      "revalidated_at": "2026-12-02T06:00:38+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0DJTLYR3S",
@@ -2223,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453862",
       "published_at": "2026-12-01T17:01:01+00:00",
-      "revalidated_at": "2026-12-02T06:00:38+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0FTZR4DXV",
@@ -2245,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453961",
       "published_at": "2026-12-01T17:01:01+00:00",
-      "revalidated_at": "2026-12-02T06:00:38+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0DRW63X1Z",
@@ -2267,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453526",
       "published_at": "2026-12-01T17:01:01+00:00",
-      "revalidated_at": "2026-12-02T06:00:38+00:00"
+      "revalidated_at": "2026-12-02T08:15:44+00:00"
     },
     {
       "asin": "B0FMS95QCV",
