@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-02T11:45:50+00:00",
+  "generated_at": "2026-12-02T12:00:48+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0F4YMK9JW",
+      "title": "18-Count Gatorade Thirst Quencher Sports Drink (Fruit Punch)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 0.04,
+      "price_old": 8.83,
+      "currency": "USD",
+      "discount_pct": 99.5,
+      "rating": 4.6,
+      "condition": "prime",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/81oBcn9BLtL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0F4YMK9JW/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20442333",
+      "published_at": "2026-12-02T12:00:48+00:00",
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
+    },
     {
       "asin": "B0DGJ7HYG1",
       "title": "Apple AirPods 4 Wireless Earbuds w/ Active Noise Cancellation & USB-C Case",
@@ -224,28 +246,6 @@
       "revalidated_at": "2026-12-02T10:15:32+00:00"
     },
     {
-      "asin": "B07JHCNYFD",
-      "title": "Columbia Men's Crestwood Hiking Shoe",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 40.49,
-      "price_old": 80.0,
-      "currency": "USD",
-      "discount_pct": 49.4,
-      "rating": 4.5,
-      "condition": null,
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/71f6RDfq4TL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07JHCNYFD/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20457159",
-      "published_at": "2026-12-02T10:00:51+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
-    },
-    {
       "asin": "B0GM224MG6",
       "title": "16.1-Oz Campbell's Protein Soup (Homestyle Chicken & Rotini & More)",
       "title_es": null,
@@ -331,7 +331,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452638",
       "published_at": "2026-12-02T08:00:38+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0D5YGWDVV",
@@ -441,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20458698",
       "published_at": "2026-12-02T06:00:38+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0GZM7SCH6",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455539",
       "published_at": "2026-12-02T04:00:47+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0G1247593",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20432574",
       "published_at": "2026-12-02T04:00:47+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0HL8CBLZY",
@@ -881,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20451603",
       "published_at": "2026-12-02T04:00:47+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B087985MC5",
@@ -903,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20457075",
       "published_at": "2026-12-02T04:00:47+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0H6SLQV4P",
@@ -1233,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20457144",
       "published_at": "2026-12-02T02:00:47+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B093NKZCR4",
@@ -1488,11 +1488,11 @@
       "price_old": 69.99,
       "currency": "USD",
       "discount_pct": 39.3,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22732776.thumb",
+      "image": "https://m.media-amazon.com/images/I/91poE5iaCwL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GYS4W2SW/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20456775",
@@ -1510,11 +1510,11 @@
       "price_old": 32.26,
       "currency": "USD",
       "discount_pct": 79.6,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Deporte y Fitness",
-      "image": "https://slickdeals.net/attachment/3/4/0/4/3/1/7/8/450x450/22733781.thumb",
+      "image": "https://m.media-amazon.com/images/I/41YnfLHA2LL._AC_SL1000_.jpg",
       "url": "https://amazon.com/dp/B0BZXRRNBD/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20457141",
@@ -1532,11 +1532,11 @@
       "price_old": 69.99,
       "currency": "USD",
       "discount_pct": 57.2,
-      "rating": null,
+      "rating": 4.2,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22713411.thumb",
+      "image": "https://m.media-amazon.com/images/I/71bs9b+eMtL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0D2NVM95R/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20448615",
@@ -2135,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20454369",
       "published_at": "2026-12-01T19:00:35+00:00",
-      "revalidated_at": "2026-12-02T09:45:39+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0F7YC57JD",
@@ -2223,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20450241",
       "published_at": "2026-12-01T18:45:43+00:00",
-      "revalidated_at": "2026-12-02T09:45:39+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0FBR2SFML",
@@ -2245,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455326",
       "published_at": "2026-12-01T18:31:03+00:00",
-      "revalidated_at": "2026-12-02T09:45:39+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0GPY78BJX",
@@ -2267,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455152",
       "published_at": "2026-12-01T18:31:03+00:00",
-      "revalidated_at": "2026-12-02T09:45:39+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0CMQ2CQMH",
@@ -2575,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20441985",
       "published_at": "2026-12-01T16:45:50+00:00",
-      "revalidated_at": "2026-12-02T09:45:39+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     },
     {
       "asin": "B0HPMGDMR8",
@@ -2619,29 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452362",
       "published_at": "2026-12-01T16:30:56+00:00",
-      "revalidated_at": "2026-12-02T09:45:39+00:00"
-    },
-    {
-      "asin": "B0G3B4JP19",
-      "title": "Star Wars: Dark Forces Remaster (Nintendo Switch) at Amazon",
-      "title_es": "Star Wars: Dark Forces Remaster (Nintendo Switch)",
-      "headline": null,
-      "post": "Revive el clásico Star Wars: Dark Forces con esta versión remasterizada para Nintendo Switch. Sumérgete en la acción galáctica con gráficos mejorados y una jugabilidad adaptada a la consola.",
-      "post_en": "Relive the classic Star Wars: Dark Forces with this remastered version for Nintendo Switch. Immerse yourself in galactic action with improved graphics and gameplay adapted for the console.",
-      "price_new": 19.99,
-      "price_old": 29.99,
-      "currency": "USD",
-      "discount_pct": 33.3,
-      "rating": null,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22726950.thumb",
-      "url": "https://amazon.com/dp/B0G3B4JP19/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20454303",
-      "published_at": "2026-12-01T16:30:56+00:00",
-      "revalidated_at": "2026-12-02T10:00:51+00:00"
+      "revalidated_at": "2026-12-02T12:00:48+00:00"
     }
   ]
 }
