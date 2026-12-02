@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-02T19:00:46+00:00",
+  "generated_at": "2026-12-02T19:15:40+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B0CW3W97PS",
+      "title": "Super Monkey Ball Banana Rumblem - Launch Edition (Nintendo Switch) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.99,
+      "price_old": 49.99,
+      "currency": "USD",
+      "discount_pct": 60.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22747203.thumb",
+      "url": "https://amazon.com/dp/B0CW3W97PS/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20462142",
+      "published_at": "2026-12-02T19:15:40+00:00",
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
+    },
     {
       "asin": "B08KHSYKQH",
       "title": "GEARWRENCH 20 Piece Phillips/Slotted/Torx Screwdriver Set | 80066H at Amazon",
@@ -80,11 +102,11 @@
       "price_old": 49.99,
       "currency": "USD",
       "discount_pct": 40.0,
-      "rating": null,
+      "rating": 3.9,
       "condition": "code",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/9/5/6/6/2/2/0/450x450/22742484.thumb",
+      "image": "https://m.media-amazon.com/images/I/81KKZIcKJxL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FNCZ1JDG/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20460552",
@@ -463,29 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460627",
       "published_at": "2026-12-02T17:15:57+00:00",
-      "revalidated_at": "2026-12-02T17:15:57+00:00"
-    },
-    {
-      "asin": "B094Q1GJSD",
-      "title": "Razer DeathAdder Essential Wired Optical Gaming Mouse (Mercury White)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 13.79,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 60.6,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/51G+hnlYFOL._AC_SL1396_.jpg",
-      "url": "https://amazon.com/dp/B094Q1GJSD/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20458974",
-      "published_at": "2026-12-02T17:15:57+00:00",
-      "revalidated_at": "2026-12-02T17:15:57+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B08GHHF1YD",
@@ -573,29 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461182",
       "published_at": "2026-12-02T17:01:02+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
-    },
-    {
-      "asin": "B0CV2FLSXB",
-      "title": "801-Piece LEGO Technic: Licensed - Koenigsegg Jesko Absolut Grey Hypercar (42173, 2024) at Amazon",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 29.99,
-      "price_old": 49.99,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 4.8,
-      "condition": null,
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/81pWNcUBpGL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CV2FLSXB/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20459379",
-      "published_at": "2026-12-02T17:01:02+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0D72Y533C",
@@ -617,7 +595,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461536",
       "published_at": "2026-12-02T17:01:02+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0BR8L22Z4",
@@ -969,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460120",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0HC8321HQ",
@@ -991,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460843",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0GSYXB67T",
@@ -1013,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460744",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B07DG42RH4",
@@ -1035,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459388",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0F3XCL7JN",
@@ -1057,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460063",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0GNT5PJS7",
@@ -1079,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20458965",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B0FMJY271C",
@@ -1519,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459385",
       "published_at": "2026-12-02T13:00:38+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B09Q4GWMZQ",
@@ -1827,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455566",
       "published_at": "2026-12-02T11:00:51+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B09XTCXGGJ",
@@ -2355,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20391282",
       "published_at": "2026-12-02T04:30:49+00:00",
-      "revalidated_at": "2026-12-02T17:01:02+00:00"
+      "revalidated_at": "2026-12-02T19:15:40+00:00"
     },
     {
       "asin": "B07DBGLPZ7",
@@ -2619,28 +2597,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20455584",
       "published_at": "2026-12-02T03:30:44+00:00",
-      "revalidated_at": "2026-12-02T18:15:45+00:00"
-    },
-    {
-      "asin": "B0DKG88C42",
-      "title": "Calvin Klein Women's Twisted Bezel Quartz Watch (Carnation Gold)",
-      "title_es": "Reloj de cuarzo Calvin Klein Twisted Bezel para mujer (Oro clavel)",
-      "headline": null,
-      "post": "Elegante reloj de cuarzo con un diseño de bisel retorcido en tono oro clavel. Es un accesorio versátil ideal para complementar tanto looks diarios como atuendos más formales ⌚.",
-      "post_en": "Elegant quartz watch featuring a twisted bezel design in carnation gold tone. It's a versatile accessory ideal for complementing both daily looks and more formal outfits ⌚.",
-      "price_new": 61.6,
-      "price_old": 160.0,
-      "currency": "USD",
-      "discount_pct": 61.5,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/41Uhag9hlEL._AC_SL1111_.jpg",
-      "url": "https://amazon.com/dp/B0DKG88C42/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20437305",
-      "published_at": "2026-12-02T03:15:51+00:00",
       "revalidated_at": "2026-12-02T18:15:45+00:00"
     }
   ]
