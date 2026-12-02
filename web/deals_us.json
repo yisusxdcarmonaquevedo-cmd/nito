@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-02T23:15:52+00:00",
+  "generated_at": "2026-12-02T23:31:07+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B01IHOV8ME",
+      "title": "Asmodee Ticket to Ride Rails & Sails Board Game at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 49.49,
+      "price_old": 89.99,
+      "currency": "USD",
+      "discount_pct": 45.0,
+      "rating": 4.9,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/81VBtTD5tWL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B01IHOV8ME/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20459529",
+      "published_at": "2026-12-02T23:31:07+00:00",
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
+    },
     {
       "asin": "B0H5KKG3BC",
       "title": "Showyoo  Smoothing Seamless Wireless Bra Full Coverage , 4-way stretch seamless nylon spandex",
@@ -14,11 +36,11 @@
       "price_old": 29.99,
       "currency": "USD",
       "discount_pct": 66.7,
-      "rating": null,
+      "rating": 4.1,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22743537.thumb",
+      "image": "https://m.media-amazon.com/images/I/71vK-Q75xDL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H5KKG3BC/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20460879",
@@ -58,11 +80,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 55.5,
-      "rating": null,
+      "rating": 4.2,
       "condition": "code",
       "code": "NSXLL8ZS",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/7/3/8/6/3/8/7/450x450/22745652.thumb",
+      "image": "https://m.media-amazon.com/images/I/71EYaN8cmUL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H2GSH7R3/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20461581",
@@ -80,7 +102,7 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 82.9,
-      "rating": null,
+      "rating": 4.7,
       "condition": "prime",
       "code": null,
       "category": "Entretenimiento y Oficina",
@@ -124,11 +146,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 56.1,
-      "rating": null,
+      "rating": 4.8,
       "condition": "prime",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/22745616.thumb",
+      "image": "https://m.media-amazon.com/images/I/81FB07XDJZL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0DQF4D3BQ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20461566",
@@ -661,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461752",
       "published_at": "2026-12-02T19:30:51+00:00",
-      "revalidated_at": "2026-12-02T21:30:49+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B09SZ5NHF4",
@@ -683,29 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20327430",
       "published_at": "2026-12-02T19:30:51+00:00",
-      "revalidated_at": "2026-12-02T21:30:49+00:00"
-    },
-    {
-      "asin": "B0DX797VTZ",
-      "title": "8-Pack Flyingod Solar Post Cap Lights w/ Dual Color Temp & Dusk-to-Dawn Sensor, 4x4/5x5 (Black)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 9.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 71.5,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/22746804.thumb",
-      "url": "https://amazon.com/dp/B0DX797VTZ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20462022",
-      "published_at": "2026-12-02T19:30:51+00:00",
-      "revalidated_at": "2026-12-02T21:30:49+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0CW3W97PS",
@@ -1233,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461182",
       "published_at": "2026-12-02T17:01:02+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0D72Y533C",
@@ -1255,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461536",
       "published_at": "2026-12-02T17:01:02+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0BR8L22Z4",
@@ -1519,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459946",
       "published_at": "2026-12-02T15:15:50+00:00",
-      "revalidated_at": "2026-12-02T21:30:49+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B001E96OU6",
@@ -1541,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460288",
       "published_at": "2026-12-02T15:15:50+00:00",
-      "revalidated_at": "2026-12-02T21:30:49+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0HHDGTC6S",
@@ -1607,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460120",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0HC8321HQ",
@@ -1629,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460843",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0GSYXB67T",
@@ -1651,7 +1651,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460744",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B07DG42RH4",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459388",
       "published_at": "2026-12-02T15:01:04+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0F3XCL7JN",
@@ -2157,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460000",
       "published_at": "2026-12-02T12:45:38+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0FNRXHL41",
@@ -2179,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459919",
       "published_at": "2026-12-02T12:45:38+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0G86TCCQS",
@@ -2201,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460027",
       "published_at": "2026-12-02T12:45:38+00:00",
-      "revalidated_at": "2026-12-02T21:15:45+00:00"
+      "revalidated_at": "2026-12-02T23:31:07+00:00"
     },
     {
       "asin": "B0BZFCRLDW",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20458200",
       "published_at": "2026-12-02T07:45:46+00:00",
       "revalidated_at": "2026-12-02T22:45:56+00:00"
-    },
-    {
-      "asin": "B0DK44759Y",
-      "title": "Samsung 27\" (S30GD) Essential Monitor with IPS Panel | 100Hz Refresh Rate, Tilt Only Stand, Ergonomic Design, Advanced Eye Care, Game Mode, LS27D304GANXZA",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 94.98,
-      "price_old": 149.99,
-      "currency": "USD",
-      "discount_pct": 36.7,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71bk3j4agoL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DK44759Y/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20457375",
-      "published_at": "2026-12-02T07:16:05+00:00",
-      "revalidated_at": "2026-12-02T22:15:52+00:00"
     }
   ]
 }
