@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-02T05:30:29+00:00",
+  "generated_at": "2026-12-02T05:45:34+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0CFGCMJLQ",
+      "title": "Pantene Pro-V Infinite Lengths Biotin + Collagen Conditioner",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 2.64,
+      "price_old": 10.99,
+      "currency": "USD",
+      "discount_pct": 76.0,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22714371.thumb",
+      "url": "https://amazon.com/dp/B0CFGCMJLQ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20448900",
+      "published_at": "2026-12-02T05:45:34+00:00",
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
+    },
+    {
+      "asin": "B0DGYXJPPP",
+      "title": "34L adidas Excel School Backpack (Twill Grey/Rose Gold)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.96,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 60.1,
+      "rating": 4.8,
+      "condition": "prime",
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/91ICjoiGXwL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DGYXJPPP/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20458413",
+      "published_at": "2026-12-02T05:45:34+00:00",
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
+    },
     {
       "asin": "B0GZM7SCH6",
       "title": "5-in-1 Leaf Bag Holder Cart w/ 4 Wheels, 11-Tooth Rake & Leaf Scoops",
@@ -529,29 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456931",
       "published_at": "2026-12-02T03:45:41+00:00",
-      "revalidated_at": "2026-12-02T03:45:41+00:00"
-    },
-    {
-      "asin": "B0FVT77ZLL",
-      "title": "3.38-Oz Anua PDRN Collagen Glow Facial Serum Spray",
-      "title_es": "Spray sérum facial hidratante de colágeno PDRN Anua de 3.38 oz",
-      "headline": null,
-      "post": "Un spray facial en sérum formulado con colágeno y PDRN para aportar hidratación y luminosidad a la piel. Su formato en bruma facilita una aplicación rápida y refrescante durante todo el día. ✨",
-      "post_en": "A facial serum spray formulated with collagen and PDRN to provide hydration and radiance to the skin. Its mist format allows for a quick and refreshing application throughout the day. ✨",
-      "price_new": 13.96,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 60.1,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/1/7/1/9/9/0/1/450x450/22651794.thumb",
-      "url": "https://amazon.com/dp/B0FVT77ZLL/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20422392",
-      "published_at": "2026-12-02T03:45:41+00:00",
-      "revalidated_at": "2026-12-02T03:45:41+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B09F6NCDDX",
@@ -925,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456802",
       "published_at": "2026-12-02T01:45:58+00:00",
-      "revalidated_at": "2026-12-02T03:45:41+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B08QRKY3NJ",
@@ -947,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456883",
       "published_at": "2026-12-02T01:15:36+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0CT2PT244",
@@ -1321,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456835",
       "published_at": "2026-12-01T23:01:00+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0D86JFX5S",
@@ -1343,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456208",
       "published_at": "2026-12-01T23:01:00+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0FMS6CNBM",
@@ -1365,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20442270",
       "published_at": "2026-12-01T23:01:00+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0GMGDK2KW",
@@ -1519,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455674",
       "published_at": "2026-12-01T21:00:47+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "1223063151",
@@ -1827,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20454369",
       "published_at": "2026-12-01T19:00:35+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0F7YC57JD",
@@ -1849,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453109",
       "published_at": "2026-12-01T19:00:35+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0BMGNFKK5",
@@ -2135,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453220",
       "published_at": "2026-12-01T17:01:01+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0FHF8ZX7D",
@@ -2157,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453205",
       "published_at": "2026-12-01T17:01:01+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0GMH9GD5C",
@@ -2553,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452383",
       "published_at": "2026-12-01T14:46:26+00:00",
-      "revalidated_at": "2026-12-02T03:30:44+00:00"
+      "revalidated_at": "2026-12-02T05:45:34+00:00"
     },
     {
       "asin": "B0F8LBX37X",
@@ -2598,50 +2620,6 @@
       "deal_key": "sd:20453250",
       "published_at": "2026-12-01T14:16:51+00:00",
       "revalidated_at": "2026-12-02T05:30:29+00:00"
-    },
-    {
-      "asin": "B0B1DJWFTF",
-      "title": "Magnetic Bookmarks 6-Pack",
-      "title_es": "Pack de 6 marcapáginas magnéticos",
-      "headline": null,
-      "post": "Este pack de 6 marcapáginas magnéticos es el accesorio perfecto para cualquier lector ávido. Su diseño compacto y magnético asegura que nunca pierdas tu página sin dañar el libro. 📚",
-      "post_en": "This 6-pack of magnetic bookmarks is the perfect accessory for any avid reader. Their compact, magnetic design ensures you'll never lose your page without damaging your book. 📚",
-      "price_new": 2.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 91.5,
-      "rating": 4.6,
-      "condition": "code",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/918MyBjsk8L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0B1DJWFTF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20444013",
-      "published_at": "2026-12-01T14:01:06+00:00",
-      "revalidated_at": "2026-12-02T05:00:35+00:00"
-    },
-    {
-      "asin": "B01J4Q4I7Q",
-      "title": "24-Count Tylenol Extra Strength 500mg Acetaminophen Coated Tablets",
-      "title_es": "Tylenol Extra Strength 500mg Acetaminophen, 24 tabletas recubiertas",
-      "headline": null,
-      "post": "Tylenol Extra Strength ofrece alivio eficaz para dolores y fiebre con 500mg de acetaminofén por tableta. Es un básico en cualquier botiquín para manejar molestias comunes de forma rápida.",
-      "post_en": "Tylenol Extra Strength provides effective relief for pain and fever with 500mg of acetaminophen per tablet. It's a staple for any medicine cabinet to quickly manage common discomforts.",
-      "price_new": 2.36,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 93.3,
-      "rating": 4.8,
-      "condition": "coupon",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/710xq9QYaPL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B01J4Q4I7Q/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20451864",
-      "published_at": "2026-12-01T14:01:06+00:00",
-      "revalidated_at": "2026-12-02T05:00:35+00:00"
     }
   ]
 }
