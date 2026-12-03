@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-03T02:30:43+00:00",
+  "generated_at": "2026-12-03T02:45:52+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B098KVGJW4",
+      "title": "DAT Series-X Craft Utility Knife w/ 10 Blades",
+      "title_es": "Cúter multiusos DAT Series-X con 10 hojas",
+      "headline": null,
+      "post": "Esta herramienta de corte utilitaria incluye diez cuchillas de repuesto para trabajos precisos en bricolaje y manualidades. Es una opción práctica y resistente para quienes disfrutan de proyectos caseros.",
+      "post_en": "This utility cutting tool includes ten replacement blades for precise DIY and craft projects. It is a practical and sturdy choice for anyone tackling household tasks.",
+      "price_new": 4.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 85.7,
+      "rating": null,
+      "condition": "code",
+      "code": "Q6B6NT8U",
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/9/3/0/4/6/1/9/450x450/22753032.thumb",
+      "url": "https://amazon.com/dp/B098KVGJW4/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20464314",
+      "published_at": "2026-12-03T02:45:52+00:00",
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
+    },
+    {
+      "asin": "B0HDYRXHDM",
+      "title": "4V Skil Pwrcore Go Rechargeable Precision Screwdriver w/ 50-Piece Bit Set",
+      "title_es": "Destornillador de precisión recargable Skil Pwrcore Go de 4V con juego de 50 puntas",
+      "headline": null,
+      "post": "Este destornillador eléctrico compacto cuenta con un completo juego de cincuenta puntas para todo tipo de pequeños montajes. Resulta muy cómodo para reparaciones rápidas y tareas de precisión en el hogar.",
+      "post_en": "This compact electric screwdriver features a comprehensive set of fifty bits for all kinds of small assemblies. It is very convenient for quick repairs and precision tasks around the home.",
+      "price_new": 39.0,
+      "price_old": 59.99,
+      "currency": "USD",
+      "discount_pct": 35.0,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/22753227.thumb",
+      "url": "https://amazon.com/dp/B0HDYRXHDM/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20464410",
+      "published_at": "2026-12-03T02:45:52+00:00",
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
+    },
+    {
+      "asin": "B0H5C2N6GZ",
+      "title": "MEALNET Men’s & Women’s Fleece-Lined Touchscreen Winter Gloves (S–XL, Various Colors)",
+      "title_es": "Guantes de invierno para hombre y mujer MEALNET con forro polar y compatibilidad táctil",
+      "headline": null,
+      "post": "Estos guantes térmicos mantienen las manos abrigadas gracias a su interior de felpa y permiten usar pantallas táctiles sin quitárselos. Son ideales para los días fríos de invierno y paseos al aire libre.",
+      "post_en": "These thermal gloves keep your hands warm with a plush interior while allowing touchscreen use without taking them off. They are ideal for cold winter days and outdoor walks.",
+      "price_new": 6.49,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 81.5,
+      "rating": null,
+      "condition": "code",
+      "code": "ZMC5B90A",
+      "category": "Moda y Accesorios",
+      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22749099.thumb",
+      "url": "https://amazon.com/dp/B0H5C2N6GZ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20462964",
+      "published_at": "2026-12-03T02:45:52+00:00",
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
+    },
+    {
+      "asin": "B07MDNSFH5",
+      "title": "Bosch Impact Tough Phillips #3 6-Inch Power Bits, 10-Pack",
+      "title_es": "Puntas de atornillado Bosch Impact Tough Phillips #3 de 6 pulgadas, paquete de 10",
+      "headline": null,
+      "post": "Este paquete de puntas de alta resistencia está diseñado para soportar el impacto de atornilladores de gran potencia sin dañarse. Es un accesorio duradero pensado para profesionales y aficionados exigentes al bricolaje.",
+      "post_en": "This pack of heavy-duty bits is designed to withstand the impact of high-power drivers without damage. It is a durable accessory built for professionals and dedicated DIYers.",
+      "price_new": 13.45,
+      "price_old": 26.29,
+      "currency": "USD",
+      "discount_pct": 48.8,
+      "rating": 4.6,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71QFNj3sSxL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B07MDNSFH5/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20463549",
+      "published_at": "2026-12-03T02:45:52+00:00",
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
+    },
     {
       "asin": "B0F13MDNRP",
       "title": "6-Pack FINETOO Women's Seamless High-Waist Cheeky Bikini Panties (size L-XXL)",
@@ -375,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463825",
       "published_at": "2026-12-03T00:45:33+00:00",
-      "revalidated_at": "2026-12-03T00:45:33+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B06XZPYP7Y",
@@ -1255,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459793",
       "published_at": "2026-12-02T20:15:50+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0H3PX9LMN",
@@ -1277,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456052",
       "published_at": "2026-12-02T20:15:50+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0DT5SQ84T",
@@ -1519,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461881",
       "published_at": "2026-12-02T18:15:45+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0HDZ6GVZX",
@@ -1541,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461806",
       "published_at": "2026-12-02T18:15:45+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0DHLFGNMM",
@@ -1563,7 +1651,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20462172",
       "published_at": "2026-12-02T18:15:45+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0DZ527BHN",
@@ -1651,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461824",
       "published_at": "2026-12-02T18:01:08+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B07MXB85S3",
@@ -1673,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461185",
       "published_at": "2026-12-02T18:01:08+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0H6X5X1HH",
@@ -2069,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20459967",
       "published_at": "2026-12-02T15:45:52+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0FQWFBWLS",
@@ -2091,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460024",
       "published_at": "2026-12-02T15:30:58+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0DT47V9K7",
@@ -2113,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460153",
       "published_at": "2026-12-02T15:30:58+00:00",
-      "revalidated_at": "2026-12-03T00:30:39+00:00"
+      "revalidated_at": "2026-12-03T02:45:52+00:00"
     },
     {
       "asin": "B0DSVHHP1H",
@@ -2554,72 +2642,6 @@
       "deal_key": "sd:20460426",
       "published_at": "2026-12-02T14:00:47+00:00",
       "revalidated_at": "2026-12-03T01:15:48+00:00"
-    },
-    {
-      "asin": "B0G2CZZVB3",
-      "title": "RollerCoaster Tycoon 3 - Complete Edition (Nintendo Switch) at Amazon",
-      "title_es": "RollerCoaster Tycoon 3 - Edición Completa para Nintendo Switch",
-      "headline": null,
-      "post": "Esta edición completa para Nintendo Switch te permite diseñar y gestionar tu propio parque de atracciones en cualquier lugar. Es un título divertido y nostálgico para fans de la estrategia y la simulación. 🎮",
-      "post_en": "This complete edition for Nintendo Switch lets you design and manage your own amusement park on the go. It is a fun and nostalgic title for strategy and simulation fans. 🎮",
-      "price_new": 19.99,
-      "price_old": 29.99,
-      "currency": "USD",
-      "discount_pct": 33.3,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/81CZnOWm--L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G2CZZVB3/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20460303",
-      "published_at": "2026-12-02T14:00:47+00:00",
-      "revalidated_at": "2026-12-03T01:15:48+00:00"
-    },
-    {
-      "asin": "B0FRM2WMXZ",
-      "title": "adidas Amplifier 27L School Backpack (White/Black/Regular)",
-      "title_es": "Mochila escolar adidas Amplifier 27L (Blanco/Negro)",
-      "headline": null,
-      "post": "Esta mochila de 27 litros cuenta con compartimentos espaciosos y un diseño cómodo para el uso diario. Es perfecta para estudiantes y para quienes necesitan llevar sus pertenencias con estilo. 🎒",
-      "post_en": "This 27-liter backpack features spacious compartments and a comfortable design for everyday use. It is perfect for students and anyone who needs to carry their essentials in style. 🎒",
-      "price_new": 16.87,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 51.8,
-      "rating": 4.7,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/81QWZFG3zzL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FRM2WMXZ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20459814",
-      "published_at": "2026-12-02T13:46:06+00:00",
-      "revalidated_at": "2026-12-03T01:00:55+00:00"
-    },
-    {
-      "asin": "B008FERRJA",
-      "title": "Dave Matthews Band: Away From The World (Vinyl)",
-      "title_es": "Dave Matthews Band: Away From The World (Vinilo)",
-      "headline": null,
-      "post": "Disfruta del álbum Away From The World de la Dave Matthews Band en formato de vinilo de alta calidad. Es una opción ideal para coleccionistas y amantes del rock acústico que buscan enriquecer su colección musical 🎶.",
-      "post_en": "Enjoy Dave Matthews Band's album Away From The World in a high-quality vinyl format. It's an ideal choice for collectors and acoustic rock lovers looking to enrich their music collection 🎶.",
-      "price_new": 17.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 48.6,
-      "rating": 4.7,
-      "condition": "prime",
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/81y+VbqtMML._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B008FERRJA/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20459775",
-      "published_at": "2026-12-02T13:46:06+00:00",
-      "revalidated_at": "2026-12-03T01:00:55+00:00"
     }
   ]
 }
