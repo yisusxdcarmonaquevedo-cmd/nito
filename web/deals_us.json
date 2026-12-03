@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-03T20:00:50+00:00",
+  "generated_at": "2026-12-03T20:15:56+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B0FHWXNLGH",
+      "title": "Sports Camp: A 35-Game Adventure (Nintendo Switch)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 57.2,
+      "rating": 4.6,
+      "condition": "prime",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81HvuO1KJ-L._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FHWXNLGH/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20467875",
+      "published_at": "2026-12-03T20:15:56+00:00",
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
+    },
+    {
+      "asin": "B0HCHT7P82",
+      "title": "Shandaglo Bird Table Lamp w/ Dimmer Switch (Cardinal or Raven) from",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 12.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 62.9,
+      "rating": null,
+      "condition": "code",
+      "code": "CGSHG87W",
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22765884.thumb",
+      "url": "https://amazon.com/dp/B0HCHT7P82/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20469363",
+      "published_at": "2026-12-03T20:15:56+00:00",
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
+    },
+    {
+      "asin": "B0GZKG1TQP",
+      "title": "LISEN 154W 3-Port USB-C Car Charger w/ Built-In 100W Retractable Cable",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 17.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 48.6,
+      "rating": 4.9,
+      "condition": "code",
+      "code": "7UVZQUVK",
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71uzVNx51rL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GZKG1TQP/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20468013",
+      "published_at": "2026-12-03T20:15:56+00:00",
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
+    },
+    {
+      "asin": "B0FCXN672F",
+      "title": "YOFEEPOP USB-C Dual Slot SD/MicroSD Card Reader Adapter for iPhone 17/16/15 iPad & Laptop",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 4.99,
+      "price_old": 9.99,
+      "currency": "USD",
+      "discount_pct": 50.1,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22762779.thumb",
+      "url": "https://amazon.com/dp/B0FCXN672F/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20468217",
+      "published_at": "2026-12-03T20:15:56+00:00",
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
+    },
+    {
+      "asin": "B0C6668B7Z",
+      "title": "Prime:MALORY 126mm Brass Top Low Voltage In Ground Landscape Well Light",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 21.49,
+      "price_old": 42.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/1/6/0/1/6/4/7/5/450x450/22761231.thumb",
+      "url": "https://amazon.com/dp/B0C6668B7Z/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20467731",
+      "published_at": "2026-12-03T20:15:56+00:00",
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
+    },
     {
       "asin": "B0FLFX5L91",
       "title": "Miracle-GRO 4'8\" x 4'8\" x 6'5\" Outdoor Mini Walk-in Greenhouse Plant Tent (Clear) at Amazon",
@@ -793,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463069",
       "published_at": "2026-12-03T16:00:50+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B07XRYFZ3R",
@@ -815,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466555",
       "published_at": "2026-12-03T16:00:50+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B08T8DSHYV",
@@ -1211,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20453298",
       "published_at": "2026-12-03T14:00:41+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B0CGYN1GJ5",
@@ -1233,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466516",
       "published_at": "2026-12-03T14:00:41+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B0FMSBH9FS",
@@ -1255,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466648",
       "published_at": "2026-12-03T14:00:41+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B0FC5MLJLY",
@@ -1673,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20465631",
       "published_at": "2026-12-03T10:15:48+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B0HBWSPZW1",
@@ -2157,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463324",
       "published_at": "2026-12-03T06:00:49+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B07V4342Y4",
@@ -2179,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463735",
       "published_at": "2026-12-03T06:00:49+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B001TY5D6C",
@@ -2201,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20464500",
       "published_at": "2026-12-03T06:00:49+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B01C5QS1T8",
@@ -2223,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20465412",
       "published_at": "2026-12-03T06:00:49+00:00",
-      "revalidated_at": "2026-12-03T18:00:50+00:00"
+      "revalidated_at": "2026-12-03T20:15:56+00:00"
     },
     {
       "asin": "B086W6GJZY",
@@ -2532,94 +2642,6 @@
       "deal_key": "sd:20463150",
       "published_at": "2026-12-03T04:45:37+00:00",
       "revalidated_at": "2026-12-03T19:15:49+00:00"
-    },
-    {
-      "asin": "B0HKRDMMKC",
-      "title": "NEATEST Electric Compressed Air Duster, 120000 RPM,4-Speed,Cordless Rechargeable, LED Light, LED Display,4 Nozzles, 5 Brushes, Type-C Fast Charging",
-      "title_es": "Soplador de aire comprimido eléctrico NEATEST, 120000 RPM, 4 velocidades, inalámbrico y recargable",
-      "headline": null,
-      "post": "Este soplador eléctrico inalámbrico cuenta con cuatro velocidades y hasta 120000 RPM para limpiar con eficacia polvo y suciedad en equipos electrónicos y rincones difíciles. Incluye múltiples boquillas y cepillos, siendo una herramienta muy útil para mantener ordenados tus dispositivos 🌬️.",
-      "post_en": "This cordless electric air duster features four speeds and up to 120000 RPM to effectively clean dust and debris from electronics and tight spaces. It comes with multiple nozzles and brushes, making it a handy tool for keeping your devices spotless 🌬️.",
-      "price_new": 14.99,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 62.5,
-      "rating": 5.0,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71-HCOsQpcL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HKRDMMKC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20464560",
-      "published_at": "2026-12-03T04:30:55+00:00",
-      "revalidated_at": "2026-12-03T18:30:58+00:00"
-    },
-    {
-      "asin": "B0F3NKTSKM",
-      "title": "adidas Men's Entrada26 Soccer Shorts (Select Sizes & Colors) from",
-      "title_es": "Pantalones cortos de fútbol adidas Entrada26 para hombre",
-      "headline": null,
-      "post": "Estos pantalones cortos deportivos están diseñados para ofrecer libertad de movimiento y comodidad durante los entrenamientos o partidos. Cuentan con un tejido ligero y transpirable ideal para la práctica de actividad física ⚽.",
-      "post_en": "These athletic shorts are designed to offer freedom of movement and comfort during training sessions or matches. They feature a lightweight and breathable fabric ideal for physical activity ⚽.",
-      "price_new": 4.25,
-      "price_old": 18.0,
-      "currency": "USD",
-      "discount_pct": 76.4,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/71QzYmRBaPL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F3NKTSKM/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20461803",
-      "published_at": "2026-12-03T04:30:55+00:00",
-      "revalidated_at": "2026-12-03T18:46:42+00:00"
-    },
-    {
-      "asin": "B09CYVCRHP",
-      "title": "LAUSAINT HOME 87\" 48000 BTU Tall Quartz Glass Tube Flame Outdoor Patio Heater with Cover & Wheels",
-      "title_es": "Calefactor de gas para patio exterior LAUSAINT HOME de 221 cm y 48000 BTU con tubo de cuarzo",
-      "headline": null,
-      "post": "Este calefactor vertical para exteriores funciona con propano y cuenta con un atractivo tubo de llama de cuarzo para calentar terrazas y jardines. Incluye una cubierta protectora y ruedas para facilitar su desplazamiento 🏡.",
-      "post_en": "This vertical outdoor propane patio heater features an attractive quartz flame tube to warm up patios and gardens. It includes a protective cover and wheels for easy mobility 🏡.",
-      "price_new": 143.0,
-      "price_old": 259.99,
-      "currency": "USD",
-      "discount_pct": 45.0,
-      "rating": 4.3,
-      "condition": "code",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71XzzaabTwL._AC_SL1254_.jpg",
-      "url": "https://amazon.com/dp/B09CYVCRHP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20409612",
-      "published_at": "2026-12-03T04:30:55+00:00",
-      "revalidated_at": "2026-12-03T19:15:49+00:00"
-    },
-    {
-      "asin": "B0D4QJBJ2K",
-      "title": "2-Pack YaaFen 120 LED Solar Starburst Firework Garden Lights (Purple)",
-      "title_es": "Paquete de 2 luces solares LED para jardín YaaFen Starburst Firework (Morado)",
-      "headline": null,
-      "post": "Estas luces solares decorativas con diseño de fuegos artificiales son ideales para iluminar tu jardín de forma eficiente. Cuentan con 120 LEDs y se recargan automáticamente con la luz del sol para dar un toque acogedor a tus exteriores. 🌿",
-      "post_en": "These decorative solar lights with a firework design are ideal for efficiently illuminating your garden. They feature 120 LEDs and automatically recharge with sunlight to add a cozy touch to your outdoor spaces. 🌿",
-      "price_new": 3.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 88.6,
-      "rating": 4.3,
-      "condition": "code",
-      "code": "UTQ0GP1C",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71ujWTpiZJL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0D4QJBJ2K/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20461530",
-      "published_at": "2026-12-03T04:15:49+00:00",
-      "revalidated_at": "2026-12-03T18:30:58+00:00"
     }
   ]
 }
