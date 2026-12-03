@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-03T08:15:47+00:00",
+  "generated_at": "2026-12-03T08:31:00+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0GQVKVFXM",
+      "title": "Apple Watch Band - Sport Band - 40mm - Clementine - M/L at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.77,
+      "price_old": 31.37,
+      "currency": "USD",
+      "discount_pct": 52.9,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22756962.thumb",
+      "url": "https://amazon.com/dp/B0GQVKVFXM/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20466069",
+      "published_at": "2026-12-03T08:31:00+00:00",
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
+    },
     {
       "asin": "B0HLZ78JPD",
       "title": "8-Pack Jolilab Cream Eyeshadow Stick Set (Nude Glow)",
@@ -156,28 +178,6 @@
       "deal_key": "sd:20463534",
       "published_at": "2026-12-03T07:00:38+00:00",
       "revalidated_at": "2026-12-03T07:00:38+00:00"
-    },
-    {
-      "asin": "B0G1Y9Q8SK",
-      "title": "DURATECH 4-Inch Mini Pliers Wrench, Adjustable Parallel Smooth Jaw Pliers w/ Custom Jaw Covers /",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 14.39,
-      "price_old": 57.0,
-      "currency": "USD",
-      "discount_pct": 74.8,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71xYEr6xxHL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G1Y9Q8SK/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20420598",
-      "published_at": "2026-12-03T06:30:41+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
     },
     {
       "asin": "B0GHGPV6K1",
@@ -683,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20464560",
       "published_at": "2026-12-03T04:30:55+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B01L8JJLLK",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20464668",
       "published_at": "2026-12-03T04:30:55+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0F3NKTSKM",
@@ -727,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461803",
       "published_at": "2026-12-03T04:30:55+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B09CYVCRHP",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460246",
       "published_at": "2026-12-03T04:15:49+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0779LZZDV",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20449188",
       "published_at": "2026-12-03T04:15:49+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0CYKKXM7M",
@@ -1321,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20464371",
       "published_at": "2026-12-03T02:15:39+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0FFS8DSX2",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20460309",
       "published_at": "2026-12-03T02:15:39+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0GHQ43F73",
@@ -1849,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461137",
       "published_at": "2026-12-03T00:01:00+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B000E39T3C",
@@ -1871,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456490",
       "published_at": "2026-12-03T00:01:00+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0CQKKR3GR",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20462538",
       "published_at": "2026-12-03T00:01:00+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0HCQSHPY1",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455536",
       "published_at": "2026-12-03T00:01:00+00:00",
-      "revalidated_at": "2026-12-03T06:30:41+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0DK7S667L",
@@ -2223,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20425938",
       "published_at": "2026-12-02T21:46:27+00:00",
-      "revalidated_at": "2026-12-03T06:15:40+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0HB5S3QQ8",
@@ -2245,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20462331",
       "published_at": "2026-12-02T21:46:27+00:00",
-      "revalidated_at": "2026-12-03T06:15:40+00:00"
+      "revalidated_at": "2026-12-03T08:31:00+00:00"
     },
     {
       "asin": "B0H5YR8P4K",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20462142",
       "published_at": "2026-12-02T19:15:40+00:00",
       "revalidated_at": "2026-12-03T08:15:47+00:00"
-    },
-    {
-      "asin": "B08KHSYKQH",
-      "title": "GEARWRENCH 20 Piece Phillips/Slotted/Torx Screwdriver Set | 80066H at Amazon",
-      "title_es": "Juego de Destornilladores GEARWRENCH de 20 piezas",
-      "headline": null,
-      "post": "Completo set de herramientas que incluye puntas Phillips, planas y Torx para todo tipo de trabajos de bricolaje. Diseñado con mangos ergonómicos y duraderos para uso profesional o doméstico.",
-      "post_en": "Comprehensive tool set including Phillips, slotted, and Torx tips for all kinds of DIY jobs. Designed with ergonomic, durable handles for professional or home use.",
-      "price_new": 49.97,
-      "price_old": 84.99,
-      "currency": "USD",
-      "discount_pct": 41.2,
-      "rating": null,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22742010.thumb",
-      "url": "https://amazon.com/dp/B08KHSYKQH/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20460351",
-      "published_at": "2026-12-02T19:00:46+00:00",
-      "revalidated_at": "2026-12-03T08:00:50+00:00"
     }
   ]
 }
