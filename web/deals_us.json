@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T05:00:33+00:00",
+  "generated_at": "2026-12-04T05:15:41+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
     {
       "asin": "B0GXVQSHQY",
@@ -190,11 +190,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 80.4,
-      "rating": null,
+      "rating": 4.5,
       "condition": "coupon",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/5/6/4/5/1/8/7/450x450/22767990.thumb",
+      "image": "https://m.media-amazon.com/images/I/71gzk+46rAL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0C3JYW4QY/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20470176",
@@ -234,11 +234,11 @@
       "price_old": 99.99,
       "currency": "USD",
       "discount_pct": 34.0,
-      "rating": null,
+      "rating": 4.4,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/1/6/8/2/2/0/450x450/22766064.thumb",
+      "image": "https://m.media-amazon.com/images/I/71cU2UZWQYL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GVRZ3F74/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20469414",
@@ -268,28 +268,6 @@
       "revalidated_at": "2026-12-04T03:30:35+00:00"
     },
     {
-      "asin": "B0FF59LBYZ",
-      "title": "Amazon Essentials Men's Modern Oversized-Fit Heavyweight Parka Jacket, Dark Teal Green",
-      "title_es": "Amazon Essentials Chaqueta Parka Oversize de Gran Peso para Hombre, Verde Troncado Oscuro",
-      "headline": null,
-      "post": "Una parka de diseño amplio y tejido resistente ideal para los días más fríos del invierno. Cuenta con un corte moderno y cómodo, perfecta para el uso diario en la ciudad. 🧥",
-      "post_en": "An oversized and heavy-duty parka designed for the coldest winter days. It features a modern, comfortable cut that is perfect for everyday city wear. 🧥",
-      "price_new": 11.18,
-      "price_old": 95.3,
-      "currency": "USD",
-      "discount_pct": 88.3,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/619HvTK3jXL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FF59LBYZ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20471334",
-      "published_at": "2026-12-04T03:15:48+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
-    },
-    {
       "asin": "B0HCBFTW3L",
       "title": "Santa Claus Hot Air Balloon Battery Operated LED Christmas Light w/ Remote",
       "title_es": "Luz de Navidad LED a Pilas con Diseño de Papá Noel en Globo Aerostático y Mando a Distancia",
@@ -300,16 +278,16 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "Y54FFCC6",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/3/4/4/9/450x450/22760433.thumb",
+      "image": "https://m.media-amazon.com/images/I/711EBdM2cCL._AC_SL1254_.jpg",
       "url": "https://amazon.com/dp/B0HCBFTW3L/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20467398",
       "published_at": "2026-12-04T03:15:48+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0GSBZLTFH",
@@ -331,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20445156",
       "published_at": "2026-12-04T03:15:48+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0FX9TJNX1",
@@ -366,11 +344,11 @@
       "price_old": 79.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.5,
       "condition": null,
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/22761297.thumb",
+      "image": "https://m.media-amazon.com/images/I/71+Av7sTGKL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FK15B1FH/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20467785",
@@ -1343,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463168",
       "published_at": "2026-12-03T23:01:01+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0G1LM5WST",
@@ -1365,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20468577",
       "published_at": "2026-12-03T22:46:43+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0DQLLPYGM",
@@ -1387,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20465271",
       "published_at": "2026-12-03T22:46:43+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0795DP124",
@@ -1409,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20457120",
       "published_at": "2026-12-03T22:46:43+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0FL3RG47P",
@@ -1651,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467233",
       "published_at": "2026-12-03T21:00:45+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B000N37EDA",
@@ -1783,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467731",
       "published_at": "2026-12-03T20:15:56+00:00",
-      "revalidated_at": "2026-12-04T03:00:47+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0FLFX5L91",
@@ -2025,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20412906",
       "published_at": "2026-12-03T19:00:58+00:00",
-      "revalidated_at": "2026-12-04T03:15:48+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0G7DG3HP4",
@@ -2113,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466504",
       "published_at": "2026-12-03T18:30:58+00:00",
-      "revalidated_at": "2026-12-04T03:00:47+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0FH4S2VK6",
@@ -2377,7 +2355,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20464530",
       "published_at": "2026-12-03T16:15:55+00:00",
-      "revalidated_at": "2026-12-04T03:00:47+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0FPYPJL2S",
@@ -2399,7 +2377,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467104",
       "published_at": "2026-12-03T16:15:55+00:00",
-      "revalidated_at": "2026-12-04T03:00:47+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B0H3YRXCBN",
@@ -2531,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463069",
       "published_at": "2026-12-03T16:00:50+00:00",
-      "revalidated_at": "2026-12-04T03:00:47+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B07XRYFZ3R",
@@ -2553,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466555",
       "published_at": "2026-12-03T16:00:50+00:00",
-      "revalidated_at": "2026-12-04T03:00:47+00:00"
+      "revalidated_at": "2026-12-04T05:15:41+00:00"
     },
     {
       "asin": "B08T8DSHYV",
