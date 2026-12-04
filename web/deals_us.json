@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-04T20:30:49+00:00",
+  "generated_at": "2026-12-04T20:45:44+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B01N1V0Q6Q",
+      "title": "French Toast Men's Pique Polo Shirt (Light Blue, Burgundy | Sizes S-L) from",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 2.88,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 91.8,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/22782936.thumb",
+      "url": "https://amazon.com/dp/B01N1V0Q6Q/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20475795",
+      "published_at": "2026-12-04T20:45:44+00:00",
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
+    },
     {
       "asin": "B08CX9YC4X",
       "title": "Connectable 88Ft 240 LED Christmas String Lights (Warm White)",
@@ -124,11 +146,11 @@
       "price_old": 129.78,
       "currency": "USD",
       "discount_pct": 69.2,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": "R3T37RAH",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/9/3/0/4/6/1/9/450x450/22784904.thumb",
+      "image": "https://m.media-amazon.com/images/I/81K4nvTuTHL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HCYY4C9N/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20476476",
@@ -464,50 +486,6 @@
       "deal_key": "sd:20475789",
       "published_at": "2026-12-04T18:45:53+00:00",
       "revalidated_at": "2026-12-04T18:45:53+00:00"
-    },
-    {
-      "asin": "B09PLPJRKB",
-      "title": "35.4\" x 15.7\" YouTheFan NCAA South Carolina Gamecocks Desk Pad",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 8.73,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 75.1,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/7/9/2/9/3/0/2/450x450/22719333.thumb",
-      "url": "https://amazon.com/dp/B09PLPJRKB/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20450823",
-      "published_at": "2026-12-04T18:30:39+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
-    },
-    {
-      "asin": "B001ASWCP2",
-      "title": "Caldwell E-MAX Adult Electronic Hearing Protection Earmuffs, 21 NRR, Green",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 17.0,
-      "price_old": 35.99,
-      "currency": "USD",
-      "discount_pct": 52.8,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/91fKKXrfgjL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B001ASWCP2/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20472525",
-      "published_at": "2026-12-04T18:30:39+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
     },
     {
       "asin": "B0DQSMZ517",
@@ -969,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473419",
       "published_at": "2026-12-04T16:30:45+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0H2XRPHKV",
@@ -991,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20474628",
       "published_at": "2026-12-04T16:30:45+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0G52FJHWJ",
@@ -1343,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20472606",
       "published_at": "2026-12-04T14:45:52+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B08YZ6L1B5",
@@ -1695,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473947",
       "published_at": "2026-12-04T12:45:41+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B00SOU6LR4",
@@ -1717,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473401",
       "published_at": "2026-12-04T12:45:41+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0D162MSY9",
@@ -1739,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473743",
       "published_at": "2026-12-04T12:45:41+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0C6L87WJJ",
@@ -1805,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473698",
       "published_at": "2026-12-04T12:31:08+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0FGKMPYHD",
@@ -1827,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20472738",
       "published_at": "2026-12-04T12:31:08+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0CLYPSRXY",
@@ -2047,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20464518",
       "published_at": "2026-12-04T10:15:57+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0DZHR44J9",
@@ -2179,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20472771",
       "published_at": "2026-12-04T08:30:38+00:00",
-      "revalidated_at": "2026-12-04T18:30:39+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B07DQ5B2MP",
@@ -2531,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469318",
       "published_at": "2026-12-04T03:45:38+00:00",
-      "revalidated_at": "2026-12-04T18:15:50+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0GVRZ3F74",
@@ -2553,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469414",
       "published_at": "2026-12-04T03:45:38+00:00",
-      "revalidated_at": "2026-12-04T18:15:50+00:00"
+      "revalidated_at": "2026-12-04T20:45:44+00:00"
     },
     {
       "asin": "B0HCBFTW3L",
