@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-04T13:00:43+00:00",
+  "generated_at": "2026-12-04T13:16:09+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B0CQMW7KSQ",
+      "title": "wet n wild Color Icon Cream Eyeliner & Eyeshadow Multi-Stick (Various Colors)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 1.84,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 94.7,
+      "rating": 4.2,
+      "condition": "prime",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/71ymVM09OsL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CQMW7KSQ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20472894",
+      "published_at": "2026-12-04T13:16:09+00:00",
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
+    },
+    {
+      "asin": "B0CXQ7PZRK",
+      "title": "Conair Scalp Care Detangling Hair Brush, Standard, Coral Pink",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 2.24,
+      "price_old": 10.99,
+      "currency": "USD",
+      "discount_pct": 79.6,
+      "rating": 4.5,
+      "condition": null,
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/71d66Eron5L._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CXQ7PZRK/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20472795",
+      "published_at": "2026-12-04T13:16:09+00:00",
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
+    },
+    {
+      "asin": "B00164QTY0",
+      "title": "6-Cup Imusa USA Aluminum Stovetop Espresso and Coffee Maker (Silver) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 8.62,
+      "price_old": 14.57,
+      "currency": "USD",
+      "discount_pct": 40.8,
+      "rating": 5.0,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/41auXwZL3hL._AC_SL1080_.jpg",
+      "url": "https://amazon.com/dp/B00164QTY0/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20473779",
+      "published_at": "2026-12-04T13:16:09+00:00",
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
+    },
+    {
+      "asin": "B0F5VCCG5W",
+      "title": "NADAIIN D20 Portable Bluetooth Mini Thermal Sticker Maker w/ Paper",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 9.99,
+      "price_old": 16.99,
+      "currency": "USD",
+      "discount_pct": 41.2,
+      "rating": 4.3,
+      "condition": "code",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71Qg5Fpnu9L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0F5VCCG5W/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20468949",
+      "published_at": "2026-12-04T13:16:09+00:00",
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
+    },
+    {
+      "asin": "B0HF478B8L",
+      "title": "Jasion RetroVolt Electric Bike",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 529.99,
+      "price_old": 803.0,
+      "currency": "USD",
+      "discount_pct": 34.0,
+      "rating": 4.3,
+      "condition": null,
+      "code": null,
+      "category": "Deporte y Fitness",
+      "image": "https://m.media-amazon.com/images/I/81DtSrK-DPL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0HF478B8L/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20472513",
+      "published_at": "2026-12-04T13:16:09+00:00",
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
+    },
     {
       "asin": "B0HGFWP94G",
       "title": "Cordless Heated Knee Massager w/ 5 Heat Levels & 3 Vibration Modes",
@@ -331,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20470143",
       "published_at": "2026-12-04T11:15:56+00:00",
-      "revalidated_at": "2026-12-04T11:15:56+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0GD17VH55",
@@ -353,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473566",
       "published_at": "2026-12-04T11:15:56+00:00",
-      "revalidated_at": "2026-12-04T11:15:56+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0CG6LMQHH",
@@ -1013,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467776",
       "published_at": "2026-12-04T03:00:47+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0FK15B1FH",
@@ -1035,7 +1145,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467785",
       "published_at": "2026-12-04T03:00:47+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0DFY9SRZX",
@@ -1167,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20470569",
       "published_at": "2026-12-04T02:46:13+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0DT4D9BQF",
@@ -1189,7 +1299,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467284",
       "published_at": "2026-12-04T02:46:13+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0FKJLLJR3",
@@ -1563,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20418912",
       "published_at": "2026-12-04T00:45:41+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0FYFFPJNS",
@@ -1827,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467344",
       "published_at": "2026-12-04T00:00:55+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0GSVJJ361",
@@ -1849,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467239",
       "published_at": "2026-12-04T00:00:55+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0HJ8HDZL7",
@@ -2421,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466570",
       "published_at": "2026-12-03T20:00:50+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
+      "revalidated_at": "2026-12-04T13:16:09+00:00"
     },
     {
       "asin": "B0GXYF49GX",
@@ -2532,94 +2642,6 @@
       "deal_key": "sd:20464809",
       "published_at": "2026-12-03T19:15:49+00:00",
       "revalidated_at": "2026-12-04T12:15:31+00:00"
-    },
-    {
-      "asin": "B0FP1W6Z3V",
-      "title": "wegear 45W Dual USB-C GaN Wall Charger w/ PPS (Black)",
-      "title_es": "Cargador de pared USB-C GaN doble de 45W wegear con PPS (Negro)",
-      "headline": null,
-      "post": "Un cargador compacto con tecnología GaN y dos puertos USB-C que permite cargar varios dispositivos de forma eficiente y rápida. Es un accesorio excelente para optimizar el espacio en el escritorio o para llevar en la mochila. 🔌",
-      "post_en": "A compact charger featuring GaN technology and dual USB-C ports that allows you to power multiple devices efficiently and quickly. It is an excellent accessory to optimize desk space or to carry in your backpack. 🔌",
-      "price_new": 8.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 74.3,
-      "rating": 4.7,
-      "condition": "code",
-      "code": "7W57ADYG",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/51PZavkLR2L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FP1W6Z3V/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20467872",
-      "published_at": "2026-12-03T19:15:49+00:00",
-      "revalidated_at": "2026-12-04T12:31:08+00:00"
-    },
-    {
-      "asin": "B0DBDKT4QC",
-      "title": "9L Hotor Insulated Lunch Bag (Black)",
-      "title_es": "Bolsa térmica para almuerzo Hotor de 9L (Negro)",
-      "headline": null,
-      "post": "Esta bolsa isotérmica ofrece una capacidad de 9 litros y un buen aislamiento para mantener tus comidas y bebidas a la temperatura adecuada. Es muy útil para llevar el almuerzo al trabajo, la universidad o de excursión. 🥪",
-      "post_en": "This insulated lunch bag offers a 9-liter capacity and solid thermal insulation to keep your meals and drinks at the right temperature. It is very useful for bringing lunch to work, college, or on outdoor trips. 🥪",
-      "price_new": 4.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 85.7,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "26DEC50FF",
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/81lvfW+5XxL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DBDKT4QC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20468730",
-      "published_at": "2026-12-03T19:15:49+00:00",
-      "revalidated_at": "2026-12-04T13:00:43+00:00"
-    },
-    {
-      "asin": "B0GC5FYNLZ",
-      "title": "PINSPARK Men's UPF 50+ Long Sleeve Sun Protection Hoodie",
-      "title_es": "Sudadera con capucha y protección solar UPF 50+ de manga larga PINSPARK para hombre",
-      "headline": null,
-      "post": "Una prenda ligera de manga larga diseñada con protección solar UPF 50+ para cuidar tu piel al aire libre. Resulta muy cómoda para correr, hacer senderismo o practicar deportes bajo el sol. ☀️",
-      "post_en": "A lightweight long-sleeve garment designed with UPF 50+ sun protection to shield your skin outdoors. It is very comfortable for running, hiking, or practicing sports under the sun. ☀️",
-      "price_new": 8.99,
-      "price_old": 14.99,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 4.4,
-      "condition": "code",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/71fCRA995NL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GC5FYNLZ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20460192",
-      "published_at": "2026-12-03T19:15:49+00:00",
-      "revalidated_at": "2026-12-04T13:00:43+00:00"
-    },
-    {
-      "asin": "B0H5RNFNQL",
-      "title": "1000-Pc Buffalo Games Pokémon Pixel Rainbow Jigsaw Puzzle at Amazon",
-      "title_es": "Puzzle de 1000 piezas Pokémon Pixel Rainbow de Buffalo Games en Amazon",
-      "headline": null,
-      "post": "Un divertido rompecabezas de 1000 piezas con un colorido diseño pixelado de Pokémon para disfrutar en los momentos libres. Es una actividad excelente tanto para aficionados a los puzzles como para los fans de la saga. 🧩",
-      "post_en": "A fun 1000-piece jigsaw puzzle featuring a colorful pixelated Pokémon design to enjoy during your free time. It is an excellent activity for both puzzle enthusiasts and fans of the franchise alike. 🧩",
-      "price_new": 12.97,
-      "price_old": 60.0,
-      "currency": "USD",
-      "discount_pct": 78.4,
-      "rating": 5.0,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/91LGrtuQHtL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0H5RNFNQL/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20412906",
-      "published_at": "2026-12-03T19:00:58+00:00",
-      "revalidated_at": "2026-12-04T11:45:28+00:00"
     }
   ]
 }
