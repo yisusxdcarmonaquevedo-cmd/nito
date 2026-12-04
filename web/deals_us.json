@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-04T12:31:08+00:00",
+  "generated_at": "2026-12-04T12:45:41+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0FWD1MS82",
+      "title": "13\" Apple iPad Pro 256GB WiFi Ultra Retina XDR Display (M5) Tablet at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 108.0,
+      "price_old": 722.0,
+      "currency": "USD",
+      "discount_pct": 85.0,
+      "rating": 4.5,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71W1m-Bj9sL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FWD1MS82/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20473947",
+      "published_at": "2026-12-04T12:45:41+00:00",
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
+    },
+    {
+      "asin": "B00SOU6LR4",
+      "title": "DeWALT 20V Max XR Oscillating Multi-Tool Kit w/ 2Ah Battery/Charger at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 99.0,
+      "price_old": 299.0,
+      "currency": "USD",
+      "discount_pct": 66.9,
+      "rating": 4.3,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/716To-rxGLL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B00SOU6LR4/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20473401",
+      "published_at": "2026-12-04T12:45:41+00:00",
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
+    },
+    {
+      "asin": "B0D162MSY9",
+      "title": "26\" Ugly Stik GX2 Ice Spinning Rod (Light)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 11.23,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 67.9,
+      "rating": 4.2,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/61hrJHq6OLL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0D162MSY9/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20473743",
+      "published_at": "2026-12-04T12:45:41+00:00",
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
+    },
+    {
+      "asin": "B0C6L87WJJ",
+      "title": "Lee Women's Ultra Lux Comfort Any Wear Straight Leg Pants (Various) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.32,
+      "price_old": 36.9,
+      "currency": "USD",
+      "discount_pct": 61.2,
+      "rating": 4.3,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/51OnAGPVRLL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0C6L87WJJ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20473224",
+      "published_at": "2026-12-04T12:45:41+00:00",
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
+    },
+    {
+      "asin": "B0C5S1DQLQ",
+      "title": "7-Port D-Link 2.5GB Unmanaged Gaming Switch with 2 x 2.5G, 5 x 10/100/1000 Mbps (DMS-107) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 29.99,
+      "price_old": 49.99,
+      "currency": "USD",
+      "discount_pct": 40.0,
+      "rating": 4.6,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/5165jAo-JnL._AC_SL1488_.jpg",
+      "url": "https://amazon.com/dp/B0C5S1DQLQ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20473185",
+      "published_at": "2026-12-04T12:45:41+00:00",
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
+    },
     {
       "asin": "B0FJRQC5LZ",
       "title": "OLANLY 30\"x20\" Memory Foam Bath Mat (Grey)",
@@ -265,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20472570",
       "published_at": "2026-12-04T10:45:48+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0FMS84RFJ",
@@ -661,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20470194",
       "published_at": "2026-12-04T04:45:39+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B01EA5ZHIA",
@@ -683,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20470251",
       "published_at": "2026-12-04T04:45:39+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0CYHG8CS2",
@@ -903,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469156",
       "published_at": "2026-12-04T02:46:13+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0BP843Y9K",
@@ -925,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469498",
       "published_at": "2026-12-04T02:46:13+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0D23YD93D",
@@ -947,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469762",
       "published_at": "2026-12-04T02:46:13+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0DG93MZCR",
@@ -969,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463915",
       "published_at": "2026-12-04T02:46:13+00:00",
-      "revalidated_at": "2026-12-04T10:45:48+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0D6GLDG15",
@@ -1585,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430678",
       "published_at": "2026-12-04T00:15:38+00:00",
-      "revalidated_at": "2026-12-04T10:30:37+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0F83S6328",
@@ -1607,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20465337",
       "published_at": "2026-12-04T00:00:55+00:00",
-      "revalidated_at": "2026-12-04T10:30:37+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0FMJWT4R8",
@@ -2355,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20465367",
       "published_at": "2026-12-03T19:30:53+00:00",
-      "revalidated_at": "2026-12-04T10:30:37+00:00"
+      "revalidated_at": "2026-12-04T12:45:41+00:00"
     },
     {
       "asin": "B0BX8NQBJS",
@@ -2532,116 +2642,6 @@
       "deal_key": "sd:20464755",
       "published_at": "2026-12-03T18:46:42+00:00",
       "revalidated_at": "2026-12-04T12:15:31+00:00"
-    },
-    {
-      "asin": "B0DP4VLSZ6",
-      "title": "3-Pack Woven Cotton Storage Baskets (13\"x9.8\"x8.6\")",
-      "title_es": "Pack de 3 cestas de almacenamiento de algodón tejido (13\"x9.8\"x8.6\")",
-      "headline": null,
-      "post": "Este pack de tres cestas de algodón tejido es ideal para mantener cualquier estancia ordenada con un toque natural. Cuentan con unas medidas prácticas y son perfectas para organizar estanterías, armarios o el salón 🧺.",
-      "post_en": "This set of three woven cotton storage baskets is ideal for keeping any room organized with a natural touch. They feature practical dimensions and are perfect for tidying up shelves, closets, or the living room 🧺.",
-      "price_new": 14.29,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 59.2,
-      "rating": 4.8,
-      "condition": "coupon",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81bfv09Z7cL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DP4VLSZ6/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20466504",
-      "published_at": "2026-12-03T18:30:58+00:00",
-      "revalidated_at": "2026-12-04T11:45:28+00:00"
-    },
-    {
-      "asin": "B0FH4S2VK6",
-      "title": "2-Pack wegear 30W GaN USB-C Wall Charger w/ PD 3.0 (2 Colors)",
-      "title_es": "Pack de 2 cargadores de pared wegear 30W GaN USB-C",
-      "headline": null,
-      "post": "Este pack incluye dos adaptadores de carga rápida con tecnología GaN y Power Delivery 3.0 para tus dispositivos. Es una opción muy práctica y compacta para quienes necesitan cargar el móvil o la tablet de forma eficiente en casa o de viaje 🔌.",
-      "post_en": "This bundle features two compact wall chargers with GaN technology and Power Delivery 3.0 for your devices. It is a very practical option for anyone needing efficient charging at home or while traveling 🔌.",
-      "price_new": 4.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 85.7,
-      "rating": 4.6,
-      "condition": "code",
-      "code": "KZJEVX77",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61rPoa5oYyL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FH4S2VK6/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20467845",
-      "published_at": "2026-12-03T17:46:48+00:00",
-      "revalidated_at": "2026-12-04T11:00:48+00:00"
-    },
-    {
-      "asin": "B0GR19L8YJ",
-      "title": "15.3\" Apple MacBook Air (Starlight, 2026): M5 10-Core Chip, 24GB RAM, 1TB SSD",
-      "title_es": "Apple MacBook Air 15,3\" (Color Blanco Estrella, 2026): Chip M5 de 10 núcleos, 24 GB de RAM, 1 TB SSD",
-      "headline": null,
-      "post": "Un portátil potente y de gran pantalla equipado con el avanzado chip M5 y una amplia capacidad de almacenamiento. Está diseñado para profesionales y usuarios exigentes que buscan rendimiento fluido y diseño elegante.",
-      "post_en": "A powerful large-screen laptop equipped with the advanced M5 chip and generous storage capacity. It is designed for professionals and demanding users looking for smooth performance and sleek design.",
-      "price_new": 159.0,
-      "price_old": 775.0,
-      "currency": "USD",
-      "discount_pct": 79.5,
-      "rating": 3.2,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71KDwOe39jL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GR19L8YJ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20468334",
-      "published_at": "2026-12-03T17:46:48+00:00",
-      "revalidated_at": "2026-12-04T11:15:56+00:00"
-    },
-    {
-      "asin": "B0C3TGRLLM",
-      "title": "DEWALT 20V MAX Cordless Drill Driver Set with Battery, Charger (DCD777D1) | 1/2 In, 2 Speed, 2.0 Ah Battery",
-      "title_es": "Taladro atornillador inalámbrico DEWALT 20V MAX con batería y cargador",
-      "headline": null,
-      "post": "Este set incluye un taladro versátil de dos velocidades con diseño compacto y batería de 2.0 Ah. Es una herramienta indispensable tanto para proyectos de bricolaje en casa como para trabajos de carpintería más exigentes 🛠️.",
-      "post_en": "This set includes a versatile two-speed drill with a compact design and a 2.0 Ah battery. It is an essential tool for both home DIY projects and more demanding woodworking tasks 🛠️.",
-      "price_new": 99.0,
-      "price_old": 179.0,
-      "currency": "USD",
-      "discount_pct": 44.7,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/715+r4lU6mL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0C3TGRLLM/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20455374",
-      "published_at": "2026-12-03T17:46:48+00:00",
-      "revalidated_at": "2026-12-04T11:15:56+00:00"
-    },
-    {
-      "asin": "B0CNTH3F7P",
-      "title": "Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods (Black)",
-      "title_es": "Estación de carga inalámbrica MagSafe 3 en 1 Ouotoo para iPhone, Apple Watch y AirPods",
-      "headline": null,
-      "post": "Un soporte de carga elegante que permite alimentar tu iPhone, reloj y auriculares al mismo tiempo en un solo espacio. Es el accesorio ideal para mantener tu mesita de noche o escritorio ordenados y libres de cables 📱.",
-      "post_en": "A sleek charging stand that powers your iPhone, watch, and earbuds simultaneously in one organized space. It is the ideal accessory to keep your nightstand or desk neat and cable-free 📱.",
-      "price_new": 10.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 68.6,
-      "rating": 4.5,
-      "condition": "code",
-      "code": "L72GKVOX",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/610SnSgWPkL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CNTH3F7P/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20468241",
-      "published_at": "2026-12-03T17:31:49+00:00",
-      "revalidated_at": "2026-12-04T11:15:56+00:00"
     }
   ]
 }
