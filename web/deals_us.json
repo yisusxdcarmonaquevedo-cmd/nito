@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-04T09:30:51+00:00",
+  "generated_at": "2026-12-04T09:45:56+00:00",
   "market": "us",
-  "count": 118,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B003ES5MDU",
+      "title": "Wera WER118064 05118064001 Kraftform Micro 2054 Hexagon Electronics Precision Screwdriver, 1.3mm Head, 40mm Blade Length at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 5.93,
+      "price_old": 9.7,
+      "currency": "USD",
+      "discount_pct": 38.9,
+      "rating": 4.8,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/31MAhqShujL._SL1000_.jpg",
+      "url": "https://amazon.com/dp/B003ES5MDU/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20470932",
+      "published_at": "2026-12-04T09:45:56+00:00",
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
+    },
     {
       "asin": "B0FLLM4GBC",
       "title": "Arlo Essential Indoor Pan Tilt Zoom Security Camera 2K Wired - 1-Cam",
@@ -111,7 +133,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20472759",
       "published_at": "2026-12-04T07:45:32+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0CLYQXY9H",
@@ -221,7 +243,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20471079",
       "published_at": "2026-12-04T05:45:47+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0FDPMV8PK",
@@ -419,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20471328",
       "published_at": "2026-12-04T03:45:38+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0C3JYW4QY",
@@ -441,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20470176",
       "published_at": "2026-12-04T03:45:38+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0HC3BC78M",
@@ -463,7 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469318",
       "published_at": "2026-12-04T03:45:38+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0GVRZ3F74",
@@ -485,7 +507,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20469414",
       "published_at": "2026-12-04T03:45:38+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0HCBFTW3L",
@@ -947,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467392",
       "published_at": "2026-12-04T01:45:37+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0BCW4YMR8",
@@ -969,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20470857",
       "published_at": "2026-12-04T01:30:48+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B07KSL2G54",
@@ -991,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467128",
       "published_at": "2026-12-04T01:30:48+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0DR9FVRJM",
@@ -1224,11 +1246,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 74.2,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/22754964.thumb",
+      "image": "https://m.media-amazon.com/images/I/71tsQ7RjUPL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B003ES5ST8/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20465121",
@@ -1246,11 +1268,11 @@
       "price_old": 19.99,
       "currency": "USD",
       "discount_pct": 64.6,
-      "rating": null,
+      "rating": 4.4,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/4/0/4/3/1/7/8/450x450/22670358.thumb",
+      "image": "https://m.media-amazon.com/images/I/61q0vgZNu+L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FGVDGHP7/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20430678",
@@ -1761,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20462319",
       "published_at": "2026-12-03T21:15:56+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0H958ZSXW",
@@ -1783,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20468976",
       "published_at": "2026-12-03T21:15:56+00:00",
-      "revalidated_at": "2026-12-04T07:45:32+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0DRW6GBBH",
@@ -2553,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467611",
       "published_at": "2026-12-03T16:15:55+00:00",
-      "revalidated_at": "2026-12-04T07:31:00+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B01BNDNIX8",
@@ -2575,7 +2597,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466945",
       "published_at": "2026-12-03T16:15:55+00:00",
-      "revalidated_at": "2026-12-04T07:31:00+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     },
     {
       "asin": "B0D4NK52ZX",
@@ -2597,7 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467002",
       "published_at": "2026-12-03T16:15:55+00:00",
-      "revalidated_at": "2026-12-04T07:31:00+00:00"
+      "revalidated_at": "2026-12-04T09:45:56+00:00"
     }
   ]
 }
