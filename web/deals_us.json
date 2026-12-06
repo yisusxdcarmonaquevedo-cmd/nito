@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-06T18:46:16+00:00",
+  "generated_at": "2026-12-06T19:00:50+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B0BQPNMXQV",
+      "title": "JBL Vibe Beam - True Wireless Earbuds - Black",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 29.95,
+      "price_old": 49.95,
+      "currency": "USD",
+      "discount_pct": 40.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/3/5/7/5/0/9/1/3/450x450/22808967.thumb",
+      "url": "https://amazon.com/dp/B0BQPNMXQV/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20486088",
+      "published_at": "2026-12-06T19:00:50+00:00",
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
+    },
     {
       "asin": "B082J4V43W",
       "title": "36-Pack JOYIN Neon Valentine's Day Gift Cards w/ Glow Stick Bracelets",
@@ -620,28 +642,6 @@
       "revalidated_at": "2026-12-06T17:15:49+00:00"
     },
     {
-      "asin": "B00ME8PH4U",
-      "title": "12-Ct 84-Pk Nescafe Clasico Dark Roast Instant Coffee",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 8.32,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 76.2,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81fJh5xe52L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B00ME8PH4U/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20486838",
-      "published_at": "2026-12-06T15:01:02+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
-    },
-    {
       "asin": "B0G41L9SNM",
       "title": "Moleskine 2026-27 18-Month Large Weekly Planner Softcover (Scarlet Red)",
       "title_es": null,
@@ -661,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485632",
       "published_at": "2026-12-06T15:01:02+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0GGJ7334B",
@@ -683,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20452368",
       "published_at": "2026-12-06T15:01:02+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0B7844KWF",
@@ -903,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486196",
       "published_at": "2026-12-06T13:00:52+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0FXNKVYDD",
@@ -925,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20482530",
       "published_at": "2026-12-06T13:00:52+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B00JHKSMG8",
@@ -1299,7 +1299,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20484576",
       "published_at": "2026-12-06T09:15:40+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0FH5DPB28",
@@ -1321,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485050",
       "published_at": "2026-12-06T09:15:40+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B00027D0DU",
@@ -1409,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467737",
       "published_at": "2026-12-06T09:00:47+00:00",
-      "revalidated_at": "2026-12-06T17:00:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0040B9NOY",
@@ -1940,28 +1940,6 @@
       "revalidated_at": "2026-12-06T18:46:16+00:00"
     },
     {
-      "asin": "B0HC6YMGJ5",
-      "title": "WWB 100W GaN USB-C Wall Charger w/ 10' 100W USB-C Cable",
-      "title_es": "Cargador de pared USB-C WWB de 100W GaN con cable de 3 metros",
-      "headline": null,
-      "post": "Este cargador compacto de nitruro de galio incluye un cable largo de alta potencia para cargar rápidamente ordenadores y móviles. Es ideal para quienes buscan una solución de carga eficiente y versátil para el día a día 🔌.",
-      "post_en": "This compact gallium nitride charger includes a long, high-power cable to quickly charge laptops and phones. It is ideal for those looking for an efficient and versatile daily charging solution 🔌.",
-      "price_new": 12.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 62.9,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "K4SHYLFT",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61wec20Xl3L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HC6YMGJ5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20484483",
-      "published_at": "2026-12-06T04:30:37+00:00",
-      "revalidated_at": "2026-12-06T16:45:48+00:00"
-    },
-    {
       "asin": "B0FWY14L6L",
       "title": "8-Outlet CCCEI GFCI Heavy Duty Power Strip (Grey)",
       "title_es": "Regleta de enchufes de alta resistencia CCCEI GFCI con 8 tomas (Gris)",
@@ -1981,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483313",
       "published_at": "2026-12-06T04:30:37+00:00",
-      "revalidated_at": "2026-12-06T16:45:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0FJR861DF",
@@ -2267,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483604",
       "published_at": "2026-12-06T02:45:27+00:00",
-      "revalidated_at": "2026-12-06T16:45:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0DJV8DCNM",
@@ -2289,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20479764",
       "published_at": "2026-12-06T02:43:34+00:00",
-      "revalidated_at": "2026-12-06T16:45:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0GWLTJB21",
@@ -2311,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20480979",
       "published_at": "2026-12-06T02:43:34+00:00",
-      "revalidated_at": "2026-12-06T16:45:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0CGRRG61M",
@@ -2333,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20481117",
       "published_at": "2026-12-06T02:43:34+00:00",
-      "revalidated_at": "2026-12-06T16:45:48+00:00"
+      "revalidated_at": "2026-12-06T19:00:50+00:00"
     },
     {
       "asin": "B0H3N62PGG",
@@ -2620,28 +2598,6 @@
       "deal_key": "sd:20481249",
       "published_at": "2026-12-06T00:31:02+00:00",
       "revalidated_at": "2026-12-06T18:30:40+00:00"
-    },
-    {
-      "asin": "B06VW6V3Y4",
-      "title": "CITIZEN Men's Eco-Drive Sport Casual 42mm Stainless Steel BM6988-57E",
-      "title_es": "Reloj CITIZEN Eco-Drive Sport Casual de 42 mm en acero inoxidable para hombre BM6988-57E",
-      "headline": null,
-      "post": "Un reloj deportivo y casual de acero inoxidable que funciona con tecnología Eco-Drive, capturando la luz para cargarse sin necesidad de pilas. Es una opción elegante y práctica para el uso diario ⌚.",
-      "post_en": "A sporty and casual stainless steel watch powered by Eco-Drive technology, capturing light to charge without the need for batteries. It is an elegant and practical choice for daily wear ⌚.",
-      "price_new": 220.99,
-      "price_old": 395.0,
-      "currency": "USD",
-      "discount_pct": 44.1,
-      "rating": 4.0,
-      "condition": null,
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/81TCNsvKHhL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B06VW6V3Y4/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20482650",
-      "published_at": "2026-12-06T00:31:02+00:00",
-      "revalidated_at": "2026-12-06T18:46:16+00:00"
     }
   ]
 }
