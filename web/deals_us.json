@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-06T05:30:34+00:00",
+  "generated_at": "2026-12-06T05:45:49+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0DKW9TJ23",
+      "title": "Resident Evil 7 biohazard Gold Edition (disc) - PlayStation 5 -",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 12.99,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 78.3,
+      "rating": 4.8,
+      "condition": "prime",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71v1iegFUaL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DKW9TJ23/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20484582",
+      "published_at": "2026-12-06T05:45:49+00:00",
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
+    },
+    {
+      "asin": "B0777SB22M",
+      "title": "$20 AMAZON Bodum Bistro Electric Blade Coffee Grinder, White",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 20.0,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 66.7,
+      "rating": 4.4,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/412j5GwsOBL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0777SB22M/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20481828",
+      "published_at": "2026-12-06T05:45:49+00:00",
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
+    },
+    {
+      "asin": "B0GRD8QNXZ",
+      "title": "NutriBullet Chill Ice Cream Maker w/ 5 Preset Programs & Two 16-Oz Pint Cups",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 69.8,
+      "price_old": 199.99,
+      "currency": "USD",
+      "discount_pct": 65.1,
+      "rating": 4.5,
+      "condition": "coupon",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71fuIlu8lOL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GRD8QNXZ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20484339",
+      "published_at": "2026-12-06T05:45:49+00:00",
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
+    },
+    {
+      "asin": "B0FH6PPQX6",
+      "title": "UUBARIS Furry House Slippers (Pink, 9-10 Women/8-9 Men)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 6.99,
+      "price_old": 14.99,
+      "currency": "USD",
+      "discount_pct": 53.4,
+      "rating": 4.4,
+      "condition": "prime",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/71UNTDoThaL._AC_SL1200_.jpg",
+      "url": "https://amazon.com/dp/B0FH6PPQX6/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20484282",
+      "published_at": "2026-12-06T05:45:49+00:00",
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
+    },
     {
       "asin": "B0FPRMJFHT",
       "title": "35.4-Inch LIZPARE Extended Mouse Pad (Various Colors)",
@@ -14,11 +102,11 @@
       "price_old": 9.99,
       "currency": "USD",
       "discount_pct": 50.1,
-      "rating": null,
+      "rating": 4.7,
       "condition": "prime",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22803255.thumb",
+      "image": "https://m.media-amazon.com/images/I/71mlHu7UTtL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FPRMJFHT/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20483967",
@@ -234,11 +322,11 @@
       "price_old": 39.19,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.4,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22801782.thumb",
+      "image": "https://m.media-amazon.com/images/I/61xfJGWMFML._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FWY14L6L/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20483313",
@@ -256,11 +344,11 @@
       "price_old": 9.99,
       "currency": "USD",
       "discount_pct": 50.1,
-      "rating": null,
+      "rating": 4.7,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22803315.thumb",
+      "image": "https://m.media-amazon.com/images/I/61FRxu8e6qL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FJR861DF/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20483982",
@@ -278,11 +366,11 @@
       "price_old": 18.99,
       "currency": "USD",
       "discount_pct": 47.4,
-      "rating": null,
+      "rating": 3.8,
       "condition": null,
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22783089.thumb",
+      "image": "https://m.media-amazon.com/images/I/714cqG3UPnL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H1MPFFT9/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20475813",
@@ -353,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20482839",
       "published_at": "2026-12-06T03:45:37+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B09N3LLPZS",
@@ -837,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20482278",
       "published_at": "2026-12-06T02:00:42+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0DZ3PXFGS",
@@ -859,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20479425",
       "published_at": "2026-12-06T02:00:42+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0DHLWV63G",
@@ -881,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483712",
       "published_at": "2026-12-06T02:00:42+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0CJDZVDJN",
@@ -1233,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20430933",
       "published_at": "2026-12-06T00:00:48+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B083Q3L3NX",
@@ -1255,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20480952",
       "published_at": "2026-12-06T00:00:48+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0GX5NG54G",
@@ -1277,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20481804",
       "published_at": "2026-12-06T00:00:48+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0BFH53W3C",
@@ -2069,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20480760",
       "published_at": "2026-12-05T17:45:32+00:00",
-      "revalidated_at": "2026-12-06T03:30:36+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0CD3C1Y1X",
@@ -2091,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20481321",
       "published_at": "2026-12-05T17:30:53+00:00",
-      "revalidated_at": "2026-12-06T03:30:36+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0DK4B4B43",
@@ -2465,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20480442",
       "published_at": "2026-12-05T15:45:53+00:00",
-      "revalidated_at": "2026-12-06T03:30:36+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0GK6KRLKP",
@@ -2531,7 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20481051",
       "published_at": "2026-12-05T15:31:02+00:00",
-      "revalidated_at": "2026-12-06T03:30:36+00:00"
+      "revalidated_at": "2026-12-06T05:45:49+00:00"
     },
     {
       "asin": "B0H3VLW3C3",
@@ -2554,94 +2642,6 @@
       "deal_key": "sd:20478405",
       "published_at": "2026-12-05T15:31:02+00:00",
       "revalidated_at": "2026-12-06T03:45:37+00:00"
-    },
-    {
-      "asin": "B0CNDCR749",
-      "title": "Klein Tools 93MCLS Self-Leveling Laser Level, Mini Cross-Line Level, 35-Ft at Amazon",
-      "title_es": "Nivel láser autonivelante Klein Tools 93MCLS",
-      "headline": null,
-      "post": "El nivel láser en cruz compacto Klein Tools 93MCLS ofrece autonivelación precisa hasta 35 pies para trabajos de alineación en interiores. Es una herramienta muy útil tanto para profesionales de la construcción como para proyectos de bricolaje en casa 📐.",
-      "post_en": "The Klein Tools 93MCLS compact cross-line laser level provides precise self-leveling up to 35 feet for indoor alignment tasks. It is a very useful tool for both construction professionals and DIY home projects 📐.",
-      "price_new": 39.98,
-      "price_old": 59.98,
-      "currency": "USD",
-      "discount_pct": 33.3,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/51Tpl0U0YNL._AC_SL1000_.jpg",
-      "url": "https://amazon.com/dp/B0CNDCR749/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20480409",
-      "published_at": "2026-12-05T15:31:02+00:00",
-      "revalidated_at": "2026-12-06T03:45:37+00:00"
-    },
-    {
-      "asin": "B0GM3WLRC9",
-      "title": "Campbell's Protein Italian Style Wedding Soup, 16.1 Oz & More~$2.13 With S&S @ Amazon",
-      "title_es": "Sopa italiana con albóndigas Campbell's Protein Wedding",
-      "headline": null,
-      "post": "La sopa Campbell's Protein Italian Style Wedding ofrece una opción reconfortante y rápida con un aporte extra de proteínas. Es perfecta para tener a mano una comida caliente y sencilla en cualquier momento 🍲.",
-      "post_en": "Campbell's Protein Italian Style Wedding soup offers a comforting and quick option with an extra boost of protein. It is perfect for keeping a simple and warm meal on hand at any time 🍲.",
-      "price_new": 2.13,
-      "price_old": 60.0,
-      "currency": "USD",
-      "discount_pct": 96.5,
-      "rating": 4.3,
-      "condition": "sns",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/81tyO9c14fL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GM3WLRC9/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20448243",
-      "published_at": "2026-12-05T15:00:52+00:00",
-      "revalidated_at": "2026-12-06T05:15:38+00:00"
-    },
-    {
-      "asin": "B0D2LS89YY",
-      "title": "Twister - Limited Edition Steelbook (4K Ultra HD + Digital) [4K UHD]",
-      "title_es": "Twister - Edición limitada Steelbook (4K Ultra HD + Digital)",
-      "headline": null,
-      "post": "Esta edición metálica limitada de Twister incluye formato 4K Ultra HD y copia digital para disfrutar de la acción con máxima definición. Es una pieza imprescindible para los coleccionistas de cine de catástrofes y clásicos de los 90 🌪️.",
-      "post_en": "This limited edition Steelbook of Twister includes 4K Ultra HD and a digital copy to enjoy the action in high definition. It is a must-have piece for collectors of disaster movies and 90s classics 🌪️.",
-      "price_new": 19.99,
-      "price_old": 57.0,
-      "currency": "USD",
-      "discount_pct": 64.9,
-      "rating": 4.8,
-      "condition": null,
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/71bvFNr4RnL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0D2LS89YY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20480481",
-      "published_at": "2026-12-05T15:00:52+00:00",
-      "revalidated_at": "2026-12-06T05:30:34+00:00"
-    },
-    {
-      "asin": "B0BMHWZNGP",
-      "title": "1-Oz Natural Outcome 10% Mandelic Acid Facial Serum w/ Hyaluronic Acid",
-      "title_es": "Sérum facial Natural Outcome con ácido mandélico al 10% y ácido hialurónico",
-      "headline": null,
-      "post": "Este sérum facial combina ácido mandélico al 10% y ácido hialurónico para exfoliar suavemente la piel mientras la hidrata. Está formulado para mejorar la textura cutánea y aportar luminosidad al rostro ✨.",
-      "post_en": "This facial serum combines 10% mandelic acid and hyaluronic acid to gently exfoliate the skin while hydrating it. It is formulated to improve skin texture and bring radiance to the face ✨.",
-      "price_new": 12.71,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 63.7,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61GjVdQ2g2L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0BMHWZNGP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20478942",
-      "published_at": "2026-12-05T15:00:52+00:00",
-      "revalidated_at": "2026-12-06T05:30:34+00:00"
     }
   ]
 }
