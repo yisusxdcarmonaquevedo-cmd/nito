@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-06T23:00:46+00:00",
+  "generated_at": "2026-12-06T23:15:48+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B08SL1FD3P",
+      "title": "AFUN Tool Apron w/ Oversized Pockets",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 10.8,
+      "price_old": 18.0,
+      "currency": "USD",
+      "discount_pct": 40.0,
+      "rating": 4.6,
+      "condition": "sns",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71RNxdCW9YL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B08SL1FD3P/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20488257",
+      "published_at": "2026-12-06T23:15:48+00:00",
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
+    },
     {
       "asin": "B0BXB874ZB",
       "title": "13-Oz SheaMoisture Baby Manuka Honey & Lavender Shampoo & Bath Milk",
@@ -168,11 +190,11 @@
       "price_old": 39.99,
       "currency": "USD",
       "discount_pct": 30.0,
-      "rating": null,
+      "rating": 4.1,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22785582.thumb",
+      "image": "https://m.media-amazon.com/images/I/81JtfRpekPL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B09FCK7YB3/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20476752",
@@ -595,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20478765",
       "published_at": "2026-12-06T19:11:50+00:00",
-      "revalidated_at": "2026-12-06T21:15:40+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0G41PWN11",
@@ -617,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485914",
       "published_at": "2026-12-06T19:11:50+00:00",
-      "revalidated_at": "2026-12-06T21:15:40+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0C3V71FCH",
@@ -639,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20463306",
       "published_at": "2026-12-06T19:11:50+00:00",
-      "revalidated_at": "2026-12-06T21:15:40+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0BQPNMXQV",
@@ -859,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483019",
       "published_at": "2026-12-06T17:15:49+00:00",
-      "revalidated_at": "2026-12-06T21:15:40+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0F9YMV28Y",
@@ -1211,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486796",
       "published_at": "2026-12-06T15:15:54+00:00",
-      "revalidated_at": "2026-12-06T21:15:40+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B07QQ8P5K6",
@@ -1233,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483310",
       "published_at": "2026-12-06T15:15:54+00:00",
-      "revalidated_at": "2026-12-06T21:15:40+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0D3VGFFZ5",
@@ -1959,7 +1981,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20484945",
       "published_at": "2026-12-06T09:00:47+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0FM8VKCXM",
@@ -1981,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20474634",
       "published_at": "2026-12-06T09:00:47+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0CYHGTMNH",
@@ -2003,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20461716",
       "published_at": "2026-12-06T09:00:47+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0DGTHLVR3",
@@ -2025,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20467737",
       "published_at": "2026-12-06T09:00:47+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0040B9NOY",
@@ -2245,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483940",
       "published_at": "2026-12-06T06:30:57+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0GR8YVN76",
@@ -2487,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483004",
       "published_at": "2026-12-06T04:45:37+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0DX788PYC",
@@ -2509,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483286",
       "published_at": "2026-12-06T04:45:37+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B09NMJ17WX",
@@ -2531,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20481771",
       "published_at": "2026-12-06T04:45:37+00:00",
-      "revalidated_at": "2026-12-06T21:00:38+00:00"
+      "revalidated_at": "2026-12-06T23:15:48+00:00"
     },
     {
       "asin": "B0FWY14L6L",
@@ -2620,28 +2642,6 @@
       "deal_key": "sd:20477763",
       "published_at": "2026-12-06T04:00:35+00:00",
       "revalidated_at": "2026-12-06T22:45:33+00:00"
-    },
-    {
-      "asin": "B0C2JR5LPP",
-      "title": "adidas Men's VL Court 3.0 Leather Sneakers Various Sizes",
-      "title_es": "Zapatillas de piel adidas VL Court 3.0 para hombre varias tallas",
-      "headline": null,
-      "post": "Estas zapatillas de piel combinan un diseño clásico de inspiración skate con una suela amortiguada para el día a día. Son ideales para quienes buscan un calzado versátil, cómodo y fácil de combinar con cualquier estilo casual. 👟",
-      "post_en": "These leather sneakers combine a classic skate-inspired design with a cushioned sole for everyday wear. They are ideal for those looking for versatile, comfortable footwear that pairs easily with any casual style. 👟",
-      "price_new": 52.0,
-      "price_old": 80.0,
-      "currency": "USD",
-      "discount_pct": 35.0,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/61Z254JXt6L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0C2JR5LPP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20482839",
-      "published_at": "2026-12-06T03:45:37+00:00",
-      "revalidated_at": "2026-12-06T22:15:29+00:00"
     }
   ]
 }
