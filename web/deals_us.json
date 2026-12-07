@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-07T02:00:36+00:00",
+  "generated_at": "2026-12-07T02:15:33+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B076V9PK87",
+      "title": "Neutrogena Hydro Boost Hydrating Hydrogel Face Mask Sheet (1-Oz)",
+      "title_es": "Mascarilla facial hidratante en hidrogel Neutrogena Hydro Boost (1 oz)",
+      "headline": null,
+      "post": "Esta mascarilla facial en formato de hidrogel está formulada para aportar una hidratación intensa y duradera a la piel. Es ideal para incluir en tu rutina de cuidado facial cuando necesites un extra de frescura y suavidad 💧.",
+      "post_en": "This hydrogel face mask is formulated to deliver deep and lasting hydration to the skin. It is a great addition to your skincare routine whenever your face needs an extra boost of freshness and softness 💧.",
+      "price_new": 1.47,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 95.8,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://slickdeals.net/attachment/2/0/5/3/8/1/8/4/450x450/22720524.thumb",
+      "url": "https://amazon.com/dp/B076V9PK87/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20451501",
+      "published_at": "2026-12-07T02:15:33+00:00",
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
+    },
     {
       "asin": "B0F1TPFDYG",
       "title": "Anti-Fatigue Cushioned Kitchen Standing Mat",
@@ -14,11 +36,11 @@
       "price_old": 32.99,
       "currency": "USD",
       "discount_pct": 45.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/1/7/2/2/9/6/4/450x450/22726455.thumb",
+      "image": "https://m.media-amazon.com/images/I/81cZAPwHIOL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0F1TPFDYG/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20454135",
@@ -36,11 +58,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "W9GEMEBM",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/22814748.thumb",
+      "image": "https://m.media-amazon.com/images/I/61FR534j-PL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FJ2X2MQ6/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20489004",
@@ -312,28 +334,6 @@
       "revalidated_at": "2026-12-07T00:30:51+00:00"
     },
     {
-      "asin": "B0CN7CNS3Z",
-      "title": "Disney Stitch Girls' Shoulder Bag with Hair Accessories (Pink Princesses)",
-      "title_es": "Bolso de hombro para niña de Disney Stitch con accesorios para el cabello (Pink Princesses)",
-      "headline": null,
-      "post": "Un adorable bolso de hombro inspirado en Stitch que viene acompañado de accesorios para el cabello a juego. Es un complemento ideal y divertido para el uso diario de las más pequeñas 🌸.",
-      "post_en": "An adorable Stitch-inspired shoulder bag that comes with matching hair accessories. It is a fun and ideal accessory for everyday use by little ones 🌸.",
-      "price_new": 5.15,
-      "price_old": 16.39,
-      "currency": "USD",
-      "discount_pct": 68.6,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/81zWc8j6lfL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CN7CNS3Z/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20488824",
-      "published_at": "2026-12-07T00:15:45+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
-    },
-    {
       "asin": "B0D9236Z5B",
       "title": "YANIKY Neck Gaiter Face Mask (Grey)",
       "title_es": "Mascarilla tipo braga de cuello YANIKY (Gris)",
@@ -353,7 +353,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488647",
       "published_at": "2026-12-07T00:15:45+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0DCGQXVR8",
@@ -375,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488527",
       "published_at": "2026-12-07T00:15:45+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B07893YHH2",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488329",
       "published_at": "2026-12-06T22:15:29+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0BDK2T9GL",
@@ -727,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20456643",
       "published_at": "2026-12-06T22:00:41+00:00",
-      "revalidated_at": "2026-12-07T00:00:59+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0CN9J2MSF",
@@ -749,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20487426",
       "published_at": "2026-12-06T22:00:41+00:00",
-      "revalidated_at": "2026-12-07T00:00:59+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B09FCK7YB3",
@@ -771,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20476752",
       "published_at": "2026-12-06T22:00:41+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0H42H1Z9F",
@@ -991,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485443",
       "published_at": "2026-12-06T19:45:58+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0G86TCCQS",
@@ -1013,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485662",
       "published_at": "2026-12-06T19:45:58+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B07ZTMXJVK",
@@ -1123,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486256",
       "published_at": "2026-12-06T19:31:17+00:00",
-      "revalidated_at": "2026-12-07T00:00:59+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0B8N9R7LJ",
@@ -1783,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485731",
       "published_at": "2026-12-06T15:30:53+00:00",
-      "revalidated_at": "2026-12-07T00:00:59+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0BXLM3JSF",
@@ -1959,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485206",
       "published_at": "2026-12-06T13:45:43+00:00",
-      "revalidated_at": "2026-12-07T00:00:59+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0GTBV7ZRK",
@@ -1981,7 +1981,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486079",
       "published_at": "2026-12-06T13:45:43+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0GMTNSFR3",
@@ -2003,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486301",
       "published_at": "2026-12-06T13:45:43+00:00",
-      "revalidated_at": "2026-12-07T00:15:45+00:00"
+      "revalidated_at": "2026-12-07T02:15:33+00:00"
     },
     {
       "asin": "B0GY61ZPM2",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20467737",
       "published_at": "2026-12-06T09:00:47+00:00",
       "revalidated_at": "2026-12-07T01:30:34+00:00"
-    },
-    {
-      "asin": "B0040B9NOY",
-      "title": "3-Inch Kaytee Stoneware Ceramic Pet Hamster Bowl",
-      "title_es": "Comedero de cerámica de gres Kaytee para hámsters, 3 pulgadas",
-      "headline": null,
-      "post": "Un cuenco pequeño y pesado fabricado en cerámica resistente para evitar que tu mascota lo vuelque fácilmente. Su diseño es higiénico y adecuado para pequeños roedores 🐹.",
-      "post_en": "A small, heavy bowl made of durable ceramic to prevent your pet from tipping it over easily. Its design is hygienic and well-suited for small rodents 🐹.",
-      "price_new": 2.58,
-      "price_old": 7.99,
-      "currency": "USD",
-      "discount_pct": 67.7,
-      "rating": 4.7,
-      "condition": "coupon",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61lQ5ieAo0L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0040B9NOY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20484375",
-      "published_at": "2026-12-06T08:30:56+00:00",
-      "revalidated_at": "2026-12-07T01:15:26+00:00"
     }
   ]
 }
