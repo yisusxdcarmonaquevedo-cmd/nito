@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-07T08:30:43+00:00",
+  "generated_at": "2026-12-07T08:45:39+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0H85TLJML",
+      "title": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 199.99,
+      "price_old": 289.99,
+      "currency": "USD",
+      "discount_pct": 31.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/1/1/1/4/0/3/1/6/450x450/22814100.thumb",
+      "url": "https://amazon.com/dp/B0H85TLJML/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20488680",
+      "published_at": "2026-12-07T08:45:39+00:00",
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
+    },
     {
       "asin": "B0CSGWLT33",
       "title": "3-Oz Dr. Scholl's Urea Foot Cream With Heel Socks",
@@ -14,11 +36,11 @@
       "price_old": 7.19,
       "currency": "USD",
       "discount_pct": 47.4,
-      "rating": null,
+      "rating": 4.4,
       "condition": "coupon",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22816365.thumb",
+      "image": "https://m.media-amazon.com/images/I/81EBcdh1VbL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0CSGWLT33/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20489514",
@@ -58,11 +80,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "7W383ADL",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/22814496.thumb",
+      "image": "https://m.media-amazon.com/images/I/61cXw6-ELuL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0DWSK82XW/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20488881",
@@ -221,7 +243,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485317",
       "published_at": "2026-12-07T06:45:39+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0CLHH2V79",
@@ -639,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488248",
       "published_at": "2026-12-07T04:45:37+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0FY613V9C",
@@ -661,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20466345",
       "published_at": "2026-12-07T04:45:37+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0D1GWVLY3",
@@ -903,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489211",
       "published_at": "2026-12-07T02:45:35+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0F9LSLBZL",
@@ -1189,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20454912",
       "published_at": "2026-12-07T00:45:36+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B013P0X0E4",
@@ -1211,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488584",
       "published_at": "2026-12-07T00:45:36+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0F22KDL4D",
@@ -1299,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488668",
       "published_at": "2026-12-07T00:30:51+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0D9236Z5B",
@@ -1651,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488050",
       "published_at": "2026-12-06T22:45:33+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B07LCZC2C2",
@@ -1827,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488005",
       "published_at": "2026-12-06T20:31:08+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0HDV2Q1DX",
@@ -1849,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20487885",
       "published_at": "2026-12-06T20:31:08+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B003VYIYRI",
@@ -1871,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483031",
       "published_at": "2026-12-06T20:16:11+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0FBLYQHB7",
@@ -1893,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20477991",
       "published_at": "2026-12-06T20:16:11+00:00",
-      "revalidated_at": "2026-12-07T06:45:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0DZGRQC54",
@@ -2047,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485296",
       "published_at": "2026-12-06T19:31:17+00:00",
-      "revalidated_at": "2026-12-07T06:30:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B07XJR5L4C",
@@ -2069,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486730",
       "published_at": "2026-12-06T19:31:17+00:00",
-      "revalidated_at": "2026-12-07T06:30:39+00:00"
+      "revalidated_at": "2026-12-07T08:45:39+00:00"
     },
     {
       "asin": "B0FQG8X3RH",
@@ -2620,28 +2642,6 @@
       "deal_key": "sd:20486646",
       "published_at": "2026-12-06T16:00:57+00:00",
       "revalidated_at": "2026-12-07T07:15:50+00:00"
-    },
-    {
-      "asin": "B0CNL1ZBM4",
-      "title": "8-Pack Pentel EnerGel RTX Retractable Liquid Gel Pens, 0.7mm (Assorted Ink)",
-      "title_es": "Pack de 8 bolígrafos de gel retráctiles Pentel EnerGel RTX",
-      "headline": null,
-      "post": "Estos bolígrafos de tinta líquida de 0.7 mm ofrecen una escritura suave y de secado rápido sin manchas. Son una opción excelente para estudiantes y profesionales que escriben a diario. 🖊️",
-      "post_en": "These 0.7mm liquid gel pens offer smooth, fast-drying writing without smudges. They are an excellent choice for students and professionals who write on a daily basis. 🖊️",
-      "price_new": 1.31,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 96.3,
-      "rating": 4.9,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/81o3X2GRPtL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CNL1ZBM4/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20486727",
-      "published_at": "2026-12-06T15:30:53+00:00",
-      "revalidated_at": "2026-12-07T08:00:40+00:00"
     }
   ]
 }
