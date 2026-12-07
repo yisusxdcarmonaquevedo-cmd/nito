@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-07T10:30:37+00:00",
+  "generated_at": "2026-12-07T10:45:52+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B08QR1MWHF",
+      "title": "20-Pack 0.92-Oz Jack Link's Zero Sugar Original Beef Sticks",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.41,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 61.7,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://slickdeals.net/attachment/2/0/5/3/8/1/8/4/450x450/22808355.thumb",
+      "url": "https://amazon.com/dp/B08QR1MWHF/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20485863",
+      "published_at": "2026-12-07T10:45:52+00:00",
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
+    },
+    {
+      "asin": "B09RTK65KS",
+      "title": "Rawlings Remix T-Ball & Youth Baseball/Softball Pants (Grey/Black, Small)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 7.4,
+      "price_old": 16.46,
+      "currency": "USD",
+      "discount_pct": 55.0,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22815150.thumb",
+      "url": "https://amazon.com/dp/B09RTK65KS/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20489106",
+      "published_at": "2026-12-07T10:45:52+00:00",
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
+    },
     {
       "asin": "B09R37DNDB",
       "title": "SwissGear 1900 ScanSmart 17\" TSA-Friendly Laptop Backpack (Navy)",
@@ -58,11 +102,11 @@
       "price_old": 400.0,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.2,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/9/2/3/2/7/8/3/450x450/22818513.thumb",
+      "image": "https://m.media-amazon.com/images/I/61p3tq9e2TL._AC_SL1030_.jpg",
       "url": "https://amazon.com/dp/B0F1NGKBK3/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20490354",
@@ -80,11 +124,11 @@
       "price_old": 80.0,
       "currency": "USD",
       "discount_pct": 46.2,
-      "rating": null,
+      "rating": 4.5,
       "condition": "coupon",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/9/0/9/7/3/8/5/450x450/22801131.thumb",
+      "image": "https://m.media-amazon.com/images/I/71kgCvwbeTL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0C2YJW9P5/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20483097",
@@ -353,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485761",
       "published_at": "2026-12-07T07:00:52+00:00",
-      "revalidated_at": "2026-12-07T09:00:40+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B01728NLRG",
@@ -375,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20480730",
       "published_at": "2026-12-07T07:00:52+00:00",
-      "revalidated_at": "2026-12-07T09:00:40+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B06Y1VLRR4",
@@ -397,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489250",
       "published_at": "2026-12-07T07:00:52+00:00",
-      "revalidated_at": "2026-12-07T09:00:40+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0DH8817LM",
@@ -771,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488449",
       "published_at": "2026-12-07T05:00:46+00:00",
-      "revalidated_at": "2026-12-07T09:00:40+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0DZG8LZK4",
@@ -793,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20487540",
       "published_at": "2026-12-07T05:00:46+00:00",
-      "revalidated_at": "2026-12-07T09:00:40+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0FL2G2LJ4",
@@ -1497,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488668",
       "published_at": "2026-12-07T00:30:51+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0D9236Z5B",
@@ -1849,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488050",
       "published_at": "2026-12-06T22:45:33+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B07LCZC2C2",
@@ -2025,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488005",
       "published_at": "2026-12-06T20:31:08+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0HDV2Q1DX",
@@ -2047,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20487885",
       "published_at": "2026-12-06T20:31:08+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B003VYIYRI",
@@ -2069,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483031",
       "published_at": "2026-12-06T20:16:11+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0FBLYQHB7",
@@ -2091,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20477991",
       "published_at": "2026-12-06T20:16:11+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0DZGRQC54",
@@ -2245,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485296",
       "published_at": "2026-12-06T19:31:17+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B07XJR5L4C",
@@ -2267,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20486730",
       "published_at": "2026-12-06T19:31:17+00:00",
-      "revalidated_at": "2026-12-07T08:45:39+00:00"
+      "revalidated_at": "2026-12-07T10:45:52+00:00"
     },
     {
       "asin": "B0FQG8X3RH",
@@ -2598,28 +2642,6 @@
       "deal_key": "sd:20486610",
       "published_at": "2026-12-06T18:00:52+00:00",
       "revalidated_at": "2026-12-07T09:15:44+00:00"
-    },
-    {
-      "asin": "B0CMD8GDFM",
-      "title": "6-Ft Susnwere 3-in-1 USB-C Magnetic Watch Charger Cable (White)",
-      "title_es": "Cable de carga magnética 3 en 1 Susnwere de 1.8 metros",
-      "headline": null,
-      "post": "Este versátil cable USB-C incluye un sistema magnético para cargar múltiples dispositivos de forma cómoda y ordenada. Con una longitud de 1.8 metros, es ideal para usar en el escritorio o la mesita de noche 🔌.",
-      "post_en": "This versatile USB-C cable features a magnetic system to charge multiple devices comfortably and neatly. With a length of 6 feet, it's ideal for use at your desk or nightstand 🔌.",
-      "price_new": 3.99,
-      "price_old": 7.99,
-      "currency": "USD",
-      "discount_pct": 50.1,
-      "rating": 4.1,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/612pYPOgK2L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CMD8GDFM/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20483019",
-      "published_at": "2026-12-06T17:15:49+00:00",
-      "revalidated_at": "2026-12-07T09:54:53+00:00"
     }
   ]
 }
