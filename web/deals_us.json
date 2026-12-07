@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-07T13:31:07+00:00",
+  "generated_at": "2026-12-07T13:45:55+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B09JKVJCQZ",
+      "title": "32x32 LEGO Classic White Baseplate",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 4.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 85.7,
+      "rating": 4.8,
+      "condition": "prime",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/7142AOdziJL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B09JKVJCQZ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20490417",
+      "published_at": "2026-12-07T13:45:55+00:00",
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
+    },
+    {
+      "asin": "B0GR17VY8W",
+      "title": "Apple MacBook Air: 13\", M5, 16GB RAM, 1TB SSD",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 119.0,
+      "price_old": 764.0,
+      "currency": "USD",
+      "discount_pct": 84.4,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/2/6/8/0/6/1/2/1/450x450/22818300.thumb",
+      "url": "https://amazon.com/dp/B0GR17VY8W/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20490288",
+      "published_at": "2026-12-07T13:45:55+00:00",
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
+    },
+    {
+      "asin": "B0FS1N4TXY",
+      "title": "NAC Supplement 900mg with Milk Thistle & Turmeric, 180 Count",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 10.79,
+      "price_old": 35.99,
+      "currency": "USD",
+      "discount_pct": 70.0,
+      "rating": 4.6,
+      "condition": "code",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/61gqzTk2eWL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FS1N4TXY/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20490966",
+      "published_at": "2026-12-07T13:45:55+00:00",
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
+    },
+    {
+      "asin": "B0GZW668V4",
+      "title": "Nothing Ear (3a) Wireless Noise Cancelling Earbuds w/ 45dB ANC & 12mm Driver (Pink)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 69.0,
+      "price_old": 99.0,
+      "currency": "USD",
+      "discount_pct": 30.3,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/1/7/2/2/9/6/4/450x450/22818843.thumb",
+      "url": "https://amazon.com/dp/B0GZW668V4/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20490447",
+      "published_at": "2026-12-07T13:45:55+00:00",
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
+    },
     {
       "asin": "B0FV5T7ZJ4",
       "title": "8-Fl Oz Neutrogena T/Sal Anti-Dandruff Shampoo",
@@ -529,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20490423",
       "published_at": "2026-12-07T11:31:18+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0FD57KKPQ",
@@ -947,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488881",
       "published_at": "2026-12-07T07:45:43+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0DH6PJX4J",
@@ -1277,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489697",
       "published_at": "2026-12-07T05:45:43+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0D6R8QGV4",
@@ -1299,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489781",
       "published_at": "2026-12-07T05:45:43+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0F2HZ7BTY",
@@ -1321,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489889",
       "published_at": "2026-12-07T05:45:43+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0DQY9G9W6",
@@ -1629,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20449122",
       "published_at": "2026-12-07T03:45:33+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0FYKFTHC5",
@@ -1739,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488242",
       "published_at": "2026-12-07T03:16:03+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B07D4DZB1T",
@@ -1915,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489004",
       "published_at": "2026-12-07T01:45:33+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0FSKWDJVM",
@@ -1937,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20468496",
       "published_at": "2026-12-07T01:30:34+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0DMT7D98K",
@@ -1959,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20475240",
       "published_at": "2026-12-07T01:15:26+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0921KCSHB",
@@ -2421,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488257",
       "published_at": "2026-12-06T23:15:48+00:00",
-      "revalidated_at": "2026-12-07T11:31:18+00:00"
+      "revalidated_at": "2026-12-07T13:45:55+00:00"
     },
     {
       "asin": "B0BXB874ZB",
@@ -2554,94 +2642,6 @@
       "deal_key": "sd:20456643",
       "published_at": "2026-12-06T22:00:41+00:00",
       "revalidated_at": "2026-12-07T12:30:40+00:00"
-    },
-    {
-      "asin": "B0CN9J2MSF",
-      "title": "Timberland Britton Road Mid Lace-Up Waterproof Boots (Various Sizes)",
-      "title_es": "Botas impermeables con cordones Timberland Britton Road Mid",
-      "headline": null,
-      "post": "Estas botas Timberland Britton Road Mid combinan un diseño impermeable con cordones para ofrecer comodidad y protección en tus caminatas. Son ideales para quienes buscan un calzado resistente y duradero frente a las inclemencias del tiempo 🥾.",
-      "post_en": "These waterproof lace-up boots from Timberland combine reliable protection with comfortable support for your outdoor walks. They are ideal for anyone looking for sturdy, durable footwear to handle changing weather conditions 🥾.",
-      "price_new": 120.6,
-      "price_old": 180.0,
-      "currency": "USD",
-      "discount_pct": 33.0,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/71Nz8JBkonL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CN9J2MSF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20487426",
-      "published_at": "2026-12-06T22:00:41+00:00",
-      "revalidated_at": "2026-12-07T12:30:40+00:00"
-    },
-    {
-      "asin": "B09FCK7YB3",
-      "title": "National Geographic Motorized Rocket Launcher for Kids Ages 8-12 Launches Up to 200 Feet, Rechargeable Motor, 3 Flight Settings, Safe Helicopter Landing",
-      "title_es": "Lanzador de cohetes motorizado National Geographic para niños",
-      "headline": null,
-      "post": "Este lanzador de cohetes motorizado de National Geographic alcanza hasta 200 pies de altura y cuenta con tres configuraciones de vuelo y aterrizaje seguro. Es un juguete emocionante y educativo para niños de 8 a 12 años interesados en la ciencia 🚀.",
-      "post_en": "This motorized rocket launcher from National Geographic reaches up to 200 feet and features three flight settings with safe helicopter landing. It is an exciting and educational toy for kids ages 8 to 12 interested in science 🚀.",
-      "price_new": 27.99,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 30.0,
-      "rating": 4.1,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81JtfRpekPL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B09FCK7YB3/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20476752",
-      "published_at": "2026-12-06T22:00:41+00:00",
-      "revalidated_at": "2026-12-07T12:30:40+00:00"
-    },
-    {
-      "asin": "B0H42H1Z9F",
-      "title": "18-Oz YETI Rambler Bottle w/ Flip Chug Cap (Tropical Pink or Pace Purple)",
-      "title_es": "Botella YETI Rambler de 18 oz con tapón Flip Chug",
-      "headline": null,
-      "post": "La botella YETI Rambler de 18 oz incluye un práctico tapón Flip Chug para beber fácilmente sobre la marcha. Es una opción excelente para mantener tus bebidas a la temperatura ideal durante el día, ya sea en el trabajo o de excursión 💧.",
-      "post_en": "The 18-oz YETI Rambler bottle features a convenient Flip Chug cap for easy hydration on the go. It is a great choice to keep your drinks at the ideal temperature throughout the day, whether at work or on a trip 💧.",
-      "price_new": 22.4,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 36.0,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/516Dc5m-F4L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0H42H1Z9F/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20476950",
-      "published_at": "2026-12-06T21:45:43+00:00",
-      "revalidated_at": "2026-12-07T12:30:40+00:00"
-    },
-    {
-      "asin": "B0DRW4WWVC",
-      "title": "83-Piece LEGO Duplo: Bluey - Bluey's Family House with Memory Game (10459, 2025) at Amazon",
-      "title_es": "Set LEGO Duplo de 83 piezas: La casa familiar de Bluey con juego de memoria",
-      "headline": null,
-      "post": "Este set de 83 piezas LEGO Duplo recrea la casa familiar de Bluey e incluye un divertido juego de memoria para los más pequeños. Es un regalo fantástico para estimular la creatividad y el juego interactivo en niños pequeños 🧩.",
-      "post_en": "This 83-piece LEGO Duplo set features Bluey's family house along with a matching memory game for toddlers. It is a fantastic gift to encourage creativity and interactive play for young children 🧩.",
-      "price_new": 33.21,
-      "price_old": 69.99,
-      "currency": "USD",
-      "discount_pct": 52.6,
-      "rating": 4.8,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/81KhtxLxX7L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DRW4WWVC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20487525",
-      "published_at": "2026-12-06T21:30:54+00:00",
-      "revalidated_at": "2026-12-07T11:45:28+00:00"
     }
   ]
 }
