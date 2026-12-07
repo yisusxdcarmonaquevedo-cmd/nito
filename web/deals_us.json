@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-07T18:00:50+00:00",
+  "generated_at": "2026-12-07T18:15:43+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0F2S72YW2",
+      "title": "REESE'S Assorted Peanut Butter Shapes Chocolate Candy Bulk Bag, 31.94 oz~$12.38 After Coupon @ Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 12.38,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 79.4,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://slickdeals.net/attachment/1/7/2/9/6/9/0/450x450/22825260.thumb",
+      "url": "https://amazon.com/dp/B0F2S72YW2/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20492598",
+      "published_at": "2026-12-07T18:15:43+00:00",
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
+    },
     {
       "asin": "B0FYNSV1XF",
       "title": "6-Piece ValueMax Stainless Steel Putty Knife Set (1\", 1.5\", 2\", 3\", 4\", 5\")",
@@ -80,11 +102,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 89.3,
-      "rating": null,
+      "rating": 4.4,
       "condition": "prime",
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/1/7/2/2/9/6/4/450x450/22818855.thumb",
+      "image": "https://m.media-amazon.com/images/I/71VVhe8qT6L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0D8CNBDN5/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20490450",
@@ -488,28 +510,6 @@
       "revalidated_at": "2026-12-07T16:46:04+00:00"
     },
     {
-      "asin": "B0GRG87QGF",
-      "title": "85\" Hisense S7 Hi-QLED 4K 144Hz CanvasTV Smart Google TV",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 169.0,
-      "price_old": 880.0,
-      "currency": "USD",
-      "discount_pct": 80.8,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81jiF1fVBNL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GRG87QGF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20490174",
-      "published_at": "2026-12-07T16:16:06+00:00",
-      "revalidated_at": "2026-12-07T16:16:06+00:00"
-    },
-    {
       "asin": "B0CQYTNNW7",
       "title": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster",
       "title_es": null,
@@ -529,7 +529,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20491110",
       "published_at": "2026-12-07T16:16:06+00:00",
-      "revalidated_at": "2026-12-07T16:16:06+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0HCZDPJMF",
@@ -551,7 +551,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20491056",
       "published_at": "2026-12-07T16:16:06+00:00",
-      "revalidated_at": "2026-12-07T16:16:06+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0H26G5YVM",
@@ -573,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20491344",
       "published_at": "2026-12-07T16:16:06+00:00",
-      "revalidated_at": "2026-12-07T16:16:06+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0HB7BTPPF",
@@ -991,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20490966",
       "published_at": "2026-12-07T13:45:55+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0GZW668V4",
@@ -1013,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20490447",
       "published_at": "2026-12-07T13:45:55+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0FV5T7ZJ4",
@@ -1409,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488965",
       "published_at": "2026-12-07T12:00:45+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0CN9T685Q",
@@ -1541,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20490423",
       "published_at": "2026-12-07T11:31:18+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0DCZG33ZJ",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488881",
       "published_at": "2026-12-07T07:45:43+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0DH6PJX4J",
@@ -2135,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489919",
       "published_at": "2026-12-07T06:01:04+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0HFMZKGV1",
@@ -2201,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489697",
       "published_at": "2026-12-07T05:45:43+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0F2HZ7BTY",
@@ -2223,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20489889",
       "published_at": "2026-12-07T05:45:43+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0DQY9G9W6",
@@ -2509,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20449122",
       "published_at": "2026-12-07T03:45:33+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     },
     {
       "asin": "B0FYKFTHC5",
@@ -2619,29 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488242",
       "published_at": "2026-12-07T03:16:03+00:00",
-      "revalidated_at": "2026-12-07T16:00:51+00:00"
-    },
-    {
-      "asin": "B07D4DZB1T",
-      "title": "20-Piece Mulwark Ultra Low Profile Mini Ratchet Right Angle Screwdriver Set w/ Hex Bits",
-      "title_es": "Juego de 20 mini destornilladores de carraca ultraplanos en ángulo recto con puntas hexagonales Mulwark",
-      "headline": null,
-      "post": "Este práctico juego de herramientas de perfil bajo permite acceder fácilmente a espacios estrechos y difíciles de alcanzar. Es ideal para tareas de bricolaje, reparaciones en el hogar y mantenimiento general. 🛠️",
-      "post_en": "This practical low-profile tool set provides easy access to tight and hard-to-reach spaces. It is ideal for DIY tasks, home repairs, and general maintenance. 🛠️",
-      "price_new": 9.59,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 72.6,
-      "rating": 4.5,
-      "condition": "code",
-      "code": "Z7HSHF96",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71A4a3fxEJL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07D4DZB1T/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20489211",
-      "published_at": "2026-12-07T02:45:35+00:00",
-      "revalidated_at": "2026-12-07T17:15:45+00:00"
+      "revalidated_at": "2026-12-07T18:15:43+00:00"
     }
   ]
 }
