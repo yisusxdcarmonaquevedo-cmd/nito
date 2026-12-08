@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-08T14:15:52+00:00",
+  "generated_at": "2026-12-08T14:30:49+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B000KOUK6A",
+      "title": "12-Pack 4-Oz Idahoan Buttery Homestyle Mashed Potatoes",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 6.0,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 82.9,
+      "rating": 4.8,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81gA9tbg2GL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B000KOUK6A/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20497446",
+      "published_at": "2026-12-08T14:30:49+00:00",
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
+    },
+    {
+      "asin": "B07ZCGNPXY",
+      "title": "Ekouaer Christmas Family Matching Pajamas Long Sleeve Button Down Pj Set",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.99,
+      "price_old": 51.99,
+      "currency": "USD",
+      "discount_pct": 73.1,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Deporte y Fitness",
+      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22838001.thumb",
+      "url": "https://amazon.com/dp/B07ZCGNPXY/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20497386",
+      "published_at": "2026-12-08T14:30:49+00:00",
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
+    },
+    {
+      "asin": "B0FC6GDRW1",
+      "title": "(2-Pack) 32FT 100 LED TW SHINE Solar C6 Christmas Lights Outdoor, with 8 Modes",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 12.99,
+      "price_old": 29.99,
+      "currency": "USD",
+      "discount_pct": 56.7,
+      "rating": 4.3,
+      "condition": "code",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/818z5iEcDNL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FC6GDRW1/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20496732",
+      "published_at": "2026-12-08T14:30:49+00:00",
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
+    },
+    {
+      "asin": "B0GGPBR4YP",
+      "title": "Amazon - 2PK MagSafe 25W Wireless Charger for Apple Magnetic Fast Charging Pad -",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 8.39,
+      "price_old": 13.98,
+      "currency": "USD",
+      "discount_pct": 40.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/2/8/9/8/9/5/2/450x450/22837980.thumb",
+      "url": "https://amazon.com/dp/B0GGPBR4YP/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20497368",
+      "published_at": "2026-12-08T14:30:49+00:00",
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
+    },
+    {
+      "asin": "B0DG8X9VVM",
+      "title": "Doselie Kids' Balance Bike w/ Light-Up Wheels & Music for Toddlers 12-24 Months",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 22.39,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 36.0,
+      "rating": null,
+      "condition": "code",
+      "code": "M9IGTH3A",
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/9/3/0/4/6/1/9/450x450/22834179.thumb",
+      "url": "https://amazon.com/dp/B0DG8X9VVM/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20495775",
+      "published_at": "2026-12-08T14:30:49+00:00",
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
+    },
     {
       "asin": "B09TKQCCKF",
       "title": "864 LED 12\" 24 Tubes TW SHINE Christmas Meteor Shower Lights Outdoor, Waterproof Christmas Lights",
@@ -312,28 +422,6 @@
       "revalidated_at": "2026-12-08T12:45:45+00:00"
     },
     {
-      "asin": "B0DXDY4Y26",
-      "title": "Govee 2000-Lm Outdoor 6-Zone RGBIC Smart Lamp Post Light w/ Matter & IP66",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 124.99,
-      "price_old": 249.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61NdskzK45L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DXDY4Y26/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20496924",
-      "published_at": "2026-12-08T12:31:00+00:00",
-      "revalidated_at": "2026-12-08T12:31:00+00:00"
-    },
-    {
       "asin": "B0CZYYDZ73",
       "title": "18-Oz YETI Rambler Stainless Steel Bottle w/ Chug Cap (Tropical Pink)",
       "title_es": null,
@@ -353,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496873",
       "published_at": "2026-12-08T12:31:00+00:00",
-      "revalidated_at": "2026-12-08T12:31:00+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0G2SSGJ1Z",
@@ -1321,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20474616",
       "published_at": "2026-12-08T04:46:12+00:00",
-      "revalidated_at": "2026-12-08T12:31:00+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B001L655HK",
@@ -1827,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20493744",
       "published_at": "2026-12-08T02:00:43+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0G42VGWZ6",
@@ -1849,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20488617",
       "published_at": "2026-12-08T02:00:43+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0CM6VDKSQ",
@@ -1871,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20493351",
       "published_at": "2026-12-08T02:00:43+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0FNLBXPQR",
@@ -1893,7 +1981,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485257",
       "published_at": "2026-12-08T02:00:43+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0FZGFTTCY",
@@ -1981,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20493378",
       "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0GVFHJ6K5",
@@ -2003,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20493312",
       "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B0DDRB1RL5",
@@ -2025,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494251",
       "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T12:15:47+00:00"
+      "revalidated_at": "2026-12-08T14:30:49+00:00"
     },
     {
       "asin": "B00O0WOO74",
@@ -2532,116 +2620,6 @@
       "deal_key": "sd:20493366",
       "published_at": "2026-12-08T00:01:06+00:00",
       "revalidated_at": "2026-12-08T13:00:44+00:00"
-    },
-    {
-      "asin": "B07BSR61MF",
-      "title": "30-Count Cards Against Humanity Food Pack Expansion (Food Pack)",
-      "title_es": "Expansión Food Pack de Cards Against Humanity (30 cartas)",
-      "headline": null,
-      "post": "Esta expansión añade 30 cartas temáticas sobre comida para darle más variedad a tus partidas. Es perfecta para quienes ya tienen el juego base y buscan nuevas risas en sus reuniones con amigos 🍕.",
-      "post_en": "This expansion adds 30 food-themed cards to bring more variety to your game nights. It is perfect for those who already own the base game and want fresh laughs with friends 🍕.",
-      "price_new": 5.0,
-      "price_old": 11.92,
-      "currency": "USD",
-      "discount_pct": 58.1,
-      "rating": 4.8,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61YAwdvGAUL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07BSR61MF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20494302",
-      "published_at": "2026-12-07T23:44:56+00:00",
-      "revalidated_at": "2026-12-08T12:31:00+00:00"
-    },
-    {
-      "asin": "B0HCNYQBM8",
-      "title": "Obla Men's Lightweight 1/4-Zip Golf Pullover w/ Contrast Collar (S–3XL, Various Colors)",
-      "title_es": "Jersey de golf ligero 1/4 con cremallera Obla para hombre",
-      "headline": null,
-      "post": "Este jersey ligero cuenta con cuello en contraste y un diseño cómodo para practicar deporte o vestir casual. Es una prenda versátil para mantener el abrigo justo durante tus días activos o al aire libre 👕.",
-      "post_en": "This lightweight pullover features a contrast collar and a comfortable design for sports or casual wear. It is a versatile layer to keep you warm during your active or outdoor days 👕.",
-      "price_new": 16.49,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 52.9,
-      "rating": 4.6,
-      "condition": "code",
-      "code": "6D9H6VD0",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81OKw6fvWnL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HCNYQBM8/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20492199",
-      "published_at": "2026-12-07T23:44:56+00:00",
-      "revalidated_at": "2026-12-08T12:31:00+00:00"
-    },
-    {
-      "asin": "B0HDCCHXTY",
-      "title": "LISEN 136W 3-Port USB-C Car Charger w/ PD3.2",
-      "title_es": "Cargador de coche USB-C de 3 puertos y 136W LISEN con PD3.2",
-      "headline": null,
-      "post": "Este cargador para coche ofrece tres puertos y alta potencia para cargar varios dispositivos simultáneamente a gran velocidad. Es un accesorio muy útil para viajes largos y para quienes pasan mucho tiempo al volante 🚗.",
-      "post_en": "This car charger offers three ports and high power output to charge multiple devices simultaneously at fast speeds. It is a very useful accessory for long road trips and frequent drivers 🚗.",
-      "price_new": 13.49,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 61.5,
-      "rating": 4.7,
-      "condition": "code",
-      "code": "W8U40LK3",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71zmaO0tGjL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HDCCHXTY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20492904",
-      "published_at": "2026-12-07T23:30:47+00:00",
-      "revalidated_at": "2026-12-08T13:45:54+00:00"
-    },
-    {
-      "asin": "B0DY7FCZXG",
-      "title": "Labiim Hair Dryer,High-Speed Ionic Blow Dryer 110,000 RPM Motor,Rose",
-      "title_es": "Secador de pelo iónico de alta velocidad Labiim (Rosa)",
-      "headline": null,
-      "post": "Este secador cuenta con un motor potente de 110.000 RPM y tecnología iónica para un secado rápido y sin encrespamiento. Es una gran opción para cuidar el cabello a diario con resultados profesionales en casa 💇‍♀️.",
-      "post_en": "This hair dryer features a powerful 110,000 RPM motor and ionic technology for fast, frizz-free drying. It is a great option for daily hair care with professional results at home 💇‍♀️.",
-      "price_new": 19.99,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.4,
-      "condition": "code",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61qNJBaZkNL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DY7FCZXG/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20492883",
-      "published_at": "2026-12-07T23:30:47+00:00",
-      "revalidated_at": "2026-12-08T13:45:54+00:00"
-    },
-    {
-      "asin": "B005IHVWTS",
-      "title": "2-Pack 3-Oz Neutrogena Age Shield Face Sunscreen Lotion SPF 70",
-      "title_es": "Protector solar facial Neutrogena Age Shield SPF 70 (Pack de 2)",
-      "headline": null,
-      "post": "Este protector solar facial en loción ofrece una alta protección SPF 70 contra los rayos UV y ayuda a prevenir signos de la edad. Su fórmula en pack doble es ideal para el cuidado diario de toda la familia ☀️.",
-      "post_en": "This facial sunscreen lotion offers high SPF 70 UV protection while helping prevent signs of aging. The convenient two-pack is ideal for the daily skincare routine of the whole family ☀️.",
-      "price_new": 8.32,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 76.2,
-      "rating": 4.6,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61YN-a6xT0L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B005IHVWTS/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20485047",
-      "published_at": "2026-12-07T23:15:52+00:00",
-      "revalidated_at": "2026-12-08T13:45:54+00:00"
     }
   ]
 }
