@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-08T19:15:43+00:00",
+  "generated_at": "2026-12-08T19:30:53+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0H8NYGSKK",
+      "title": "OHAYO Z1 16W Clip-On Monitor Computer Speaker w/ Bluetooth 5.3, G-Sensor & Built-In Mic (Black)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 17.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 48.6,
+      "rating": null,
+      "condition": "code",
+      "code": "9MNWXCE3",
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/3/3/7/1/0/1/3/4/450x450/22842816.thumb",
+      "url": "https://amazon.com/dp/B0H8NYGSKK/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20498886",
+      "published_at": "2026-12-08T19:30:53+00:00",
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
+    },
+    {
+      "asin": "B0C3TGRLLM",
+      "title": "DeWALT 20-Volt MAX 1/2\" Compact Brushless Drill/Driver Kit w/ 2.0 Ah Battery",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 99.0,
+      "price_old": 179.0,
+      "currency": "USD",
+      "discount_pct": 44.7,
+      "rating": 4.3,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/715+r4lU6mL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0C3TGRLLM/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20499171",
+      "published_at": "2026-12-08T19:30:53+00:00",
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
+    },
+    {
+      "asin": "B0B4214B5N",
+      "title": "16-Roll Presto! Flex-a-Size Kitchen Paper Towels (128 Sheets/Roll)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 20.73,
+      "price_old": 36.65,
+      "currency": "USD",
+      "discount_pct": 43.4,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22842078.thumb",
+      "url": "https://amazon.com/dp/B0B4214B5N/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20498613",
+      "published_at": "2026-12-08T19:30:53+00:00",
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
+    },
+    {
+      "asin": "B01JYFHS5Q",
+      "title": "Pink Floyd \"Obscured By Clouds\" (Vinyl LP + MP3 Album)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 22.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 34.3,
+      "rating": 4.7,
+      "condition": "prime",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/819125drUDL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B01JYFHS5Q/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20498595",
+      "published_at": "2026-12-08T19:30:53+00:00",
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
+    },
+    {
+      "asin": "B0752ZJ5LF",
+      "title": "Rubbermaid Brilliance 16-Cup Airtight Food Storage Container (Clear/Grey)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 11.99,
+      "price_old": 19.99,
+      "currency": "USD",
+      "discount_pct": 40.0,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/4/1/4/5/2/0/2/450x450/22844886.thumb",
+      "url": "https://amazon.com/dp/B0752ZJ5LF/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20499588",
+      "published_at": "2026-12-08T19:30:53+00:00",
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
+    },
     {
       "asin": "B0H9RSNF6Z",
       "title": "Soundcore by Anker Q31i, Adaptive Noise Cancelling Over-Ear Headphones (Various Colors)",
@@ -507,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20495256",
       "published_at": "2026-12-08T15:30:51+00:00",
-      "revalidated_at": "2026-12-08T17:30:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B0DJX8P6JQ",
@@ -529,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492820",
       "published_at": "2026-12-08T15:30:51+00:00",
-      "revalidated_at": "2026-12-08T17:30:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B0H1SXNCFK",
@@ -1629,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20483352",
       "published_at": "2026-12-08T07:15:32+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B0HC4BKHGN",
@@ -1893,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492652",
       "published_at": "2026-12-08T05:00:34+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B09CKBPZ34",
@@ -1981,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494164",
       "published_at": "2026-12-08T04:46:12+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B0FLT2Z72Z",
@@ -2003,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494200",
       "published_at": "2026-12-08T04:46:12+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B00ZZRRJ5C",
@@ -2025,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494449",
       "published_at": "2026-12-08T04:46:12+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B08DSYRT3F",
@@ -2047,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20491749",
       "published_at": "2026-12-08T04:46:12+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B0G1H95JQ1",
@@ -2355,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494602",
       "published_at": "2026-12-08T02:30:48+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B008MILL9G",
@@ -2377,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494896",
       "published_at": "2026-12-08T02:30:48+00:00",
-      "revalidated_at": "2026-12-08T17:15:43+00:00"
+      "revalidated_at": "2026-12-08T19:30:53+00:00"
     },
     {
       "asin": "B0FH3452R2",
@@ -2532,116 +2642,6 @@
       "deal_key": "sd:20494878",
       "published_at": "2026-12-08T01:46:12+00:00",
       "revalidated_at": "2026-12-08T18:30:36+00:00"
-    },
-    {
-      "asin": "B0H34WLWY4",
-      "title": "iRobot Roomba Plus 575X Combo Robot Vacuum & Mop with Heated AutoWash Dock | Self-Empties for 90 Days, Heated Mop Wash & Dry, SmartScrub, Lifting Spinning Mops",
-      "title_es": "Robot aspirador y fregasuelos iRobot Roomba Plus 575X Combo con base de autolavado con agua caliente",
-      "headline": null,
-      "post": "Este robot avanzado aspira y friega de forma autónoma, incluyendo una base que lava y seca las mopas con agua caliente y se vacía sola. Es ideal para mantener los suelos limpios con el mínimo esfuerzo diario. 🧹",
-      "post_en": "This advanced robot vacuum and mop operates autonomously, featuring a docking station that washes and dries mops with hot water and empties itself. It is ideal for keeping floors clean with minimal daily effort. 🧹",
-      "price_new": 499.99,
-      "price_old": 799.99,
-      "currency": "USD",
-      "discount_pct": 37.5,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/710m8dFaC3L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0H34WLWY4/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20494455",
-      "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T18:45:50+00:00"
-    },
-    {
-      "asin": "B0FR8CPD7F",
-      "title": "eufy C31 1080p Wired Security Cam w/ 360° Coverage, Pan & Tilt at Amazon",
-      "title_es": "Cámara de seguridad con cable eufy C31 1080p con cobertura de 360° y movimiento horizontal y vertical",
-      "headline": null,
-      "post": "Esta cámara de seguridad ofrece resolución 1080p y capacidad de giro completo para vigilar cualquier estancia sin ángulos muertos. Es una solución práctica para supervisar el hogar o la oficina desde el móvil. 📷",
-      "post_en": "This security camera offers 1080p resolution and full rotation capabilities to monitor any room without blind spots. It is a practical solution for keeping an eye on your home or office right from your phone. 📷",
-      "price_new": 39.99,
-      "price_old": 59.99,
-      "currency": "USD",
-      "discount_pct": 33.3,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61olJQmwPaL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FR8CPD7F/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20493378",
-      "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T19:00:36+00:00"
-    },
-    {
-      "asin": "B0GVFHJ6K5",
-      "title": "adidas Mens Defiant Speed 2 Tennis (Various Prices/Sizes/Colors) from",
-      "title_es": "Zapatillas de tenis adidas Defiant Speed 2 para hombre",
-      "headline": null,
-      "post": "Estas zapatillas de tenis para hombre combinan un diseño ligero con una suela resistente pensada para movimientos rápidos en pista. Son una opción cómoda para jugadores que buscan sujeción y transpirabilidad. 👟",
-      "post_en": "These men's tennis shoes combine a lightweight design with a durable outsole built for quick court movements. They are a comfortable option for players looking for support and breathability. 👟",
-      "price_new": 49.64,
-      "price_old": 120.0,
-      "currency": "USD",
-      "discount_pct": 58.6,
-      "rating": 4.3,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/61jbnT1WZpL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GVFHJ6K5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20493312",
-      "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T19:00:36+00:00"
-    },
-    {
-      "asin": "B0DDRB1RL5",
-      "title": "ACELETIQS Portable Baseball & Softball Batting Practice Ball Caddy (65-Ball Capacity)",
-      "title_es": "Carro portátil para práctica de bateo de béisbol y sóftbol ACELETIQS",
-      "headline": null,
-      "post": "Este organizador portátil tiene capacidad para hasta 65 pelotas de béisbol o sóftbol y facilita el acceso durante los entrenamientos. Es una herramienta muy útil para entrenadores y jugadores que practican su bateo. ⚾",
-      "post_en": "This portable caddy holds up to 65 baseballs or softballs and provides easy access during practice sessions. It is a very useful tool for coaches and players working on their batting skills. ⚾",
-      "price_new": 14.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 57.2,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/71mpkJPSSiL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DDRB1RL5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20494251",
-      "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T19:00:36+00:00"
-    },
-    {
-      "asin": "B00O0WOO74",
-      "title": "Vornado Evap40 4-Gallon Evaporative Humidifier w/ Adjustable Humidistat (1,000 Sq Ft)",
-      "title_es": "Humidificador evaporativo de 4 galones Vornado Evap40 con higrostato ajustable",
-      "headline": null,
-      "post": "Este humidificador evaporativo de gran capacidad cubre espacios de hasta 1,000 pies cuadrados y cuenta con un control de humedad ajustable. Es perfecto para mantener un ambiente equilibrado en hogares amplios durante los meses secos. 💧",
-      "post_en": "This large-capacity evaporative humidifier covers spaces up to 1,000 square feet and features an adjustable humidistat. It is perfect for maintaining a balanced environment in larger homes during dry months. 💧",
-      "price_new": 84.38,
-      "price_old": 149.99,
-      "currency": "USD",
-      "discount_pct": 43.7,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81XUYj0R1pL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B00O0WOO74/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20493210",
-      "published_at": "2026-12-08T01:46:12+00:00",
-      "revalidated_at": "2026-12-08T19:15:43+00:00"
     }
   ]
 }
