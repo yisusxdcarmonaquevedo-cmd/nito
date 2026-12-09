@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T09:15:39+00:00",
+  "generated_at": "2026-12-09T09:30:45+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0752ZJ5LF",
+      "title": "16-Cup Rubbermaid Brilliance Airtight Food Storage Container at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.99,
+      "price_old": 19.99,
+      "currency": "USD",
+      "discount_pct": 30.0,
+      "rating": 4.8,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/619vEbxC7tL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0752ZJ5LF/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20493180",
+      "published_at": "2026-12-09T09:30:45+00:00",
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
+    },
     {
       "asin": "B0H714MTKX",
       "title": "OUQI 7000mAh Rechargeable Motion Sensor LED Ceiling Light w/ Remote & 3-CCT Dimming",
@@ -36,11 +58,11 @@
       "price_old": 395.0,
       "currency": "USD",
       "discount_pct": 38.0,
-      "rating": null,
+      "rating": 4.0,
       "condition": null,
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/8/6/6/3/0/450x450/22855122.thumb",
+      "image": "https://m.media-amazon.com/images/I/81nRAOId7yL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HDMF1JFZ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20494554",
@@ -287,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501184",
       "published_at": "2026-12-09T05:31:59+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0GZN262KB",
@@ -529,7 +551,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501472",
       "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0H7BHDK3W",
@@ -551,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492223",
       "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0GTXKD53W",
@@ -1013,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500680",
       "published_at": "2026-12-08T23:45:30+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B07GPZYZBC",
@@ -1434,28 +1456,6 @@
       "revalidated_at": "2026-12-09T09:15:39+00:00"
     },
     {
-      "asin": "B0752ZJ5LF",
-      "title": "Rubbermaid Brilliance 16-Cup Airtight Food Storage Container (Clear/Grey)",
-      "title_es": "Contenedor de alimentos hermético Rubbermaid Brilliance de 16 tazas",
-      "headline": null,
-      "post": "Este recipiente transparente y duradero cuenta con un diseño a prueba de fugas para mantener tus alimentos frescos por más tiempo. Es ideal para organizar la nevera o transportar comidas con total comodidad 🥗.",
-      "post_en": "This clear and durable container features a leak-proof design to keep your food fresh for longer. It is ideal for organizing the fridge or transporting meals with total convenience 🥗.",
-      "price_new": 11.99,
-      "price_old": 19.99,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 4.8,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/619vEbxC7tL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0752ZJ5LF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20499588",
-      "published_at": "2026-12-08T19:30:53+00:00",
-      "revalidated_at": "2026-12-09T09:15:39+00:00"
-    },
-    {
       "asin": "B0H9RSNF6Z",
       "title": "Soundcore by Anker Q31i, Adaptive Noise Cancelling Over-Ear Headphones (Various Colors)",
       "title_es": "Auriculares inalámbricos Soundcore by Anker Q31i con cancelación de ruido",
@@ -1607,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498583",
       "published_at": "2026-12-08T18:00:51+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B09Q59321N",
@@ -1629,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498019",
       "published_at": "2026-12-08T18:00:51+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0HJCTD947",
@@ -1871,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496840",
       "published_at": "2026-12-08T15:45:54+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B09HTVNV9C",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20495256",
       "published_at": "2026-12-08T15:30:51+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0H1SXNCFK",
@@ -2025,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20497572",
       "published_at": "2026-12-08T14:45:48+00:00",
-      "revalidated_at": "2026-12-09T07:15:37+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B07ZCGNPXY",
@@ -2047,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20497386",
       "published_at": "2026-12-08T14:30:49+00:00",
-      "revalidated_at": "2026-12-09T07:15:37+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0FC6GDRW1",
@@ -2069,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496732",
       "published_at": "2026-12-08T14:30:49+00:00",
-      "revalidated_at": "2026-12-09T07:15:37+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0GGPBR4YP",
@@ -2091,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20497368",
       "published_at": "2026-12-08T14:30:49+00:00",
-      "revalidated_at": "2026-12-09T07:15:37+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0DG8X9VVM",
@@ -2113,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20495775",
       "published_at": "2026-12-08T14:30:49+00:00",
-      "revalidated_at": "2026-12-09T07:15:37+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B09TKQCCKF",
@@ -2311,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496636",
       "published_at": "2026-12-08T12:45:45+00:00",
-      "revalidated_at": "2026-12-09T07:30:34+00:00"
+      "revalidated_at": "2026-12-09T09:30:45+00:00"
     },
     {
       "asin": "B0CZYYDZ73",
