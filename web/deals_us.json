@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T05:30:32+00:00",
+  "generated_at": "2026-12-09T05:31:59+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0B5YPHMW8",
+      "title": "Oral-B iO5 Rechargeable Electric Toothbrush (Black)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 63.99,
+      "price_old": 119.99,
+      "currency": "USD",
+      "discount_pct": 46.7,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22849632.thumb",
+      "url": "https://amazon.com/dp/B0B5YPHMW8/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20501184",
+      "published_at": "2026-12-09T05:31:59+00:00",
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
+    },
     {
       "asin": "B0GZN262KB",
       "title": "WORKPRO 10PC Extra Long Ratcheting Wrench Set 8-19mm",
@@ -243,29 +265,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501472",
       "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
-    },
-    {
-      "asin": "B0D8TCTPHD",
-      "title": "ThermoMaven Instant Read Digital Meat Thermometer w/ Backlit Display",
-      "title_es": "Termómetro Digital de Lectura Instantánea para Carnes ThermoMaven con Pantalla Retroiluminada",
-      "headline": null,
-      "post": "Este termómetro digital ofrece lecturas rápidas y precisas para asegurar el punto exacto de cocción en tus carnes y asados. Cuenta con pantalla retroiluminada para facilitar su uso, siendo un accesorio muy práctico para cualquier cocina 🍳.",
-      "post_en": "This digital thermometer provides fast and accurate readings to ensure the exact cooking point for your meats and roasts. It features a backlit display for easy reading, making it a very practical accessory for any kitchen 🍳.",
-      "price_new": 5.97,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 82.9,
-      "rating": 4.7,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/716bALGa6jL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0D8TCTPHD/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20501715",
-      "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0H7BHDK3W",
@@ -287,7 +287,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492223",
       "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0GTXKD53W",
@@ -507,7 +507,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498493",
       "published_at": "2026-12-09T01:45:33+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0HMFLDWTT",
@@ -793,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500680",
       "published_at": "2026-12-08T23:45:30+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B07GPZYZBC",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498583",
       "published_at": "2026-12-08T18:00:51+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B09Q59321N",
@@ -1409,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498019",
       "published_at": "2026-12-08T18:00:51+00:00",
-      "revalidated_at": "2026-12-09T03:45:35+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0HJCTD947",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496840",
       "published_at": "2026-12-08T15:45:54+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B09HTVNV9C",
@@ -1717,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20495256",
       "published_at": "2026-12-08T15:30:51+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0H1SXNCFK",
@@ -2135,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496873",
       "published_at": "2026-12-08T12:31:00+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0G2SSGJ1Z",
@@ -2355,7 +2355,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20495853",
       "published_at": "2026-12-08T11:00:44+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0DQJKKKD6",
@@ -2421,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20495019",
       "published_at": "2026-12-08T10:45:40+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0FXNT8FNQ",
@@ -2509,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20455932",
       "published_at": "2026-12-08T08:45:32+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0F5PZ9WPH",
@@ -2531,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20490645",
       "published_at": "2026-12-08T08:45:32+00:00",
-      "revalidated_at": "2026-12-09T03:30:40+00:00"
+      "revalidated_at": "2026-12-09T05:31:59+00:00"
     },
     {
       "asin": "B0G63VDVGL",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B0HLDZ6QT9/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20491674",
-      "published_at": "2026-12-08T08:15:39+00:00",
-      "revalidated_at": "2026-12-09T05:30:32+00:00"
-    },
-    {
-      "asin": "B0FQ4RLNRT",
-      "title": "4-Piece Workpro Black Oxide Adjustable Wrench Set (6\", 8\", 10\" & 12\"  Cr-V Steel)",
-      "title_es": "Juego de 4 llaves inglesas ajustables Workpro en óxido negro (6\", 8\", 10\" y 12\")",
-      "headline": null,
-      "post": "Este set de cuatro llaves ajustables de acero al cromo-vanadio con acabado en óxido negro abarca medidas de 6 a 12 pulgadas. Es un kit robusto y versátil para reparaciones mecánicas y tareas de fontanería. 🛠️",
-      "post_en": "This set of four chrome-vanadium steel adjustable wrenches with a black oxide finish covers sizes from 6 to 12 inches. It is a sturdy and versatile kit for mechanical repairs and plumbing tasks. 🛠️",
-      "price_new": 23.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 31.5,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "OVHIIREP",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71WIlA5J3fL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FQ4RLNRT/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20495940",
       "published_at": "2026-12-08T08:15:39+00:00",
       "revalidated_at": "2026-12-09T05:30:32+00:00"
     }
