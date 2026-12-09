@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-09T17:15:41+00:00",
+  "generated_at": "2026-12-09T17:30:46+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B000Q3R6KS",
+      "title": "8-Oz Hunt's Tomato Sauce",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 0.59,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 98.3,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Deporte y Fitness",
+      "image": "https://slickdeals.net/attachment/1/3/5/8/6/2/3/450x450/22852176.thumb",
+      "url": "https://amazon.com/dp/B000Q3R6KS/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20502090",
+      "published_at": "2026-12-09T17:30:46+00:00",
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
+    },
+    {
+      "asin": "B0GYDHSZBR",
+      "title": "GRACE KARIN Merino Wool Long Sleeve Lightweight Shirt",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 16.5,
+      "price_old": 36.99,
+      "currency": "USD",
+      "discount_pct": 55.4,
+      "rating": null,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22859448.thumb",
+      "url": "https://amazon.com/dp/B0GYDHSZBR/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20504532",
+      "published_at": "2026-12-09T17:30:46+00:00",
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
+    },
     {
       "asin": "B0DSJ5JDK9",
       "title": "GuliKit TMR Joystick Replacement for Nintendo Switch LCD/OLED Joy-Con & Switch Lite (NS40T)",
@@ -124,11 +168,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 34.3,
-      "rating": null,
+      "rating": 4.7,
       "condition": "code",
       "code": "9K5WFULE",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22860339.thumb",
+      "image": "https://m.media-amazon.com/images/I/81EgztJ70+L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B09YH9S94K/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20504838",
@@ -774,28 +818,6 @@
       "revalidated_at": "2026-12-09T15:45:41+00:00"
     },
     {
-      "asin": "B0H714MTKX",
-      "title": "OUQI 7000mAh Rechargeable Motion Sensor LED Ceiling Light w/ Remote & 3-CCT Dimming",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 14.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 57.2,
-      "rating": 4.3,
-      "condition": "code",
-      "code": "OKX3QT49",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61RcES+C2aL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0H714MTKX/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20502915",
-      "published_at": "2026-12-09T09:15:39+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
-    },
-    {
       "asin": "B0HDMF1JFZ",
       "title": "Men's Citizen Eco-Drive 43mm Sport Casual Stainless Watch w/ Green Nylon Strap",
       "title_es": null,
@@ -815,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494554",
       "published_at": "2026-12-09T09:15:39+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0H4X51R42",
@@ -1057,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501184",
       "published_at": "2026-12-09T05:31:59+00:00",
-      "revalidated_at": "2026-12-09T15:30:55+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0GZN262KB",
@@ -1079,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502165",
       "published_at": "2026-12-09T05:30:32+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0FCS46S6L",
@@ -1299,29 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501472",
       "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T15:30:55+00:00"
-    },
-    {
-      "asin": "B0H7BHDK3W",
-      "title": "SEESII Cordless Plastic Welder Repair Kit w/ 400 Staples, & Accessories",
-      "title_es": "Kit de Reparación de Soldador de Plástico Inalámbrico SEESII con 400 Grapas y Accesorios",
-      "headline": null,
-      "post": "Una herramienta inalámbrica muy útil para reparar piezas plásticas en automóviles, electrodomésticos y objetos cotidianos. Incluye 400 grapas de diferentes tipos y accesorios para realizar trabajos de unión y refuerzo con total comodidad.",
-      "post_en": "A handy cordless tool designed to repair plastic parts in cars, home appliances, and everyday items. It includes 400 staples of various types and accessories to perform bonding and reinforcement work with ease.",
-      "price_new": 25.2,
-      "price_old": 49.99,
-      "currency": "USD",
-      "discount_pct": 49.6,
-      "rating": 4.6,
-      "condition": "code",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71xasxabJHL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0H7BHDK3W/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20492223",
-      "published_at": "2026-12-09T03:45:35+00:00",
-      "revalidated_at": "2026-12-09T15:30:55+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0GTXKD53W",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500713",
       "published_at": "2026-12-09T03:30:40+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B08X5GPPRV",
@@ -1365,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501097",
       "published_at": "2026-12-09T03:30:40+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0FHL29G6C",
@@ -1783,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500680",
       "published_at": "2026-12-08T23:45:30+00:00",
-      "revalidated_at": "2026-12-09T15:30:55+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B07GPZYZBC",
@@ -1805,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499009",
       "published_at": "2026-12-08T23:30:35+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0GJBJJTVC",
@@ -2443,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498076",
       "published_at": "2026-12-08T17:15:43+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0DJTZ2ZYW",
@@ -2465,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492703",
       "published_at": "2026-12-08T17:00:57+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0GS1Y27ZS",
@@ -2487,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498379",
       "published_at": "2026-12-08T16:45:45+00:00",
-      "revalidated_at": "2026-12-09T15:15:48+00:00"
+      "revalidated_at": "2026-12-09T17:30:46+00:00"
     },
     {
       "asin": "B0H7J1CBJP",
@@ -2598,28 +2598,6 @@
       "deal_key": "sd:20488227",
       "published_at": "2026-12-08T16:01:02+00:00",
       "revalidated_at": "2026-12-09T16:15:46+00:00"
-    },
-    {
-      "asin": "B0FHMMH7LD",
-      "title": "Kung Fu Panda 2 (4K Ultra HD + Blu-ray + Digital)",
-      "title_es": "Kung Fu Panda 2 (4K Ultra HD + Blu-ray + Digital)",
-      "headline": null,
-      "post": "Disfruta de esta aclamada película de animación con la máxima calidad de imagen y sonido en formato físico y digital. Es una opción perfecta para coleccionistas y para compartir una divertida tarde de cine en familia. 🍿",
-      "post_en": "Enjoy this acclaimed animated film with top-tier picture and sound quality in both physical and digital formats. It is a perfect choice for collectors and for sharing a fun movie night with the family. 🍿",
-      "price_new": 14.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 57.2,
-      "rating": 4.8,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81wc0OB-rhL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FHMMH7LD/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20496840",
-      "published_at": "2026-12-08T15:45:54+00:00",
-      "revalidated_at": "2026-12-09T15:30:55+00:00"
     }
   ]
 }
