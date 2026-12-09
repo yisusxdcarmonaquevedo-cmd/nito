@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T04:00:49+00:00",
+  "generated_at": "2026-12-09T04:15:46+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
     {
       "asin": "B0DCZG33ZJ",
@@ -80,11 +80,11 @@
       "price_old": 109.99,
       "currency": "USD",
       "discount_pct": 70.2,
-      "rating": null,
+      "rating": 4.2,
       "condition": "prime",
       "code": null,
       "category": "Deporte y Fitness",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22848303.thumb",
+      "image": "https://m.media-amazon.com/images/I/51gQ+44yq1L._AC_SL1000_.jpg",
       "url": "https://amazon.com/dp/B0F4LYZMG1/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20500800",
@@ -102,11 +102,11 @@
       "price_old": 64.99,
       "currency": "USD",
       "discount_pct": 61.9,
-      "rating": null,
+      "rating": 4.2,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22849890.thumb",
+      "image": "https://m.media-amazon.com/images/I/71RJjpqdQUL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B08Z7GGFBX/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20501283",
@@ -212,11 +212,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.5,
-      "rating": null,
+      "rating": 4.1,
       "condition": "prime",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/6/0/0/8/3/1/0/450x450/22847946.thumb",
+      "image": "https://m.media-amazon.com/images/I/51itM7PvyAL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GTXKD53W/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20500713",
@@ -300,11 +300,11 @@
       "price_old": 79.99,
       "currency": "USD",
       "discount_pct": 44.9,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": "KQWWJQGH",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/7/4/7/9/3/450x450/22849044.thumb",
+      "image": "https://m.media-amazon.com/images/I/61MYuT5LMoL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0G4V5X47W/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20501025",
@@ -617,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492211",
       "published_at": "2026-12-09T00:15:32+00:00",
-      "revalidated_at": "2026-12-09T02:15:30+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0DBDMDTDT",
@@ -661,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498085",
       "published_at": "2026-12-09T00:00:42+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0CP9Z1S51",
@@ -683,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20490456",
       "published_at": "2026-12-09T00:00:42+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0G8GPWM7C",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20493492",
       "published_at": "2026-12-09T00:00:42+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0DT4HHWQP",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499684",
       "published_at": "2026-12-08T22:15:51+00:00",
-      "revalidated_at": "2026-12-09T02:15:30+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0B68GD936",
@@ -881,29 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499477",
       "published_at": "2026-12-08T22:15:51+00:00",
-      "revalidated_at": "2026-12-09T02:15:30+00:00"
-    },
-    {
-      "asin": "B0DRW5YPVY",
-      "title": "89 Pcs LEGO Star Wars Plo Koon’s Jedi Starfighter Microfighter (75400)",
-      "title_es": "LEGO Star Wars Microfighter del Caza Estelar Jedi de Plo Koon (75400) - 89 piezas",
-      "headline": null,
-      "post": "Este set de construcción LEGO Star Wars permite recrear la nave estelar de Plo Koon en un formato compacto y divertido. Es un regalo excelente tanto para jóvenes fans de la saga como para coleccionistas 🚀.",
-      "post_en": "This LEGO Star Wars building set lets you recreate Plo Koon's starfighter in a compact and fun format. It makes an excellent gift for young fans of the saga as well as collectors 🚀.",
-      "price_new": 8.92,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 74.5,
-      "rating": 4.8,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/812QjVqzreL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DRW5YPVY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20499891",
-      "published_at": "2026-12-08T22:00:52+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0H86ZPJWT",
@@ -925,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20497566",
       "published_at": "2026-12-08T22:00:52+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0DXMSSDHX",
@@ -1035,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499438",
       "published_at": "2026-12-08T20:30:45+00:00",
-      "revalidated_at": "2026-12-09T02:15:30+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0CSWV6DDH",
@@ -1057,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499855",
       "published_at": "2026-12-08T20:15:42+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B09FDCBW6W",
@@ -1321,7 +1299,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498364",
       "published_at": "2026-12-08T18:15:44+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B09P4P4PFJ",
@@ -1519,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20462697",
       "published_at": "2026-12-08T16:30:55+00:00",
-      "revalidated_at": "2026-12-09T02:15:30+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0H267QYDH",
@@ -1563,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496012",
       "published_at": "2026-12-08T16:15:50+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0GSGHQ7RK",
@@ -2289,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20496588",
       "published_at": "2026-12-08T11:31:01+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B08KQMXZFB",
@@ -2443,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494017",
       "published_at": "2026-12-08T09:30:29+00:00",
-      "revalidated_at": "2026-12-09T02:00:26+00:00"
+      "revalidated_at": "2026-12-09T04:15:46+00:00"
     },
     {
       "asin": "B0DDQ5RVRW",
