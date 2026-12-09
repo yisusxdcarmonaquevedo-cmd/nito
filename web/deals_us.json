@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-09T19:20:58+00:00",
+  "generated_at": "2026-12-09T19:30:46+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0DRW88QG9",
+      "title": "433-Pc LEGO Christmas Table Decoration Building Toy",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 16.8,
+      "price_old": 39.99,
+      "currency": "USD",
+      "discount_pct": 58.0,
+      "rating": 4.8,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/81Qh++ychUL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DRW88QG9/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20504301",
+      "published_at": "2026-12-09T19:30:46+00:00",
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
+    },
     {
       "asin": "B0DJ18HW8R",
       "title": "86-Piece LEGO City F1 Driver w/ McLaren Race Car Toy Set (60442)",
@@ -278,16 +300,16 @@
       "price_old": 24.99,
       "currency": "USD",
       "discount_pct": 68.0,
-      "rating": null,
+      "rating": 4.2,
       "condition": null,
       "code": null,
       "category": "Deporte y Fitness",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22857171.thumb",
+      "image": "https://m.media-amazon.com/images/I/81GcMWzleDL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0D8HYDMHF/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20503944",
       "published_at": "2026-12-09T17:45:47+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0HCNZ5Y2W",
@@ -300,16 +322,16 @@
       "price_old": 149.9,
       "currency": "USD",
       "discount_pct": 60.0,
-      "rating": null,
+      "rating": 5.0,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22860594.thumb",
+      "image": "https://m.media-amazon.com/images/I/71SBt3mN20L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HCNZ5Y2W/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20504874",
       "published_at": "2026-12-09T17:45:47+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B000Q3R6KS",
@@ -344,11 +366,11 @@
       "price_old": 36.99,
       "currency": "USD",
       "discount_pct": 55.4,
-      "rating": null,
+      "rating": 3.9,
       "condition": "coupon",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22859448.thumb",
+      "image": "https://m.media-amazon.com/images/I/81bVOQSDroL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GYDHSZBR/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20504532",
@@ -1057,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501532",
       "published_at": "2026-12-09T11:45:45+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0GYMQDH39",
@@ -1079,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501745",
       "published_at": "2026-12-09T11:45:45+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0DY329W6G",
@@ -1101,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502879",
       "published_at": "2026-12-09T09:45:43+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B01KW4T086",
@@ -1123,7 +1145,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501304",
       "published_at": "2026-12-09T09:45:43+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0HDMF1JFZ",
@@ -1255,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501682",
       "published_at": "2026-12-09T07:45:41+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0HMD3RLJS",
@@ -1365,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501139",
       "published_at": "2026-12-09T05:45:33+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0B5YPHMW8",
@@ -1497,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501634",
       "published_at": "2026-12-09T04:00:49+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0G86Z6QYF",
@@ -1673,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501097",
       "published_at": "2026-12-09T03:30:40+00:00",
-      "revalidated_at": "2026-12-09T17:30:46+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0FHL29G6C",
@@ -2091,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500680",
       "published_at": "2026-12-08T23:45:30+00:00",
-      "revalidated_at": "2026-12-09T17:30:46+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B07GPZYZBC",
@@ -2113,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499009",
       "published_at": "2026-12-08T23:30:35+00:00",
-      "revalidated_at": "2026-12-09T17:30:46+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0GJBJJTVC",
@@ -2289,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498856",
       "published_at": "2026-12-08T21:30:47+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0FGT66NX1",
@@ -2421,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499561",
       "published_at": "2026-12-08T19:45:59+00:00",
-      "revalidated_at": "2026-12-09T17:45:47+00:00"
+      "revalidated_at": "2026-12-09T19:30:46+00:00"
     },
     {
       "asin": "B0H8NYGSKK",
@@ -2620,28 +2642,6 @@
       "deal_key": "sd:20499045",
       "published_at": "2026-12-08T18:45:50+00:00",
       "revalidated_at": "2026-12-09T19:20:58+00:00"
-    },
-    {
-      "asin": "B0DTZT8VNB",
-      "title": "CRAFTSMAN High-Visibility Folding Utility Knife with 1 Blade (CMHT10352)",
-      "title_es": "Cuchillo plegable multiusos de alta visibilidad CRAFTSMAN",
-      "headline": null,
-      "post": "Esta navaja multiusos cuenta con un diseño plegable seguro y un acabado en color de alta visibilidad para localizarla fácilmente. Es una herramienta práctica y resistente para tareas de bricolaje y proyectos en el hogar 🛠️.",
-      "post_en": "This utility knife features a secure folding design and a high-visibility finish for easy location. It is a practical and durable tool for DIY tasks and home projects 🛠️.",
-      "price_new": 7.98,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 77.2,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/51GyG-ykX9L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DTZT8VNB/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20498364",
-      "published_at": "2026-12-08T18:15:44+00:00",
-      "revalidated_at": "2026-12-09T18:45:41+00:00"
     }
   ]
 }
