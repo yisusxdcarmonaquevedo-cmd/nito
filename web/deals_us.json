@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-10T03:00:38+00:00",
+  "generated_at": "2026-12-10T03:15:41+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0FWFJRJK8",
+      "title": "LEGO® Ideas Vending Machine Puzzle, 1000 Pieces | 26.75 x 19.75-inch at Amazon",
+      "title_es": "Puzzle LEGO® Ideas Máquina Expendedora, 1000 Piezas",
+      "headline": null,
+      "post": "Este desafiante rompecabezas de 1000 piezas destaca por su diseño original inspirado en el mundo LEGO. Es una opción ideal para los aficionados a los pasatiempos y coleccionistas que buscan un rato de entretenimiento. 🧩",
+      "post_en": "This challenging 1000-piece puzzle features an original design inspired by the LEGO world. It is an ideal choice for puzzle enthusiasts and collectors looking for some entertaining downtime. 🧩",
+      "price_new": 6.94,
+      "price_old": 12.99,
+      "currency": "USD",
+      "discount_pct": 46.6,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://slickdeals.net/attachment/2/9/8/1/5/7/1/1/450x450/22859643.thumb",
+      "url": "https://amazon.com/dp/B0FWFJRJK8/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20504583",
+      "published_at": "2026-12-10T03:15:41+00:00",
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
+    },
+    {
+      "asin": "B0CQPJKXVD",
+      "title": "3-in-1 Lisen MagSafe Magnetic Car Phone Mount (Black, Air Vent & Dashboard)",
+      "title_es": "Soporte Magnético para Coche MagSafe Lisen 3 en 1",
+      "headline": null,
+      "post": "Este versátil soporte magnético para coche es compatible con MagSafe y se puede instalar tanto en las rejillas de ventilación como en el salpicadero. Es perfecto para mantener tu teléfono seguro y visible mientras conduces. 📱",
+      "post_en": "This versatile magnetic car mount is MagSafe compatible and can be installed on either air vents or the dashboard. It is perfect for keeping your phone secure and visible while driving. 📱",
+      "price_new": 7.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 77.2,
+      "rating": 4.5,
+      "condition": "code",
+      "code": "FWKT2GI0",
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71pI7kbBxXL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CQPJKXVD/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20506998",
+      "published_at": "2026-12-10T03:15:41+00:00",
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
+    },
+    {
+      "asin": "B0H3Z18JFM",
+      "title": "LUHYAUAN Rechargeable Handheld Game for Kids w/10 Preloaded Classic Retro Games",
+      "title_es": "Consola de Juegos Portátil Recargable LUHYAUAN con 10 Clásicos Retro",
+      "headline": null,
+      "post": "Esta consola de mano compacta incluye diez juegos retro clásicos preinstalados para disfrutar en cualquier lugar. Es una alternativa entretenida y sencilla para los más pequeños. 🎮",
+      "post_en": "This compact handheld console comes with ten pre-installed classic retro games for entertainment on the go. It is an entertaining and simple option for kids. 🎮",
+      "price_new": 14.99,
+      "price_old": 29.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": null,
+      "condition": "code",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22864050.thumb",
+      "url": "https://amazon.com/dp/B0H3Z18JFM/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20506182",
+      "published_at": "2026-12-10T03:15:41+00:00",
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
+    },
+    {
+      "asin": "B0FNMR1R97",
+      "title": "young master Heavy-Duty Inflatable Snow Tube",
+      "title_es": "Copón Hinchable Resistente para la Nieve young master",
+      "headline": null,
+      "post": "Este trineo inflable de alta resistencia está diseñado para soportar bajas temperaturas y uso intenso en la nieve. Es un accesorio divertido para disfrutar de los descensos durante la temporada invernal. ❄️",
+      "post_en": "This heavy-duty inflatable snow tube is designed to withstand low temperatures and heavy use in the snow. It is a fun accessory for enjoying downhill rides during the winter season. ❄️",
+      "price_new": 20.0,
+      "price_old": 37.0,
+      "currency": "USD",
+      "discount_pct": 45.9,
+      "rating": null,
+      "condition": "code",
+      "code": null,
+      "category": "Deporte y Fitness",
+      "image": "https://slickdeals.net/attachment/9/5/3/2/3/450x450/22863618.thumb",
+      "url": "https://amazon.com/dp/B0FNMR1R97/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20505948",
+      "published_at": "2026-12-10T03:15:41+00:00",
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
+    },
     {
       "asin": "B088Z1CBHR",
       "title": "Learning Resources Coding Critters Go Pets Scrambles the Fox Coding Robot",
@@ -356,28 +444,6 @@
       "revalidated_at": "2026-12-10T01:30:40+00:00"
     },
     {
-      "asin": "B07KXFR48B",
-      "title": "Super Mario Galaxy Movie Bowser Jr. 10\" Planet Playset w/ Clown Car",
-      "title_es": "Set de juego Super Mario Galaxy de Bowser Jr. de 10 pulgadas con Coche Payaso",
-      "headline": null,
-      "post": "Este set de juego incluye una figura de Bowser Jr. con su icónico Coche Payaso inspirado en Super Mario Galaxy. Es un regalo ideal para fans y coleccionistas que disfrutan recreando aventuras del universo de Mario 🎮.",
-      "post_en": "This playset features a Bowser Jr. figure with his iconic Clown Car inspired by Super Mario Galaxy. It's an ideal gift for fans and collectors who enjoy recreating adventures from the Mario universe 🎮.",
-      "price_new": 11.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 65.7,
-      "rating": 4.9,
-      "condition": "coupon",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/71-tOv6HwUL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07KXFR48B/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20503086",
-      "published_at": "2026-12-10T01:15:33+00:00",
-      "revalidated_at": "2026-12-10T01:15:33+00:00"
-    },
-    {
       "asin": "B0C49KMM4Q",
       "title": "dasique Juicy Dewy Lip Tint (Various Shades)",
       "title_es": "Tinte de labios dasique Juicy Dewy (Varios tonos)",
@@ -397,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498874",
       "published_at": "2026-12-10T01:15:33+00:00",
-      "revalidated_at": "2026-12-10T01:15:33+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B0FGZVR5KR",
@@ -595,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504958",
       "published_at": "2026-12-09T23:15:50+00:00",
-      "revalidated_at": "2026-12-10T01:15:33+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B0G5WQ65P2",
@@ -1563,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504838",
       "published_at": "2026-12-09T16:30:53+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B0GKNC1MRJ",
@@ -1717,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500464",
       "published_at": "2026-12-09T15:00:49+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B0GS4WXYN5",
@@ -1739,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502291",
       "published_at": "2026-12-09T15:00:49+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B00DFBDALC",
@@ -1761,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500614",
       "published_at": "2026-12-09T14:45:40+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B01FDLA52I",
@@ -1783,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20503401",
       "published_at": "2026-12-09T14:45:40+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B011Q0F17O",
@@ -1805,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20503338",
       "published_at": "2026-12-09T14:30:45+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B0DZX7X8YB",
@@ -1827,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501205",
       "published_at": "2026-12-09T14:30:45+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B07R1WKMB3",
@@ -2003,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502027",
       "published_at": "2026-12-09T13:00:41+00:00",
-      "revalidated_at": "2026-12-10T01:00:32+00:00"
+      "revalidated_at": "2026-12-10T03:15:41+00:00"
     },
     {
       "asin": "B0DPGQBYJC",
@@ -2554,94 +2620,6 @@
       "deal_key": "sd:20476206",
       "published_at": "2026-12-09T04:45:39+00:00",
       "revalidated_at": "2026-12-10T01:46:01+00:00"
-    },
-    {
-      "asin": "B0DCZG33ZJ",
-      "title": "65W Amazon Basics USB-C GaN Wall Charger (White)",
-      "title_es": "Cargador de pared USB-C GaN de 65W Amazon Basics (Blanco)",
-      "headline": null,
-      "post": "Este cargador compacto de tecnología GaN ofrece una potencia eficiente para smartphones, tablets y portátiles compatibles. Es una opción práctica para quienes buscan reducir espacio en sus viajes o en el escritorio de casa 🔌.",
-      "post_en": "This compact GaN wall charger delivers efficient power for compatible smartphones, tablets, and laptops. It is a practical option for anyone looking to save space while traveling or at their home desk 🔌.",
-      "price_new": 9.5,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 72.9,
-      "rating": 4.3,
-      "condition": "coupon",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/51iiYXTPzwL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DCZG33ZJ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20501634",
-      "published_at": "2026-12-09T04:00:49+00:00",
-      "revalidated_at": "2026-12-10T02:30:33+00:00"
-    },
-    {
-      "asin": "B0G86Z6QYF",
-      "title": "Magic: The Gathering Secrets of Strixhaven Eerie 60-Card Theme Deck",
-      "title_es": "Mazo temático de 60 cartas Magic: The Gathering Secrets of Strixhaven Eerie",
-      "headline": null,
-      "post": "Este mazo preconstruido permite sumergirse rápidamente en el juego de cartas coleccionables con una temática centrada en la magia y el misterio. Es una alternativa adecuada tanto para jugadores principiantes como para coleccionistas que buscan ampliar sus opciones de juego.",
-      "post_en": "This pre-built deck lets you quickly dive into the collectible card game with a theme focused on magic and mystery. It is a suitable alternative for both beginner players and collectors looking to expand their gameplay options.",
-      "price_new": 11.22,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 67.9,
-      "rating": 4.6,
-      "condition": "coupon",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/71YNMJRs2xL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G86Z6QYF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20501724",
-      "published_at": "2026-12-09T04:00:49+00:00",
-      "revalidated_at": "2026-12-10T02:45:27+00:00"
-    },
-    {
-      "asin": "B0GVM4PKGL",
-      "title": "6-Pair Turandoss Huggie Hoop Earrings Set (Various Colors)",
-      "title_es": "Juego de 6 pares de pendientes de aro Turandoss Huggie (Varios colores)",
-      "headline": null,
-      "post": "Este juego incluye varios pares de pendientes de aro en distintos acabados para combinar fácilmente con el estilo diario. Son ligeros y versátiles, ideales para complementar cualquier atuendo de forma discreta 💍.",
-      "post_en": "This set includes multiple pairs of huggie hoop earrings in various finishes to easily match your everyday style. They are lightweight and versatile, ideal for subtly complementing any outfit 💍.",
-      "price_new": 3.99,
-      "price_old": 5.99,
-      "currency": "USD",
-      "discount_pct": 33.4,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/61OZAzB40tL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GVM4PKGL/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20501058",
-      "published_at": "2026-12-09T04:00:49+00:00",
-      "revalidated_at": "2026-12-10T02:45:27+00:00"
-    },
-    {
-      "asin": "B0F4LYZMG1",
-      "title": "New Balance 442 Pro FG V3 Soccer Cleats (Black 100/Nb 103 White, 11.5 Women/10 Men)",
-      "title_es": "Botas de fútbol New Balance 442 Pro FG V3 (Negro/Blanco)",
-      "headline": null,
-      "post": "Estas botas de fútbol están diseñadas para ofrecer un buen ajuste y control del balón en superficies de césped natural firme. Son una alternativa cómoda para deportistas que buscan rendimiento y durabilidad en el campo.",
-      "post_en": "These soccer cleats are designed to offer a good fit and ball control on firm natural grass surfaces. They are a comfortable alternative for athletes looking for performance and durability on the pitch.",
-      "price_new": 32.77,
-      "price_old": 109.99,
-      "currency": "USD",
-      "discount_pct": 70.2,
-      "rating": 4.2,
-      "condition": "prime",
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/51gQ+44yq1L._AC_SL1000_.jpg",
-      "url": "https://amazon.com/dp/B0F4LYZMG1/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20500800",
-      "published_at": "2026-12-09T04:00:49+00:00",
-      "revalidated_at": "2026-12-10T02:45:27+00:00"
     }
   ]
 }
