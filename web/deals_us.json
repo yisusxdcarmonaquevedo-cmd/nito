@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-11T22:30:37+00:00",
+  "generated_at": "2026-12-11T22:45:35+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0BWPX5LJC",
+      "title": "Campbell's Condensed Cream of Mushroom Soup, 10.5 oz Can (12 Pack)~$8.52 With S&S @ Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 8.52,
+      "price_old": 59.0,
+      "currency": "USD",
+      "discount_pct": 85.6,
+      "rating": 4.6,
+      "condition": "sns",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/81mZjARnOoL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0BWPX5LJC/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20515872",
+      "published_at": "2026-12-11T22:45:35+00:00",
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
+    },
+    {
+      "asin": "B0G1M3B1S3",
+      "title": "20-Count Swihorab Spring Clamps (Yellow-20pcs)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 4.99,
+      "price_old": 9.99,
+      "currency": "USD",
+      "discount_pct": 50.1,
+      "rating": 4.3,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81LyuWjngpL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0G1M3B1S3/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20502861",
+      "published_at": "2026-12-11T22:45:35+00:00",
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
+    },
     {
       "asin": "B07XC569XF",
       "title": "50-Count (2x25) Neutrogena Hydro Boost Makeup Remover Cleansing Wipes",
@@ -36,11 +80,11 @@
       "price_old": 69.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/3/3/2/3/5/9/2/4/450x450/22893471.thumb",
+      "image": "https://m.media-amazon.com/images/I/61MrxnyphNL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HSVTVN9D/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20516436",
@@ -58,11 +102,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 85.7,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/3/2/3/5/9/2/4/450x450/22895895.thumb",
+      "image": "https://m.media-amazon.com/images/I/71Qf3zYrNpL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H29GZRSG/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20517474",
@@ -102,11 +146,11 @@
       "price_old": 30.0,
       "currency": "USD",
       "discount_pct": 30.0,
-      "rating": null,
+      "rating": 4.8,
       "condition": null,
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/2/9/0/9/7/3/8/5/450x450/22842993.thumb",
+      "image": "https://m.media-amazon.com/images/I/819rh1Fg8wL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FQCSLVRY/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20498958",
@@ -146,11 +190,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 62.9,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": "AMNQB4GC",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22866048.thumb",
+      "image": "https://m.media-amazon.com/images/I/81j3kKfQSrL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H7VNRX23/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20506758",
@@ -617,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514486",
       "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0FZTG1QK6",
@@ -639,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514675",
       "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0D8BZDPXB",
@@ -661,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514543",
       "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B09JGFMM8D",
@@ -969,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511633",
       "published_at": "2026-12-11T15:01:21+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0HB4ZPDF4",
@@ -991,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504661",
       "published_at": "2026-12-11T15:01:21+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0GMLFFHS1",
@@ -1123,7 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514729",
       "published_at": "2026-12-11T13:00:33+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0H5JCZL1L",
@@ -1585,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513493",
       "published_at": "2026-12-11T06:45:37+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0HHND4GB7",
@@ -1629,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502531",
       "published_at": "2026-12-11T06:30:32+00:00",
-      "revalidated_at": "2026-12-11T20:30:51+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0DVBNBRFP",
@@ -1651,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512920",
       "published_at": "2026-12-11T06:15:26+00:00",
-      "revalidated_at": "2026-12-11T20:30:51+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B07GR77RZN",
@@ -1676,28 +1720,6 @@
       "revalidated_at": "2026-12-11T22:15:35+00:00"
     },
     {
-      "asin": "B0HK3T8S9W",
-      "title": "Ofeefan Women's 3/4 Sleeve Midi Dress Midi Dress w/ Side Pockets (Various)",
-      "title_es": "Ofeefan Vestido Midi de Manga 3/4 con Bolsillos Laterales para Mujer",
-      "headline": null,
-      "post": "Un vestido midi versátil y cómodo con mangas tres cuartos y prácticos bolsillos laterales. Es una prenda ideal para el día a día gracias a su diseño funcional y favorecedor 👗.",
-      "post_en": "A versatile and comfortable midi dress featuring three-quarter sleeves and practical side pockets. It is an ideal garment for everyday wear thanks to its functional and flattering design 👗.",
-      "price_new": 12.0,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 70.0,
-      "rating": 4.4,
-      "condition": "code",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/612qb2MwLgL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HK3T8S9W/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20504328",
-      "published_at": "2026-12-11T06:01:10+00:00",
-      "revalidated_at": "2026-12-11T20:30:51+00:00"
-    },
-    {
       "asin": "B0DWG5GV51",
       "title": "Lee Dayton High Top Sneaker (Various Colors/Sizes)",
       "title_es": "Lee Zapatillas Altas Dayton para Hombre",
@@ -1717,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499978",
       "published_at": "2026-12-11T06:01:10+00:00",
-      "revalidated_at": "2026-12-11T20:30:51+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0DYNSVL9D",
@@ -1783,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509728",
       "published_at": "2026-12-11T04:45:33+00:00",
-      "revalidated_at": "2026-12-11T20:45:47+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0FNBPXN72",
@@ -1827,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513157",
       "published_at": "2026-12-11T04:00:27+00:00",
-      "revalidated_at": "2026-12-11T20:30:51+00:00"
+      "revalidated_at": "2026-12-11T22:45:35+00:00"
     },
     {
       "asin": "B0DDKQ9P6Q",
@@ -2597,50 +2619,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20499831",
       "published_at": "2026-12-10T21:00:30+00:00",
-      "revalidated_at": "2026-12-11T21:45:37+00:00"
-    },
-    {
-      "asin": "B0GT4M9HDY",
-      "title": "COCOER 17\" x 30\" Non-Slip Washable Thin Kitchen Floor Mat (Beige or Grey)",
-      "title_es": "Alfombrilla de cocina antideslizante y lavable COCOER",
-      "headline": null,
-      "post": "Un tapete delgado para el suelo que ofrece un apoyo cómodo y es fácil de limpiar tras su uso. Perfecto para colocar frente al fregadero o la zona de cocina. 🏠",
-      "post_en": "A thin floor mat that offers comfortable support and is easy to clean after use. Perfect for placing in front of the sink or cooking area. 🏠",
-      "price_new": 7.49,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 78.6,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "1JR378QL",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81SR0x-s7LL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GT4M9HDY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20498040",
-      "published_at": "2026-12-10T19:46:44+00:00",
-      "revalidated_at": "2026-12-11T21:45:37+00:00"
-    },
-    {
-      "asin": "B0F3X74WT9",
-      "title": "Fanttik S2 Pro Cordless Electric Screwdriver Set w/ 20 Bits & 90° Angle Adapter (Space Grey)",
-      "title_es": "Destornillador eléctrico inalámbrico Fanttik S2 Pro con 20 puntas y adaptador angular de 90°",
-      "headline": null,
-      "post": "Un set versátil y ergonómico que facilita el montaje de muebles y pequeñas reparaciones en casa. Viene equipado con puntas variadas y un cabezal angular muy práctico 🛠️.",
-      "post_en": "A versatile and ergonomic set that makes assembling furniture and doing small home repairs easy. It comes equipped with various bits and a very practical angular head 🛠️.",
-      "price_new": 49.99,
-      "price_old": 99.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.5,
-      "condition": "code",
-      "code": "7RPXAACN",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61W7B3Lc+PL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F3X74WT9/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20500938",
-      "published_at": "2026-12-10T19:46:44+00:00",
       "revalidated_at": "2026-12-11T21:45:37+00:00"
     }
   ]
