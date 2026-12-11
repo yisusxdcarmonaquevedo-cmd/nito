@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T18:31:39+00:00",
+  "generated_at": "2026-12-11T18:45:35+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
     {
       "asin": "B0C34Y8C8L",
@@ -36,11 +36,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 57.2,
-      "rating": null,
+      "rating": 4.1,
       "condition": "code",
       "code": "M5DCBNET",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/1/1/9/6/7/1/6/450x450/22830603.thumb",
+      "image": "https://m.media-amazon.com/images/I/71-liUdqX9L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GGQTM54W/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20494233",
@@ -224,28 +224,6 @@
       "revalidated_at": "2026-12-11T17:15:56+00:00"
     },
     {
-      "asin": "B0CFS5PTCV",
-      "title": "It's Academic Video Game Controller Pencil Case w/ Mesh Pocket (Black)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 3.81,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 89.1,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/81-73HotYOL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CFS5PTCV/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20514717",
-      "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
-    },
-    {
       "asin": "B0FNRXHL41",
       "title": "LEGO Sunflowers 40524, 191 Pcs",
       "title_es": null,
@@ -265,7 +243,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514486",
       "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0FZTG1QK6",
@@ -287,7 +265,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514675",
       "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0D8BZDPXB",
@@ -309,7 +287,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514543",
       "published_at": "2026-12-11T17:00:47+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B09JGFMM8D",
@@ -617,7 +595,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511633",
       "published_at": "2026-12-11T15:01:21+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0HB4ZPDF4",
@@ -639,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504661",
       "published_at": "2026-12-11T15:01:21+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0GMLFFHS1",
@@ -771,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514729",
       "published_at": "2026-12-11T13:00:33+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0H5JCZL1L",
@@ -1453,7 +1431,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509728",
       "published_at": "2026-12-11T04:45:33+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0FNBPXN72",
@@ -1563,29 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20510112",
       "published_at": "2026-12-11T02:45:55+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
-    },
-    {
-      "asin": "B0DFW43B44",
-      "title": "ThermoMaven G2 Smart Bluetooth Wireless Meat Thermometer w/ 2 Probes",
-      "title_es": "Termómetro de carne inalámbrico inteligente Bluetooth ThermoMaven G2 con 2 sondas",
-      "headline": null,
-      "post": "Dispositivo inteligente para control de temperatura en cocina con doble sonda inalámbrica y conectividad Bluetooth. Ideal para conseguir el punto exacto en carnes tanto al horno como en la barbacoa 🍖.",
-      "post_en": "Smart kitchen temperature monitor featuring dual wireless probes and Bluetooth connectivity. Ideal for achieving the exact doneness on meats whether in the oven or on the grill 🍖.",
-      "price_new": 50.0,
-      "price_old": 149.99,
-      "currency": "USD",
-      "discount_pct": 66.7,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "894FGV5A",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/81OanEX1mGL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DFW43B44/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20511294",
-      "published_at": "2026-12-11T02:45:55+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0GHNBR9R8",
@@ -1607,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20498388",
       "published_at": "2026-12-11T02:45:55+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0GXGFYN69",
@@ -1783,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512365",
       "published_at": "2026-12-11T01:00:45+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0F7RLP987",
@@ -1805,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20476095",
       "published_at": "2026-12-11T01:00:45+00:00",
-      "revalidated_at": "2026-12-11T17:00:47+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0GZN262KB",
@@ -2069,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511138",
       "published_at": "2026-12-10T22:45:56+00:00",
-      "revalidated_at": "2026-12-11T16:45:53+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B019MDJMS6",
@@ -2091,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511447",
       "published_at": "2026-12-10T22:45:56+00:00",
-      "revalidated_at": "2026-12-11T16:45:53+00:00"
+      "revalidated_at": "2026-12-11T18:45:35+00:00"
     },
     {
       "asin": "B0GHBN7FJY",
