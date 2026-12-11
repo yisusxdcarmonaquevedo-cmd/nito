@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T00:00:38+00:00",
+  "generated_at": "2026-12-11T00:15:28+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
     {
       "asin": "B0CS8FFC1W",
@@ -190,11 +190,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 76.9,
-      "rating": null,
+      "rating": 4.2,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/6/0/0/8/3/1/0/450x450/22878882.thumb",
+      "image": "https://m.media-amazon.com/images/I/519O48WrgCL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GFVM2L1Z/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20511162",
@@ -732,10 +732,10 @@
     {
       "asin": "B0FS23D1DC",
       "title": "Sykooria 2 Piece Sleep Set Long Sleeve Christmas Red Pajamas w/ Pockets for Men",
-      "title_es": null,
+      "title_es": "Pijama largo navideño de dos piezas Sykooria para hombre",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este conjunto de pijama para hombre destaca por su diseño navideño en color rojo y práctico bolsillos laterales. Es una opción cómoda y abrigada para descansar en casa durante las noches más frías 🎄.",
+      "post_en": "This two-piece men's pajama set features a festive Christmas red design and convenient side pockets. It is a comfortable and warm option for relaxing at home during colder nights 🎄.",
       "price_new": 9.99,
       "price_old": 19.99,
       "currency": "USD",
@@ -925,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509491",
       "published_at": "2026-12-10T16:15:52+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0CNCBGM2S",
@@ -947,15 +947,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20508882",
       "published_at": "2026-12-10T16:15:52+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B000WHZF9W",
       "title": "1.3-Oz McCormick Slow Cooker Savory Pot Roast Seasoning Mix",
-      "title_es": null,
+      "title_es": "Mezcla de especias McCormick Slow Cooker Savory Pot Roast",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta mezcla de condimentos McCormick está diseñada para preparar un guiso de carne tierno y sabroso en la olla de cocción lenta. Es una opción práctica para quienes buscan comidas caseras reconfortantes sin complicaciones en la cocina 🍲.",
+      "post_en": "This McCormick seasoning mix is designed to prepare a tender and flavorful pot roast in your slow cooker. It is a convenient option for those looking for comforting, hassle-free homemade meals 🍲.",
       "price_new": 1.9,
       "price_old": 35.0,
       "currency": "USD",
@@ -974,10 +974,10 @@
     {
       "asin": "B0D79G8K7K",
       "title": "PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Pokémon Blossom at Amazon",
-      "title_es": null,
+      "title_es": "Mando inalámbrico PowerA Enhanced para Nintendo Switch - Pokémon Blossom",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este mando inalámbrico oficial para Nintendo Switch destaca por su diseño de Pokémon Blossom y controles de movimiento intuitivos. Es ideal para los jugadores que buscan comodidad y estilo durante sus largas sesiones de juego 🎮.",
+      "post_en": "This official wireless controller for Nintendo Switch features a Pokémon Blossom design and intuitive motion controls. It is ideal for gamers looking for comfort and style during long gaming sessions 🎮.",
       "price_new": 30.29,
       "price_old": 69.99,
       "currency": "USD",
@@ -996,10 +996,10 @@
     {
       "asin": "B0DS5Z8HZD",
       "title": "Fanttik G9 Handy Cordless Electric Spin Scrubber w/ 5 Brush Heads & LED Display",
-      "title_es": null,
+      "title_es": "Cepillo eléctrico limpiador inalámbrico Fanttik G9",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este cepillo de limpieza inalámbrico cuenta con cinco cabezales intercambiables y una práctica pantalla LED para ver el estado. Es perfecto para limpiar a fondo superficies del hogar con el mínimo esfuerzo 🧽.",
+      "post_en": "This cordless electric spin scrubber features five interchangeable brush heads and a handy LED display to check status. It is perfect for deep cleaning household surfaces with minimal effort 🧽.",
       "price_new": 35.99,
       "price_old": 69.99,
       "currency": "USD",
@@ -1018,10 +1018,10 @@
     {
       "asin": "B0FC88VX9S",
       "title": "1-Count Get Trend Harry Potter LED Compact Mirror (Various Colors)",
-      "title_es": null,
+      "title_es": "Espejo de bolsillo LED de Harry Potter Get Trend",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este espejo compacto con iluminación LED cuenta con un diseño inspirado en Harry Potter para llevar en el bolso. Resulta muy útil para retoques rápidos sobre la marcha y es un detalle estupendo para fans de la saga ✨.",
+      "post_en": "This compact LED-lit mirror features a Harry Potter-inspired design for everyday carry. It is very useful for quick touch-ups on the go and makes a great little detail for fans of the saga ✨.",
       "price_new": 9.99,
       "price_old": 15.56,
       "currency": "USD",
@@ -1040,10 +1040,10 @@
     {
       "asin": "B0G7FFHXWW",
       "title": "2-Pack Oakgarden Women's Straight Leg Cargo Scrub Pants (Various) from",
-      "title_es": null,
+      "title_es": "Pack de 2 pantalones sanitarios cargo Oakgarden para mujer",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos pantalones tipo cargo de corte recto ofrecen múltiples bolsillos y un tejido cómodo para largas jornadas laborales. Son una opción muy práctica para profesionales de la salud y otros sectores activos 👖.",
+      "post_en": "These straight-leg cargo pants feature multiple pockets and comfortable fabric for long work shifts. They are a very practical option for healthcare professionals and other active fields 👖.",
       "price_new": 11.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1062,10 +1062,10 @@
     {
       "asin": "B0CR37V1L2",
       "title": "CushyOasis Queen Size Breathable Memory Foam Cooling Pillow for Hot Sleepers Set of 2",
-      "title_es": null,
+      "title_es": "Pack de 2 almohadas viscoelásticas transpirables CushyOasis tamaño Queen",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas almohadas de espuma viscoelástica cuentan con un diseño transpirable pensado especialmente para personas calurosas al dormir. Ayudan a mantener una temperatura agradable y un buen soporte durante toda la noche 💤.",
+      "post_en": "These memory foam pillows feature a breathable design specifically tailored for hot sleepers. They help maintain a comfortable temperature and proper support throughout the night 💤.",
       "price_new": 25.19,
       "price_old": 43.99,
       "currency": "USD",
@@ -1084,10 +1084,10 @@
     {
       "asin": "B0FMS9GX5D",
       "title": "11-Pc LEGO Duplo Town Blue Police Motorcycle (10471)",
-      "title_es": null,
+      "title_es": "Moto de policía LEGO Duplo Town (10471)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este set de construcción LEGO Duplo incluye una simpática moto de policía y piezas grandes fáciles de manipular. Está pensado para estimular la creatividad y la destreza de los más pequeños en sus primeros juegos 🏍️.",
+      "post_en": "This LEGO Duplo building set includes a friendly police motorcycle and large, easy-to-handle pieces. It is designed to encourage creativity and fine motor skills in young children during their early play 🏍️.",
       "price_new": 8.0,
       "price_old": 35.0,
       "currency": "USD",
@@ -1106,10 +1106,10 @@
     {
       "asin": "B0GYNZW356",
       "title": "ADOME 2 Piece Lingerie Set for Women Off Shoulder Bra Panty Set",
-      "title_es": null,
+      "title_es": "Conjunto de lencería de 2 piezas ADOME con hombros descubiertos",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este conjunto de lencería incluye un sujetador de hombros descubiertos y braguita a juego con un diseño elegante. Es una opción cómoda para quienes buscan renovar su ropa interior con un toque delicado 🖤.",
+      "post_en": "This lingerie set includes an off-shoulder bra and matching panties with an elegant design. It is a comfortable option for those looking to refresh their underwear collection with a delicate touch 🖤.",
       "price_new": 4.99,
       "price_old": 10.99,
       "currency": "USD",
@@ -1128,10 +1128,10 @@
     {
       "asin": "B0CH7ZND22",
       "title": "Toss and Catch Ball Game w/ 2 Paddles, Outdoor Toys",
-      "title_es": null,
+      "title_es": "Juego de pelota Toss and Catch con 2 palas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este clásico juego de exterior incluye dos palas con superficie adherente y una pelota para lanzar y atrapar fácilmente. Es una actividad divertida y dinámica para disfrutar al aire libre en familia o con amigos 🎾.",
+      "post_en": "This classic outdoor game includes two paddles with a grip surface and a ball to easily throw and catch. It is a fun and dynamic activity to enjoy outdoors with family or friends 🎾.",
       "price_new": 9.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1150,10 +1150,10 @@
     {
       "asin": "B0GS5GYYVQ",
       "title": "[Prime] 45W 10000mAh Baseus PicoGo AR11 Portable Charger w/ Dual Built-In Usb-C Cables (2.3' Usb-C Retractable Cable)",
-      "title_es": null,
+      "title_es": "Cargador portátil Baseus PicoGo AR11 de 45W y 10000mAh",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este power bank compacto cuenta con cables USB-C integrados y retráctiles para una mayor comodidad al cargar dispositivos. Es un accesorio muy útil para mantener el móvil o la tablet con batería durante todo el día 🔋.",
+      "post_en": "This compact power bank features built-in retractable USB-C cables for added convenience when charging devices. It is a very useful accessory to keep your phone or tablet powered throughout the day 🔋.",
       "price_new": 29.99,
       "price_old": 69.99,
       "currency": "USD",
@@ -1172,10 +1172,10 @@
     {
       "asin": "B0FLF49GQ3",
       "title": "26L JanSport Cross Town Plus Backpack (Pasta Party)",
-      "title_es": null,
+      "title_es": "Mochila JanSport Cross Town Plus de 26L (Pasta Party)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "La mochila JanSport Cross Town Plus ofrece una capacidad de 26 litros con un diseño cómodo y duradero para el día a día. Es ideal tanto para estudiantes como para quienes necesitan llevar sus pertenencias de forma organizada y ligera. 🎒",
+      "post_en": "The 26L JanSport Cross Town Plus backpack offers a comfortable and durable design for everyday use. It is ideal for students and anyone needing to carry their belongings organized and light. 🎒",
       "price_new": 15.95,
       "price_old": 29.95,
       "currency": "USD",
@@ -1194,10 +1194,10 @@
     {
       "asin": "B0FWPQ8NV4",
       "title": "12-Lb Rachael Ray Nutrish Healthy Weight Turkey Dry Dog Food",
-      "title_es": null,
+      "title_es": "Comida seca para perro Rachael Ray Nutrish Healthy Weight (12 lb)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este pienso para perros Rachael Ray Nutrish está formulado con pavo real para ayudar a mantener un peso saludable. Es una opción nutritiva diseñada para cuidar la salud y la vitalidad de tu mascota en cada comida. 🐕",
+      "post_en": "This Rachael Ray Nutrish dog food is formulated with real turkey to help maintain a healthy weight. It is a nutritious option designed to care for your pet's health and vitality with every meal. 🐕",
       "price_new": 10.44,
       "price_old": 35.0,
       "currency": "USD",
@@ -1216,10 +1216,10 @@
     {
       "asin": "B0H3NRSCV9",
       "title": "5000mAh Power Bank w/ Built-in 3 Cables & AC Plug from",
-      "title_es": null,
+      "title_es": "Batería externa de 5000mAh con 3 cables integrados y enchufe AC",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta batería externa cuenta con una capacidad de 5000mAh, tres cables integrados y un enchufe de pared para mayor comodidad. Es un accesorio muy práctico para cargar tus dispositivos móviles de forma sencilla estés donde estés. 🔋",
+      "post_en": "This power bank features a 5000mAh capacity, three built-in cables, and a wall plug for added convenience. It is a practical accessory to easily charge your mobile devices wherever you are. 🔋",
       "price_new": 14.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1238,10 +1238,10 @@
     {
       "asin": "B0FSKH6KNJ",
       "title": "Avsead Boys' Sherpa Fleece-Lined Full-Zip Hoodie Jacket (Dark Gray/Navy)",
-      "title_es": null,
+      "title_es": "Sudadera con capucha y cremallera forrada de sherpa Avsead para niño",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta chaqueta con capucha de Avsead para niño cuenta con un suave forro de sherpa y cierre completo de cremallera. Proporciona una gran calidez y comodidad para el uso diario en los días más fríos. 🧥",
+      "post_en": "This Avsead full-zip hoodie for boys features a soft sherpa fleece lining and a full zipper closure. It provides great warmth and comfort for everyday wear on colder days. 🧥",
       "price_new": 14.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1260,10 +1260,10 @@
     {
       "asin": "B0HD677C49",
       "title": "Mini Portable Projector with WiFi, Bluetooth & 210° Rotation",
-      "title_es": null,
+      "title_es": "Mini proyector portátil con WiFi, Bluetooth y rotación de 210°",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este mini proyector portátil incluye conectividad WiFi y Bluetooth, además de un soporte con rotación de 210 grados. Es perfecto para disfrutar de películas y series en cualquier lugar de la casa con una configuración sencilla. 📽️",
+      "post_en": "This mini portable projector includes WiFi and Bluetooth connectivity, plus a 210-degree rotating stand. It is perfect for enjoying movies and shows anywhere in the house with a simple setup. 📽️",
       "price_new": 39.99,
       "price_old": 79.98,
       "currency": "USD",
@@ -1282,10 +1282,10 @@
     {
       "asin": "B0GCHQQBT7",
       "title": "ZURU Mini Brands Mini Book Advent Calendar",
-      "title_es": null,
+      "title_es": "Calendario de Adviento ZURU Mini Brands Mini Book",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este calendario de Adviento de Zuru incluye miniaturas coleccionables de libros muy populares para descubrir cada día. Es un regalo entretenido y original para los amantes de la lectura y los coleccionables. 📚",
+      "post_en": "This Zuru Advent calendar includes popular collectible book miniatures to discover day by day. It is an entertaining and original gift for book lovers and collectors alike. 📚",
       "price_new": 13.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1299,15 +1299,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20507751",
       "published_at": "2026-12-10T14:15:40+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0H8XTJGGP",
       "title": "4-Pack ATFIXM Magnetic Rechargeable LED Work Light (Matte Black)",
-      "title_es": null,
+      "title_es": "Paquete de 4 luces de trabajo LED magnéticas recargables ATFIXM",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas luces de trabajo LED de ATFIXM son magnéticas, recargables y vienen en un práctico pack de cuatro unidades. Ofrecen una iluminación versátil y manos libres para talleres, reparaciones o emergencias. 💡",
+      "post_en": "These ATFIXM LED work lights are magnetic, rechargeable, and come in a convenient four-pack. They offer versatile, hands-free lighting for workshops, repairs, or emergencies. 💡",
       "price_new": 37.38,
       "price_old": 79.99,
       "currency": "USD",
@@ -1326,10 +1326,10 @@
     {
       "asin": "B0GX7P68PK",
       "title": "Craftsman V20 Cordless Interchangeable Multi-Size LED Ratchet Wrench",
-      "title_es": null,
+      "title_es": "Llave de carraca LED inalámbrica intercambiable Craftsman V20",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta llave de carraca inalámbrica Craftsman V20 funciona con batería y cuenta con luz LED integrada. Es una herramienta potente y versátil diseñada para facilitar trabajos de apriete en espacios reducidos. 🔧",
+      "post_en": "This Craftsman V20 cordless ratchet wrench is battery-powered and features an integrated LED light. It is a powerful and versatile tool designed to make fastening tasks easier in tight spaces. 🔧",
       "price_new": 79.0,
       "price_old": 139.0,
       "currency": "USD",
@@ -1348,10 +1348,10 @@
     {
       "asin": "B0D96F529K",
       "title": "GuliKit TMR Magnetic Anti-Drift Joystick Replacement for PS5 DualSense & Edge Controllers",
-      "title_es": null,
+      "title_es": "Joystick de repuesto magnético anti-deriva GuliKit TMR para mandos PS5",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este repuesto de joystick GuliKit TMR utiliza tecnología magnética para evitar el problema de la deriva en los mandos de PS5. Es una mejora duradera ideal para jugadores que buscan mayor precisión y control. 🎮",
+      "post_en": "This GuliKit TMR joystick replacement uses magnetic technology to prevent stick drift on PS5 controllers. It is a durable upgrade ideal for gamers looking for greater precision and control. 🎮",
       "price_new": 12.23,
       "price_old": 35.0,
       "currency": "USD",
@@ -1365,15 +1365,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20504655",
       "published_at": "2026-12-10T14:01:39+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0BXMNJDW3",
       "title": "$19.99, FS, Best Buy, TP-Link - Tapo Smart Wi-Fi Plug Mini with Matter (3-pack) - White",
-      "title_es": null,
+      "title_es": "Enchufe inteligente Wi-Fi Mini TP-Link Tapo con Matter (Pack de 3)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos enchufes inteligentes TP-Link Tapo son compatibles con el estándar Matter y se conectan mediante Wi-Fi. Permiten automatizar y controlar de forma sencilla los dispositivos del hogar desde el móvil. 🔌",
+      "post_en": "These TP-Link Tapo smart plugs are compatible with the Matter standard and connect via Wi-Fi. They allow you to easily automate and control home appliances directly from your smartphone. 🔌",
       "price_new": 19.99,
       "price_old": 49.99,
       "currency": "USD",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509356",
       "published_at": "2026-12-10T14:01:39+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0FQ3SQQFX",
@@ -1541,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509146",
       "published_at": "2026-12-10T13:45:48+00:00",
-      "revalidated_at": "2026-12-10T22:00:39+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0DQV4ZJ96",
@@ -1827,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20507298",
       "published_at": "2026-12-10T09:45:42+00:00",
-      "revalidated_at": "2026-12-10T22:00:39+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0F4X7175J",
@@ -1849,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501076",
       "published_at": "2026-12-10T09:45:42+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0FFP3D2HP",
@@ -1915,29 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20501442",
       "published_at": "2026-12-10T08:00:38+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
-    },
-    {
-      "asin": "B01LZ40KKC",
-      "title": "Golf NFL Denver Broncos Retractable Divot Tool Switchblade Divot Tool with Double-Sided Magnetic Ball Marker, Features Patented Single Prong Design, Switchblade",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 4.16,
-      "price_old": 17.99,
-      "currency": "USD",
-      "discount_pct": 76.9,
-      "rating": 4.6,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/711kKdP+tAL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B01LZ40KKC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20508345",
-      "published_at": "2026-12-10T07:30:41+00:00",
-      "revalidated_at": "2026-12-10T22:00:39+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0FJY6YX6C",
@@ -2113,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504367",
       "published_at": "2026-12-10T05:45:28+00:00",
-      "revalidated_at": "2026-12-10T22:00:39+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0CN9K767B",
@@ -2223,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20507253",
       "published_at": "2026-12-10T04:00:36+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0FMYVKFVT",
@@ -2245,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20505978",
       "published_at": "2026-12-10T03:45:29+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0GKC1DJCK",
@@ -2267,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20473674",
       "published_at": "2026-12-10T03:45:29+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B0HMJ9FPN9",
@@ -2399,7 +2377,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20505948",
       "published_at": "2026-12-10T03:15:41+00:00",
-      "revalidated_at": "2026-12-10T22:00:39+00:00"
+      "revalidated_at": "2026-12-11T00:15:28+00:00"
     },
     {
       "asin": "B088Z1CBHR",
