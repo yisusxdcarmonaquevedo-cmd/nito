@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:15:28+00:00",
+  "generated_at": "2026-12-11T00:30:33+00:00",
   "market": "us",
   "count": 119,
   "deals": [
@@ -102,11 +102,11 @@
       "price_old": 56.0,
       "currency": "USD",
       "discount_pct": 90.4,
-      "rating": null,
+      "rating": 4.8,
       "condition": null,
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/1/2/8/0/9/4/450x450/22793481.thumb",
+      "image": "https://m.media-amazon.com/images/I/91A0MnnCtUL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HG711VXT/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20479902",
@@ -309,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20510091",
       "published_at": "2026-12-10T22:30:30+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0B4MZWCXK",
@@ -754,10 +754,10 @@
     {
       "asin": "B0HGXXQW29",
       "title": "14.5\" EASYERA Large LED Digital Wall Clock w/ Remote, Weather Forecast & Dual Alarms (Blue)",
-      "title_es": null,
+      "title_es": "Reloj de pared digital LED grande EASYERA de 14.5\" con mando, previsión del tiempo y doble alarma (Azul)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este reloj de pared digital destaca por su gran pantalla LED azul e incluye mando a distancia, función de pronóstico del tiempo y doble alarma. Es un complemento muy útil y claro para cualquier estancia del hogar o la oficina.",
+      "post_en": "This large LED digital wall clock features a clear blue display, a convenient remote control, weather forecasting, and dual alarms. It is a practical and easy-to-read addition for any home or office space.",
       "price_new": 22.19,
       "price_old": 35.0,
       "currency": "USD",
@@ -776,10 +776,10 @@
     {
       "asin": "B0HGLMGJZ1",
       "title": "3-Pair ZhiNuSi Men’s Merino Wool Blend Cushioned Crew Hiking Socks (8–12 or 13–15, Various Colors)",
-      "title_es": null,
+      "title_es": "Calcetines de senderismo acolchados de mezcla de lana merina para hombre ZhiNuSi, 3 pares (Varios colores)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Pack de tres pares de calcetines para senderismo confeccionados con una mezcla de lana merina y zonas acolchadas. Ofrecen una excelente comodidad y protección térmica para quienes disfrutan caminando al aire libre.",
+      "post_en": "A 3-pack of men's hiking socks crafted from a comfortable merino wool blend with targeted cushioning. They provide great warmth and comfort for anyone who enjoys outdoor walking and hiking.",
       "price_new": 9.49,
       "price_old": 35.0,
       "currency": "USD",
@@ -798,10 +798,10 @@
     {
       "asin": "B000VO1CIE",
       "title": "Melissa & Doug Travel Portable Flip-to-Win Wooden Memory Game w/ 25 Flaps & 7 Double-Sided Cards",
-      "title_es": null,
+      "title_es": "Juego de memoria portátil de madera Melissa & Dogg con 25 solapas y 7 tarjetas de doble cara",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un divertido juego de memoria portátil fabricado en madera que incluye 25 solapas y siete tarjetas ilustradas por ambas caras. Está pensado para entretener a los más pequeños mientras desarrollan su agilidad mental en cualquier viaje.",
+      "post_en": "A fun, portable wooden memory game featuring 25 flaps and 7 double-sided illustrated cards. It's designed to keep kids entertained while helping them practice their memory skills on the go.",
       "price_new": 7.4,
       "price_old": 35.0,
       "currency": "USD",
@@ -820,10 +820,10 @@
     {
       "asin": "B0GGGTLJ9F",
       "title": "AstroAI H2 Pro Cordless Tire Inflator Portable Air Compressor Tire Pump (Yellow)",
-      "title_es": null,
+      "title_es": "Minicompresor de aire portátil sin cable AstroAI H2 Pro para neumáticos (Amarillo)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este compresor de aire inalámbrico es una herramienta práctica y portátil para inflar neumáticos de coche, bicicleta o balones de forma rápida. Cuenta con un diseño compacto en color amarillo que resulta ideal para llevar siempre en el maletero.",
+      "post_en": "This cordless portable air compressor is a handy tool for quickly inflating car tires, bikes, or sports balls. Its compact yellow design makes it easy to keep in your trunk for emergencies.",
       "price_new": 21.99,
       "price_old": 62.99,
       "currency": "USD",
@@ -842,10 +842,10 @@
     {
       "asin": "B0GPSLXZN5",
       "title": "85\" TCL QM8L Series Mini LED QLED 4K 144Hz Smart Google TV",
-      "title_es": null,
+      "title_es": "Smart Google TV TCL QM8L Series Mini LED QLED 4K de 85\" y 144Hz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un televisor inteligente de gran formato con tecnología Mini LED QLED, resolución 4K y una tasa de refresco de 144Hz. Está pensado para quienes buscan una experiencia de cine y videojuegos inmersiva en casa.",
+      "post_en": "A massive smart TV featuring Mini LED QLED technology, 4K resolution, and a 144Hz refresh rate. It is designed for anyone looking to enjoy an immersive home cinema and gaming experience.",
       "price_new": 199.0,
       "price_old": 858.0,
       "currency": "USD",
@@ -864,10 +864,10 @@
     {
       "asin": "B0HJQJRDS6",
       "title": "8\" Astercook Japanese-Style High-Carbon Stainless Steel Chef Knife w/ Pakkawood Handle & Sheath",
-      "title_es": null,
+      "title_es": "Cuchillo de cocinero estilo japonés Astercook de 8\" en acero inoxidable de alto carbono con mango de madera Pakka y funda",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este cuchillo de chef de estilo japonés cuenta con una hoja de acero inoxidable de alto carbono y un elegante mango de madera Pakka. Es una herramienta equilibrada y precisa para cualquier aficionado o experto en la cocina.",
+      "post_en": "This Japanese-style chef's knife features a high-carbon stainless steel blade and a durable Pakkawood handle. It is a precise and well-balanced tool for home cooks and culinary enthusiasts alike.",
       "price_new": 19.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -881,15 +881,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20491434",
       "published_at": "2026-12-10T16:30:55+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0DSR9CHB1",
       "title": "55\" TCL QM6K QLED Mini LED 4K 144Hz Smart Google TV",
-      "title_es": null,
+      "title_es": "Smart Google TV TCL QM6K QLED Mini LED 4K de 55\" y 144Hz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Televisor inteligente de 55 pulgadas con tecnología QLED Mini LED, resolución 4K y una fluidez de 144Hz. Ofrece una gran calidad de imagen para disfrutar de películas, series y videojuegos con colores muy definidos.",
+      "post_en": "A 55-inch smart TV equipped with QLED Mini LED technology, 4K resolution, and a 144Hz refresh rate. It delivers sharp image quality and vibrant colors for movies, shows, and gaming.",
       "price_new": 417.99,
       "price_old": 599.99,
       "currency": "USD",
@@ -903,15 +903,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20509821",
       "published_at": "2026-12-10T16:30:55+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0H6G1NLY7",
       "title": "Avidlove Lingerie Lace Underwire Lingeries Set Mesh Bra and Panty",
-      "title_es": null,
+      "title_es": "Conjunto de lencería de encaje Avidlove con sujetador con aro y braguita de malla",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Conjunto de lencería femenina que combina detalles de encaje delicado, un sujetador con aros y una braguita de malla transparente. Una opción elegante y cómoda para el uso diario o ocasiones especiales.",
+      "post_en": "A delicate women's lingerie set featuring intricate lace details, an underwire bra, and a sheer mesh panty. It offers a stylish and comfortable option for everyday wear or special moments.",
       "price_new": 6.99,
       "price_old": 16.99,
       "currency": "USD",
@@ -930,10 +930,10 @@
     {
       "asin": "B0CNCBGM2S",
       "title": "The North Face Men's Junction Insulated Jacket (Various Colors & Sizes)",
-      "title_es": null,
+      "title_es": "Chaqueta con aislamiento térmico The North Face Junction para hombre (Varios colores y tallas)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta chaqueta acolchada para hombre de The North Face combina aislamiento térmico y un diseño ligero para el día a día. Es una prenda versátil y abrigada para protegerse del frío urbano o durante excursiones.",
+      "post_en": "This men's insulated jacket from The North Face combines lightweight warmth with a versatile everyday design. It's a great option for staying comfortable during chilly commutes or outdoor walks.",
       "price_new": 79.98,
       "price_old": 130.0,
       "currency": "USD",
@@ -1255,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500497",
       "published_at": "2026-12-10T14:30:49+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0HD677C49",
@@ -1277,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509317",
       "published_at": "2026-12-10T14:30:49+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0GCHQQBT7",
@@ -1321,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499849",
       "published_at": "2026-12-10T14:15:40+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0GX7P68PK",
@@ -1392,10 +1392,10 @@
     {
       "asin": "B0FQ3SQQFX",
       "title": "Skechers Women's Reggae Slim Daily Vibe Sandals (Various Sizes)",
-      "title_es": null,
+      "title_es": "Sandalias Skechers Reggae Slim Daily Vibe para mujer (Varias tallas)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Sandalias informales para mujer de la marca Skechers, diseñadas para ofrecer una pisada cómoda y amortiguada durante todo el día. Cuentan con tiras ajustables y son ideales para pasear en los días cálidos.",
+      "post_en": "Casual women's sandals from Skechers designed to provide cushioned comfort for all-day wear. Featuring adjustable straps, they are a great choice for warm-weather walking and daily outings.",
       "price_new": 28.49,
       "price_old": 75.0,
       "currency": "USD",
@@ -1409,15 +1409,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20478360",
       "published_at": "2026-12-10T14:01:39+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0DZX9LVNP",
       "title": "Minthouz 14-in-1 DisplayLink USB-C Docking Station w/ Triple 4K@60Hz Monitor Support & 100W PD Charging",
-      "title_es": null,
+      "title_es": "Base de conexión Minthouz 14 en 1 DisplayLink USB-C",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta base de conexión permite conectar hasta tres monitores en resolución 4K y ofrece carga rápida de 100W mediante USB-C. Es una solución muy práctica para ampliar las opciones de conectividad en teletrabajo o estaciones de oficina 💻.",
+      "post_en": "This docking station allows you to connect up to three 4K monitors and offers 100W fast charging via USB-C. It is a very practical solution to expand connectivity options for remote work or office setups 💻.",
       "price_new": 91.91,
       "price_old": 199.81,
       "currency": "USD",
@@ -1431,15 +1431,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20492574",
       "published_at": "2026-12-10T14:01:39+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B09HJH1S41",
       "title": "GOOLOO GP4000 4000A 12V Portable Car Battery Jump Starter w/ EVA Storage Case",
-      "title_es": null,
+      "title_es": "Arrancador de batería portátil para coche GOOLOO GP4000 4000A",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un arrancador portátil de gran potencia con 4000A que incluye un estuche rígido para guardarlo cómodamente en el maletero. Resulta ideal para emergencias en carretera y para arrancar vehículos de 12V de forma autónoma 🚗.",
+      "post_en": "A powerful 4000A portable jump starter that includes a hard storage case to keep it handy in your trunk. It is ideal for roadside emergencies and starting 12V vehicles independently 🚗.",
       "price_new": 60.0,
       "price_old": 120.0,
       "currency": "USD",
@@ -1453,15 +1453,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20508045",
       "published_at": "2026-12-10T14:01:39+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B017OVC2QM",
       "title": "Fluke 376 FC True-RMS Wireless Clamp Meter with iFlex | 1000A AC/DC measurement, included iFlex probe, Fluke Connect wireless, inrush capture, VFD low-pass filter",
-      "title_es": null,
+      "title_es": "Pinza amperimétrica inalámbrica True-RMS Fluke 376 FC",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una pinza amperimétrica profesional con sonda iFlex que permite mediciones de hasta 1000A en corriente alterna y continua. Está diseñada para electricistas y técnicos que necesitan lecturas precisas y conectividad inalámbrica 🛠️.",
+      "post_en": "A professional True-RMS clamp meter with an iFlex probe that enables measurements up to 1000A AC/DC. It is designed for electricians and technicians who require accurate readings and wireless connectivity 🛠️.",
       "price_new": 436.49,
       "price_old": 699.99,
       "currency": "USD",
@@ -1475,15 +1475,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20508636",
       "published_at": "2026-12-10T14:01:39+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0GWCY3C9M",
       "title": "4-Pack 12-Oz Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler (Off Road)",
-      "title_es": null,
+      "title_es": "Set de 4 tazas térmicas de café Owala SmoothSip de 12 oz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un lote de cuatro tazas isotérmicas de acero inoxidable con tapa deslizante, ideales para mantener el café caliente durante los trayectos. Son perfectas para familias o para llevar la bebida favorita a cualquier parte ☕.",
+      "post_en": "A set of four insulated stainless steel coffee tumblers with a slider lid, ideal for keeping drinks warm during commutes. They are perfect for families or taking your favorite beverage anywhere ☕.",
       "price_new": 5.0,
       "price_old": 35.0,
       "currency": "USD",
@@ -1502,10 +1502,10 @@
     {
       "asin": "B0HJY1KWV3",
       "title": "CyberpowerPC Gamer Supreme Gaming PC: Ryzen 7 8700F, RX 9070 GRE, 32GB DDR5, 2TB SSD",
-      "title_es": null,
+      "title_es": "PC gaming CyberpowerPC Gamer Supreme",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un ordenador de sobremesa para juegos equipado con procesador Ryzen 7, gráficos RX 9070 GRE, 32 GB de RAM DDR5 y un SSD de 2 TB. Es una opción potente para jugar con fluidez y realizar tareas exigentes de edición 🎮.",
+      "post_en": "A high-performance gaming desktop featuring a Ryzen 7 processor, RX 9070 GRE graphics, 32GB of DDR5 RAM, and a 2TB SSD. It is a powerful choice for smooth gaming and demanding editing tasks 🎮.",
       "price_new": 178.0,
       "price_old": 747.0,
       "currency": "USD",
@@ -1524,10 +1524,10 @@
     {
       "asin": "B0G2TB51WV",
       "title": "Invincible VS - PlayStation 5 at Amazon",
-      "title_es": null,
+      "title_es": "Invincible VS para PlayStation 5 en Amazon",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un título de acción y lucha ambientado en el universo de Invincible, diseñado específicamente para la consola PlayStation 5. Ofrece combates dinámicos para los seguidores de la popular serie y los videojuegos de lucha 🕹️.",
+      "post_en": "An action and fighting game set in the Invincible universe, designed specifically for the PlayStation 5 console. It delivers dynamic combat for fans of the popular series and fighting games alike 🕹️.",
       "price_new": 24.97,
       "price_old": 49.99,
       "currency": "USD",
@@ -1546,10 +1546,10 @@
     {
       "asin": "B0DQV4ZJ96",
       "title": "[Prime] 6-Pack 26-Oz MALACASA Ceramic Soup Bowls (Soft White)",
-      "title_es": null,
+      "title_es": "Pack de 6 cuencos de cerámica para sopa MALACASA de 26 oz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un juego de seis boles cerámicos en color blanco suave, perfectos para sopas, cereales o ensaladas en el día a día. Su diseño elegante se adapta con facilidad a cualquier tipo de vajilla y mesa 🥣.",
+      "post_en": "A set of six soft white ceramic bowls, perfect for everyday soups, cereals, or salads. Their elegant design easily complements any type of tableware and dining setup 🥣.",
       "price_new": 15.59,
       "price_old": 33.99,
       "currency": "USD",
@@ -1568,10 +1568,10 @@
     {
       "asin": "B0H6K8SSF1",
       "title": "Fanttik Pix 3 Master Cordless Detail Pen Sander w/ 9 Sanding Heads & 6 Grits",
-      "title_es": null,
+      "title_es": "Lija de precisión inalámbrica Fanttik Pix 3 Master",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una herramienta de detalle inalámbrica que incluye nueve cabezales y seis grosores diferentes para trabajos minuciosos. Es muy útil para proyectos de manualidades, modelismo y pequeñas reparaciones en casa 🪵.",
+      "post_en": "A cordless detail sanding tool that includes nine heads and six different grits for meticulous tasks. It is very useful for crafting projects, scale modeling, and small household repairs 🪵.",
       "price_new": 55.99,
       "price_old": 85.99,
       "currency": "USD",
@@ -1590,10 +1590,10 @@
     {
       "asin": "B0858Z1YT8",
       "title": "Dune: The Graphic Novel, Book 1 (Kindle eBook)",
-      "title_es": null,
+      "title_es": "Dune: The Graphic Novel, Libro 1 (Versión Kindle)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "La adaptación en novela gráfica del clásico de la ciencia ficción Dune en formato digital para dispositivos Kindle. Es una lectura visualmente muy atractiva tanto para lectores veteranos como para quienes descubren este universo 📚.",
+      "post_en": "The graphic novel adaptation of the sci-fi classic Dune in a digital format for Kindle devices. It offers a visually striking reading experience for both longtime fans and newcomers to the universe 📚.",
       "price_new": 0.99,
       "price_old": 18.65,
       "currency": "USD",
@@ -1612,10 +1612,10 @@
     {
       "asin": "B0H3KPKZ3R",
       "title": "2-Pack 1100-Lumen Banral Dual-LED Rechargeable Pocket Flashlight w/ Magnetic Base & COB Side Light ($8.50/ each)",
-      "title_es": null,
+      "title_es": "Pack de 2 linternas de bolsillo recargables Banral de 1100 lúmenes",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un par de linternas de bolsillo compactas con doble LED, luz lateral COB y base magnética para mayor versatilidad. Resultan muy prácticas para llevar en el coche, herramientas o tener a mano en casa 🔦.",
+      "post_en": "A pair of compact pocket flashlights featuring dual LEDs, a COB side light, and a magnetic base for added versatility. They are very handy to keep in the car, toolbox, or around the house 🔦.",
       "price_new": 8.5,
       "price_old": 35.0,
       "currency": "USD",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20481258",
       "published_at": "2026-12-10T08:15:43+00:00",
-      "revalidated_at": "2026-12-10T22:30:30+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0CLWZ7MB2",
@@ -2267,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502912",
       "published_at": "2026-12-10T03:30:32+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0GF83LFLD",
@@ -2289,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20507559",
       "published_at": "2026-12-10T03:30:32+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0FWFJRJK8",
@@ -2553,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20505747",
       "published_at": "2026-12-10T01:46:01+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0GSWBV7R3",
@@ -2575,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20491137",
       "published_at": "2026-12-10T01:46:01+00:00",
-      "revalidated_at": "2026-12-10T22:15:32+00:00"
+      "revalidated_at": "2026-12-11T00:30:33+00:00"
     },
     {
       "asin": "B0F3CDL17L",
