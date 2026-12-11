@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T18:01:20+00:00",
+  "generated_at": "2026-12-11T18:15:46+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
     {
       "asin": "B0FQJCM1ZB",
@@ -80,11 +80,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 76.3,
-      "rating": null,
+      "rating": 4.7,
       "condition": "coupon",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/22894302.thumb",
+      "image": "https://m.media-amazon.com/images/I/51YtXpsDkKL._AC_SL1001_.jpg",
       "url": "https://amazon.com/dp/B0F7RMPWR7/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20516844",
@@ -375,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485284",
       "published_at": "2026-12-11T16:31:01+00:00",
-      "revalidated_at": "2026-12-11T16:31:01+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0G6KM4YBT",
@@ -397,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512866",
       "published_at": "2026-12-11T16:31:01+00:00",
-      "revalidated_at": "2026-12-11T16:31:01+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0FQJMCXYZ",
@@ -639,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513877",
       "published_at": "2026-12-11T14:30:51+00:00",
-      "revalidated_at": "2026-12-11T16:31:01+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0BNM2D9F6",
@@ -752,28 +752,6 @@
       "revalidated_at": "2026-12-11T18:01:20+00:00"
     },
     {
-      "asin": "B09TS1GZZZ",
-      "title": "Philips 9.8\" LED Double Ring Flush Mount Ceiling Light (Brushed Nickel)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 4.77,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 86.4,
-      "rating": 4.3,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71Ucead197L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B09TS1GZZZ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20514738",
-      "published_at": "2026-12-11T12:15:48+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
-    },
-    {
       "asin": "B0DK87842T",
       "title": "170-Oz Arm & Hammer Sensitive Skin Free & Clear Laundry Detergent",
       "title_es": null,
@@ -793,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514693",
       "published_at": "2026-12-11T12:15:48+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0H7HH57YS",
@@ -815,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20493591",
       "published_at": "2026-12-11T12:15:48+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0H9WM63CT",
@@ -837,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20491818",
       "published_at": "2026-12-11T12:15:48+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0FY1KHW86",
@@ -1145,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513445",
       "published_at": "2026-12-11T08:15:28+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0HF74V8WY",
@@ -1255,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492283",
       "published_at": "2026-12-11T06:30:32+00:00",
-      "revalidated_at": "2026-12-11T16:31:01+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B00QASSD7I",
@@ -1277,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502531",
       "published_at": "2026-12-11T06:30:32+00:00",
-      "revalidated_at": "2026-12-11T16:31:01+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0DVBNBRFP",
@@ -1299,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512920",
       "published_at": "2026-12-11T06:15:26+00:00",
-      "revalidated_at": "2026-12-11T16:31:01+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B07GR77RZN",
@@ -1343,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504328",
       "published_at": "2026-12-11T06:01:10+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0DWG5GV51",
@@ -1365,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499978",
       "published_at": "2026-12-11T06:01:10+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0DYNSVL9D",
@@ -1475,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513157",
       "published_at": "2026-12-11T04:00:27+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0DDKQ9P6Q",
@@ -2531,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20508156",
       "published_at": "2026-12-10T17:46:50+00:00",
-      "revalidated_at": "2026-12-11T16:16:07+00:00"
+      "revalidated_at": "2026-12-11T18:15:46+00:00"
     },
     {
       "asin": "B0FS23D1DC",
