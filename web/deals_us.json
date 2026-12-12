@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-12T08:15:34+00:00",
+  "generated_at": "2026-12-12T08:30:53+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0HSCHKT4H",
+      "title": "71.5\" VersionTECH 6-Tier Display Cabinet w/ Glass Doors & Motion-Activated RGB Lighting (Black)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 123.49,
+      "price_old": 239.0,
+      "currency": "USD",
+      "discount_pct": 48.3,
+      "rating": 4.4,
+      "condition": "code",
+      "code": "ZJ9GLL4B",
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81ZVfywvR1L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0HSCHKT4H/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20517573",
+      "published_at": "2026-12-12T08:30:53+00:00",
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
+    },
     {
       "asin": "B0BP7G2P7P",
       "title": "sportsnew Insulated Crossbody Water Bottle Sling Bag w/ Phone Pocket (Fits 32-40oz Bottles, Select Colors) from",
@@ -133,7 +155,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20519742",
       "published_at": "2026-12-12T06:30:34+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B000NWDSAE",
@@ -353,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20519106",
       "published_at": "2026-12-12T04:30:40+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0FM2WQMFG",
@@ -375,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20506254",
       "published_at": "2026-12-12T04:30:40+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0HC2SH3R6",
@@ -397,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500425",
       "published_at": "2026-12-12T04:30:40+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0GV43B82C",
@@ -551,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20503755",
       "published_at": "2026-12-12T02:30:28+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0FLJP7HLF",
@@ -925,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20515005",
       "published_at": "2026-12-12T00:30:40+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0DM27Z43V",
@@ -1299,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20516538",
       "published_at": "2026-12-11T22:30:37+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0HSVTVN9D",
@@ -1321,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20516436",
       "published_at": "2026-12-11T22:30:37+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0H29GZRSG",
@@ -1500,28 +1522,6 @@
       "revalidated_at": "2026-12-12T07:00:30+00:00"
     },
     {
-      "asin": "B0FY9BBRJS",
-      "title": "Resident Evil Requiem Amazon Exclusive Edition - Xbox Series X",
-      "title_es": "Resident Evil Requiem Amazon Exclusive Edition - Xbox Series X",
-      "headline": null,
-      "post": "Una edición exclusiva para coleccionistas de esta aclamada saga de supervivencia y terror en Xbox Series X. Ofrece una experiencia de juego inmersiva con gráficos avanzados, ideal para los seguidores de la franquicia 🎮.",
-      "post_en": "An exclusive collector's edition of this acclaimed survival horror saga for Xbox Series X. It delivers an immersive gaming experience with advanced graphics, ideal for fans of the franchise 🎮.",
-      "price_new": 35.0,
-      "price_old": 69.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.8,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/814PdQJFvLL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FY9BBRJS/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20517402",
-      "published_at": "2026-12-11T20:30:51+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
-    },
-    {
       "asin": "B0G2SSNHNQ",
       "title": "[+$11.70 WM Cash] LEGO Technic Fast and Furious Mitsubishi Eclipse, 42229",
       "title_es": "LEGO Technic Fast and Furious Mitsubishi Eclipse 42229",
@@ -1541,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20517288",
       "published_at": "2026-12-11T20:15:48+00:00",
-      "revalidated_at": "2026-12-12T06:15:33+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0DHX7QNXD",
@@ -1563,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20517306",
       "published_at": "2026-12-11T20:15:48+00:00",
-      "revalidated_at": "2026-12-12T06:15:33+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B01MAV3GQ6",
@@ -1585,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20516223",
       "published_at": "2026-12-11T20:15:48+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0G823WX38",
@@ -2025,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485284",
       "published_at": "2026-12-11T16:31:01+00:00",
-      "revalidated_at": "2026-12-12T06:30:34+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0G6KM4YBT",
@@ -2113,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512569",
       "published_at": "2026-12-11T15:45:48+00:00",
-      "revalidated_at": "2026-12-12T06:15:33+00:00"
+      "revalidated_at": "2026-12-12T08:30:53+00:00"
     },
     {
       "asin": "B0GWVPZ8MD",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B000YA8NYQ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20484231",
-      "published_at": "2026-12-11T08:45:41+00:00",
-      "revalidated_at": "2026-12-12T07:30:36+00:00"
-    },
-    {
-      "asin": "B0GFXSC8TR",
-      "title": "8-Pack JustFoodForDogs JustFresh Boost Dog Food Toppers (Sensitive Skin)",
-      "title_es": "Pack de 8 suplementos para perro JustFoodForDogs JustFresh",
-      "headline": null,
-      "post": "Un lote de complementos alimenticios formulados específicamente para favorecer la salud de la piel sensible en perros. Es una opción excelente para enriquecer la dieta diaria de tu mascota con ingredientes de calidad 🐕.",
-      "post_en": "A set of food toppers specifically formulated to support sensitive skin health in dogs. It's an excellent option to enrich your pet's daily diet with quality ingredients 🐕.",
-      "price_new": 18.73,
-      "price_old": 47.99,
-      "currency": "USD",
-      "discount_pct": 61.0,
-      "rating": 4.4,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/81j8aNpofSL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GFXSC8TR/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20484360",
       "published_at": "2026-12-11T08:45:41+00:00",
       "revalidated_at": "2026-12-12T07:30:36+00:00"
     }
