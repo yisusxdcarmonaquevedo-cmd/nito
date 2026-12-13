@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-13T01:00:26+00:00",
+  "generated_at": "2026-12-13T01:15:48+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B0FB2L7CC6",
+      "title": "Columbia Women's Switchback II Lined Long Rain Jacket (Various Sizes)",
+      "title_es": "Chubasquero largo con forro Switchback II para mujer de Columbia",
+      "headline": null,
+      "post": "Esta chaqueta impermeable larga cuenta con un forro interior suave para mayor comodidad en días lluviosos. Es una prenda ligera y funcional, ideal para el uso diario o caminatas urbanas 🧥.",
+      "post_en": "This long waterproof jacket features a soft inner lining for extra comfort on rainy days. It is a lightweight and functional garment, ideal for daily wear or urban walks 🧥.",
+      "price_new": 34.96,
+      "price_old": 100.0,
+      "currency": "USD",
+      "discount_pct": 65.0,
+      "rating": 4.4,
+      "condition": "prime",
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/71oPeh8dX2L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FB2L7CC6/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20502354",
+      "published_at": "2026-12-13T01:15:48+00:00",
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
+    },
+    {
+      "asin": "B0GVHFZW8D",
+      "title": "Ekouaer Women Robe Short Soft Bathrobe Ribbed Knit Lightweight Robes Long Sleeve Sleepwear with Pockets Purplish-Red XL",
+      "title_es": "Bata corta de punto acanalado con bolsillos para mujer de Ekouaer",
+      "headline": null,
+      "post": "Una bata ligera y suave de manga larga confeccionada en tejido de punto acanalado, perfecta para estar cómoda en casa. Incluye prácticos bolsillos laterales y un diseño cruzado muy agradable al tacto ✨.",
+      "post_en": "A soft and lightweight long-sleeve robe made from ribbed knit fabric, perfect for relaxing comfortably at home. It features practical side pockets and a pleasant wrap design ✨.",
+      "price_new": 8.99,
+      "price_old": 25.99,
+      "currency": "USD",
+      "discount_pct": 65.4,
+      "rating": 4.1,
+      "condition": null,
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/81Rru671p8L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GVHFZW8D/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20522781",
+      "published_at": "2026-12-13T01:15:48+00:00",
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
+    },
+    {
+      "asin": "B0FNCTZ9P2",
+      "title": "MontVoo Door Mat Indoor Entrance Doormat, Absorbent Durable Rubber Non Slip Front Door Mat",
+      "title_es": "Alfombrilla de entrada para interior MontVoo con base antideslizante",
+      "headline": null,
+      "post": "Este felpudo absorbente cuenta con una base de goma duradera que evita deslizamientos en la entrada de casa. Es ideal para retener la suciedad y la humedad de forma eficaz 🏠.",
+      "post_en": "This absorbent doormat features a durable rubber backing to prevent slipping at your home's entryway. It is ideal for effectively trapping dirt and moisture 🏠.",
+      "price_new": 9.99,
+      "price_old": 21.99,
+      "currency": "USD",
+      "discount_pct": 54.6,
+      "rating": 4.3,
+      "condition": "code",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/811JUbWqrAL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FNCTZ9P2/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20521956",
+      "published_at": "2026-12-13T01:15:48+00:00",
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
+    },
+    {
+      "asin": "B0DFYFJSVQ",
+      "title": "[Prime] 50\" x 70\" Kozyhvn 6-Layer 100% Cotton Muslin XL Throw Blanket (Beige)",
+      "title_es": "Manta de muselina de algodón de 6 capas Kozyhvn de 50\" x 70\"",
+      "headline": null,
+      "post": "Una manta grande de algodón transpirable con diseño de seis capas, suave y ligera para usar en el sofá o la cama. Aporta un toque acogedor y decorativo a cualquier estancia 🛋️.",
+      "post_en": "A large, breathable cotton blanket with a six-layer design, soft and lightweight for use on the sofa or bed. It adds a cozy and decorative touch to any room 🛋️.",
+      "price_new": 9.01,
+      "price_old": 18.98,
+      "currency": "USD",
+      "discount_pct": 52.5,
+      "rating": 4.4,
+      "condition": "code",
+      "code": "MEH8DFVY",
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71N3d4NzCVL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DFYFJSVQ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20506584",
+      "published_at": "2026-12-13T01:15:48+00:00",
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
+    },
     {
       "asin": "B0CPZH9MBJ",
       "title": "CRAFTSMAN VERSASTACK 20-Piece Metric and SAE Mechanics Tool Set",
@@ -353,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511870",
       "published_at": "2026-12-12T23:16:16+00:00",
-      "revalidated_at": "2026-12-12T23:16:16+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0GXLLC1W7",
@@ -507,7 +595,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20521689",
       "published_at": "2026-12-12T21:15:38+00:00",
-      "revalidated_at": "2026-12-12T23:16:16+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B005IHSM32",
@@ -661,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20521545",
       "published_at": "2026-12-12T19:15:37+00:00",
-      "revalidated_at": "2026-12-12T23:16:16+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0FLKC5JN4",
@@ -683,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514312",
       "published_at": "2026-12-12T19:15:37+00:00",
-      "revalidated_at": "2026-12-12T23:16:16+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0HKVJGCMS",
@@ -903,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20520990",
       "published_at": "2026-12-12T17:15:44+00:00",
-      "revalidated_at": "2026-12-12T23:16:16+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0G4VC56LJ",
@@ -2025,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20492760",
       "published_at": "2026-12-12T03:00:41+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0C9V48DDZ",
@@ -2333,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500344",
       "published_at": "2026-12-12T01:00:30+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0F7QV28WX",
@@ -2355,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513469",
       "published_at": "2026-12-12T00:45:32+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B00N4OP3OW",
@@ -2377,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514681",
       "published_at": "2026-12-12T00:45:32+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0FP152SJW",
@@ -2399,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20515005",
       "published_at": "2026-12-12T00:30:40+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0G2PK368C",
@@ -2421,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20518395",
       "published_at": "2026-12-12T00:15:39+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
+      "revalidated_at": "2026-12-13T01:15:48+00:00"
     },
     {
       "asin": "B0HCTBRVXM",
@@ -2554,72 +2642,6 @@
       "deal_key": "sd:20495607",
       "published_at": "2026-12-11T23:30:39+00:00",
       "revalidated_at": "2026-12-13T00:30:39+00:00"
-    },
-    {
-      "asin": "B0D4215HCX",
-      "title": "84W Lisen 4-in-1 Retractable Car Charger w/ Dual Usb-C & Dual Usb-A Ports (Grey)",
-      "title_es": "Cargador de coche retráctil 4 en 1 Lisen de 84W",
-      "headline": null,
-      "post": "Este cargador para coche cuenta con cables retráctiles y múltiples puertos USB para cargar varios dispositivos a la vez. Es un accesorio muy útil para mantener tus aparatos con batería durante los trayectos 🚗.",
-      "post_en": "This car charger features retractable cables and multiple USB ports to charge several devices at once. It is a very useful accessory to keep your gadgets powered during trips 🚗.",
-      "price_new": 11.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 65.7,
-      "rating": 4.6,
-      "condition": "code",
-      "code": "YEEKMQLN",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71Ryl5xKbuL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0D4215HCX/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20506983",
-      "published_at": "2026-12-11T23:15:30+00:00",
-      "revalidated_at": "2026-12-13T00:30:39+00:00"
-    },
-    {
-      "asin": "B0HDRWMXD4",
-      "title": "Soothfeel Men's Straight Leg Lounge Cotton Sweatpants with Zipper Pocket and Drawstring",
-      "title_es": "Pantalón de chándal de algodón Soothfeel para hombre",
-      "headline": null,
-      "post": "Este pantalón de chándal de corte recto incluye bolsillos con cremallera y cintura ajustable para mayor comodidad. Es ideal tanto para hacer deporte como para relajarse en casa.",
-      "post_en": "These straight-leg cotton sweatpants feature zippered pockets and an adjustable drawstring for added convenience. They are ideal for both workouts and relaxing at home.",
-      "price_new": 19.99,
-      "price_old": 32.99,
-      "currency": "USD",
-      "discount_pct": 39.4,
-      "rating": 4.3,
-      "condition": "coupon",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81NoQHzonnL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HDRWMXD4/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20500218",
-      "published_at": "2026-12-11T23:15:30+00:00",
-      "revalidated_at": "2026-12-13T00:30:39+00:00"
-    },
-    {
-      "asin": "B0FB87K61B",
-      "title": "10-in-1 Angled Ratchet Screwdriver Set w/ 90° Right Angle & Offset Drivers",
-      "title_es": "Juego de destornilladores de carraca angulares 10 en 1",
-      "headline": null,
-      "post": "Este juego de herramientas incluye un cabezal de 90 grados y puntas versátiles para acceder a espacios difíciles de alcanzar. Es un complemento muy útil para pequeñas reparaciones domésticas 🔧.",
-      "post_en": "This tool set includes a 90-degree head and versatile bits to reach hard-to-access spaces. It is a very useful addition for small household repairs 🔧.",
-      "price_new": 5.39,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 84.6,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61FHfItQgXL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FB87K61B/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20514324",
-      "published_at": "2026-12-11T23:00:34+00:00",
-      "revalidated_at": "2026-12-12T23:00:42+00:00"
     }
   ]
 }
