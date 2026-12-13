@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T19:00:31+00:00",
+  "generated_at": "2026-12-13T19:15:44+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
     {
       "asin": "B0D9YB1Q1W",
@@ -14,11 +14,11 @@
       "price_old": 29.95,
       "currency": "USD",
       "discount_pct": 33.4,
-      "rating": null,
+      "rating": 4.5,
       "condition": "prime",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22856169.thumb",
+      "image": "https://m.media-amazon.com/images/I/61j-HBJXE3L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0D9YB1Q1W/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20503488",
@@ -102,11 +102,11 @@
       "price_old": 10.99,
       "currency": "USD",
       "discount_pct": 81.9,
-      "rating": null,
+      "rating": 4.4,
       "condition": null,
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/3/6/9/5/2/8/450x450/22912377.thumb",
+      "image": "https://m.media-amazon.com/images/I/817vXrW0tQL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B079WM2HMV/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20524845",
@@ -177,7 +177,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20506170",
       "published_at": "2026-12-13T17:16:04+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B09H221SH4",
@@ -199,7 +199,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20525406",
       "published_at": "2026-12-13T17:16:04+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B017IRZJ0I",
@@ -620,28 +620,6 @@
       "revalidated_at": "2026-12-13T18:00:45+00:00"
     },
     {
-      "asin": "B0B4RXDT8C",
-      "title": "2-Pack X-Shot Fast-Fill Skins Hyperload Watergun",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 2.85,
-      "price_old": 60.0,
-      "currency": "USD",
-      "discount_pct": 95.2,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/81tsmWMXtcL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0B4RXDT8C/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20524854",
-      "published_at": "2026-12-13T15:16:24+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
-    },
-    {
       "asin": "B0FYCYC1B7",
       "title": "Nike Kids' Stellar Ride Running Shoes (Various Colors & Sizes)",
       "title_es": null,
@@ -661,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523552",
       "published_at": "2026-12-13T15:16:24+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0FBW2YTDJ",
@@ -683,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512647",
       "published_at": "2026-12-13T15:16:24+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B09M9HQG73",
@@ -705,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511525",
       "published_at": "2026-12-13T15:16:24+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0GMLVTRTM",
@@ -1610,28 +1588,6 @@
       "revalidated_at": "2026-12-13T19:00:31+00:00"
     },
     {
-      "asin": "B0F7N361HK",
-      "title": "Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes) from",
-      "title_es": "Camiseta de ciudad anfitriona de la Copa Mundial de la FIFA 2026 para hombre de Outerstuff",
-      "headline": null,
-      "post": "Una camiseta conmemorativa de la Copa Mundial de la FIFA 2026 disponible en varios colores y tallas para los aficionados al fútbol. Es una prenda cómoda y casual para lucir el espíritu del torneo en el día a día ⚽.",
-      "post_en": "A commemorative FIFA World Cup 2026 host city t-shirt available in various colors and sizes for football fans. It is a comfortable and casual apparel option to showcase tournament spirit in everyday wear ⚽.",
-      "price_new": 5.71,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 83.7,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://m.media-amazon.com/images/I/51ePIr6a0fL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F7N361HK/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20523462",
-      "published_at": "2026-12-13T05:15:39+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
-    },
-    {
       "asin": "B0GKPNWWW2",
       "title": "4' TNELTUEB Artificial Palm Tree w/ White Planter & Woven Basket",
       "title_es": "Palmera artificial TNELTUEB de 1,2 metros con maceta blanca y cesta tejida",
@@ -1651,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511837",
       "published_at": "2026-12-13T05:15:39+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0995PV4W4",
@@ -1849,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20516346",
       "published_at": "2026-12-13T03:15:36+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0F4WWTYVN",
@@ -1937,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20510796",
       "published_at": "2026-12-13T01:27:47+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0FB2L7CC6",
@@ -2025,7 +1981,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20506584",
       "published_at": "2026-12-13T01:15:48+00:00",
-      "revalidated_at": "2026-12-13T17:00:47+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0CPZH9MBJ",
@@ -2333,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20522001",
       "published_at": "2026-12-12T23:30:42+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0H1N8CSQH",
@@ -2377,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511870",
       "published_at": "2026-12-12T23:16:16+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0GXLLC1W7",
@@ -2399,7 +2355,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20522133",
       "published_at": "2026-12-12T23:00:42+00:00",
-      "revalidated_at": "2026-12-13T17:00:47+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B0FH3BFDS7",
@@ -2509,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20521689",
       "published_at": "2026-12-12T21:15:38+00:00",
-      "revalidated_at": "2026-12-13T17:16:04+00:00"
+      "revalidated_at": "2026-12-13T19:15:44+00:00"
     },
     {
       "asin": "B005IHSM32",
