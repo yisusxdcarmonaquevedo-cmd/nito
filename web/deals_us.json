@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-13T15:45:44+00:00",
+  "generated_at": "2026-12-13T16:00:47+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B08K11C2BB",
+      "title": "12-Count Pure Protein Bars (Lemon Cake)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.03,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 62.8,
+      "rating": 4.3,
+      "condition": "prime",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/81uDbJ9-73L._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B08K11C2BB/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20523507",
+      "published_at": "2026-12-13T16:00:47+00:00",
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
+    },
+    {
+      "asin": "B0BBYF2SXX",
+      "title": "Marshall Acton III Bluetooth Home Speaker - Cream/Black",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 149.99,
+      "price_old": 299.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": 4.4,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/910OcKeMw1L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0BBYF2SXX/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20514345",
+      "published_at": "2026-12-13T16:00:47+00:00",
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
+    },
     {
       "asin": "B0B4RXDT8C",
       "title": "2-Pack X-Shot Fast-Fill Skins Hyperload Watergun",
@@ -58,11 +102,11 @@
       "price_old": 44.49,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.5,
       "condition": "coupon",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22882623.thumb",
+      "image": "https://m.media-amazon.com/images/I/71Ar2kGyK+L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FBW2YTDJ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20512647",
@@ -80,11 +124,11 @@
       "price_old": 99.95,
       "currency": "USD",
       "discount_pct": 30.0,
-      "rating": null,
+      "rating": 4.4,
       "condition": "coupon",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/1/7/8/3/1/2/4/450x450/22880016.thumb",
+      "image": "https://m.media-amazon.com/images/I/612JAVJbmhL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B09M9HQG73/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20511525",
@@ -265,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524776",
       "published_at": "2026-12-13T14:15:36+00:00",
-      "revalidated_at": "2026-12-13T14:15:36+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B00V3UTMC8",
@@ -410,11 +454,11 @@
       "price_old": 35.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.1,
       "condition": "code",
       "code": null,
       "category": "Deporte y Fitness",
-      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22876110.thumb",
+      "image": "https://m.media-amazon.com/images/I/61JLhnyvcvL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FLK7F9ZB/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20510073",
@@ -573,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524302",
       "published_at": "2026-12-13T12:15:34+00:00",
-      "revalidated_at": "2026-12-13T14:15:36+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0BNM2D9F6",
@@ -859,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20505588",
       "published_at": "2026-12-13T08:15:31+00:00",
-      "revalidated_at": "2026-12-13T14:15:36+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0GC6K9BW9",
@@ -903,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502072",
       "published_at": "2026-12-13T06:00:46+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0H6FRFZXT",
@@ -925,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504736",
       "published_at": "2026-12-13T06:00:46+00:00",
-      "revalidated_at": "2026-12-13T14:15:36+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0CP9Z1S51",
@@ -947,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523198",
       "published_at": "2026-12-13T06:00:46+00:00",
-      "revalidated_at": "2026-12-13T14:15:36+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B019O6TM0E",
@@ -1123,7 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20510445",
       "published_at": "2026-12-13T04:00:27+00:00",
-      "revalidated_at": "2026-12-13T14:15:36+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0G6LGJW6D",
@@ -1629,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20510643",
       "published_at": "2026-12-13T00:00:51+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0GYSBLBGP",
@@ -1651,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20485554",
       "published_at": "2026-12-13T00:00:51+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0H9KQ22DV",
@@ -1673,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20520342",
       "published_at": "2026-12-13T00:00:51+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B09CGMTF6R",
@@ -1849,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20521806",
       "published_at": "2026-12-12T22:00:56+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B09GYSRP5J",
@@ -2289,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502441",
       "published_at": "2026-12-12T17:30:41+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B07CMS5Q6P",
@@ -2487,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20494083",
       "published_at": "2026-12-12T15:30:45+00:00",
-      "revalidated_at": "2026-12-13T14:00:50+00:00"
+      "revalidated_at": "2026-12-13T16:00:47+00:00"
     },
     {
       "asin": "B0FNNNLS9Z",
@@ -2597,50 +2641,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20518845",
       "published_at": "2026-12-12T14:30:56+00:00",
-      "revalidated_at": "2026-12-13T14:45:40+00:00"
-    },
-    {
-      "asin": "B0FD6Y1LVP",
-      "title": "Rubbermaid EasyStore Food Storage Containers, Stacking Neat & Organized Stacking, Sturdy Ridged Lids, Easy to Carry, Long-Lasting Durability 38 Piece",
-      "title_es": "Contenedores de almacenamiento de alimentos Rubbermaid EasyStore, 38 piezas",
-      "headline": null,
-      "post": "Este juego de 38 piezas cuenta con tapas estriadas y un diseño apilable para mantener la despensa organizada y limpia. Es una solución duradera para conservar los alimentos frescos por más tiempo 🍱.",
-      "post_en": "This 38-piece set features ridged lids and a stackable design to keep your pantry neat and organized. It is a durable solution for keeping food fresh for longer 🍱.",
-      "price_new": 24.99,
-      "price_old": 44.99,
-      "currency": "USD",
-      "discount_pct": 44.5,
-      "rating": 4.6,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71sc4gnWV4L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FD6Y1LVP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20519775",
-      "published_at": "2026-12-12T14:30:56+00:00",
-      "revalidated_at": "2026-12-13T14:45:40+00:00"
-    },
-    {
-      "asin": "B0BXFLW8WY",
-      "title": "Tissot Chemin des Tourelles, Swiss Powermatic 80, 34 mm, Silver Dial, Women's Watch",
-      "title_es": "Reloj para mujer Tissot Chemin des Tourelles con movimiento suizo Powermatic 80, 34 mm",
-      "headline": null,
-      "post": "Este elegante reloj suizo para mujer combina una esfera plateada clásica con una reserva de marcha de hasta 80 horas. Es un accesorio sofisticado y atemporal para cualquier ocasión ⌚.",
-      "post_en": "This elegant Swiss women's watch combines a classic silver dial with up to 80 hours of power reserve. It is a sophisticated and timeless accessory for any occasion ⌚.",
-      "price_new": 525.0,
-      "price_old": 875.0,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 5.0,
-      "condition": null,
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/61rLEWEKYKL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0BXFLW8WY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20519508",
-      "published_at": "2026-12-12T14:15:42+00:00",
       "revalidated_at": "2026-12-13T14:45:40+00:00"
     }
   ]
