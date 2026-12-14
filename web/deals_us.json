@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:15:57+00:00",
+  "generated_at": "2026-12-14T00:30:41+00:00",
   "market": "us",
   "count": 120,
   "deals": [
@@ -463,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500068",
       "published_at": "2026-12-13T20:30:41+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0CGXY13QW",
@@ -485,7 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500530",
       "published_at": "2026-12-13T20:30:41+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0GMLLHCQR",
@@ -644,10 +644,10 @@
     {
       "asin": "B0GYV1XPJG",
       "title": "12-Pack 12-Oz Oath Nutrition Sugar-Free Sparkling Energy + Protein Drinks, Juicy Peach, Summer Citrus or Wild Berry",
-      "title_es": null,
+      "title_es": "Pack de 12 bebidas energéticas con proteína Oath Nutrition sin azúcar",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este pack incluye 12 latas de bebidas carbonatadas que combinan energía y proteínas sin azúcar añadido. Son ideales para deportistas y personas que buscan un refresco funcional con sabores frutales.",
+      "post_en": "This pack includes 12 cans of carbonated drinks combining energy and protein with no added sugar. They are ideal for athletes and people looking for a functional refreshment with fruity flavors.",
       "price_new": 1.39,
       "price_old": 35.0,
       "currency": "USD",
@@ -666,10 +666,10 @@
     {
       "asin": "B0D8QN1TJN",
       "title": "Cobra Discreet Dash Cam, QHD 1440P Video Resolution, Built-in WiFi | Night Vision, Continuous Recording, Compact Design, 16 GB SD Card Included",
-      "title_es": null,
+      "title_es": "Cámara para salpicadero Cobra Discreet Dash Cam QHD 1440P",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una cámara compacta para el coche con resolución QHD 1440P y WiFi integrado para facilitar la transferencia de vídeos. Incluye visión nocturna y tarjeta SD de 16 GB, siendo perfecta para registrar trayectos diarios con seguridad.",
+      "post_en": "A compact dash cam featuring QHD 1440P resolution and built-in WiFi for easy video transfer. It includes night vision and a 16 GB SD card, making it perfect for safely recording daily commutes.",
       "price_new": 49.99,
       "price_old": 129.95,
       "currency": "USD",
@@ -688,10 +688,10 @@
     {
       "asin": "B079WM2HMV",
       "title": "Haruki Murakami:  Killing Commendatore (Kindle eBook)",
-      "title_es": null,
+      "title_es": "Libro Kindle: La muerte del comendador de Haruki Murakami",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta novela en formato digital para Kindle narra una enigmática historia llena de misterio y realismo mágico. Es una lectura recomendada para los seguidores de la narrativa contemporánea y los admiradores del autor japonés.",
+      "post_en": "This digital novel for Kindle tells an enigmatic story full of mystery and magical realism. It is a recommended read for fans of contemporary fiction and admirers of the Japanese author.",
       "price_new": 1.99,
       "price_old": 10.99,
       "currency": "USD",
@@ -710,10 +710,10 @@
     {
       "asin": "B072PZKLX9",
       "title": "70-Piece Melissa & Doug Fresh Mart Grocery Store Companion Pretend Play Food Set",
-      "title_es": null,
+      "title_es": "Set de juego de supermercado Melissa & Doug Fresh Mart",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un completo conjunto de 70 piezas de alimentos de juguete para simular compras en el supermercado. Diseñado para fomentar la imaginación y el juego de imitación en niños pequeños.",
+      "post_en": "A complete 70-piece set of play grocery items for pretending to shop at the supermarket. Designed to encourage imagination and role-play in young children.",
       "price_new": 13.19,
       "price_old": 35.0,
       "currency": "USD",
@@ -732,10 +732,10 @@
     {
       "asin": "B0HBCWRTJC",
       "title": "Ninja DualZone Smart 10-Qt 6-in-1 Dual Basket Air Fryer w/ Smart Thermometer (DZ950)",
-      "title_es": null,
+      "title_es": "Freidora de aire inteligente Ninja DualZone de 10 cuartos y 6 en 1",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta freidora de aire cuenta con dos cestas independientes y un termómetro inteligente para cocinar diferentes alimentos a la vez. Es una gran opción para familias que buscan preparar comidas variadas de forma rápida.",
+      "post_en": "This air fryer features dual independent baskets and a smart thermometer to cook different foods at the same time. It is a great choice for families looking to prepare varied meals quickly.",
       "price_new": 129.0,
       "price_old": 269.99,
       "currency": "USD",
@@ -754,10 +754,10 @@
     {
       "asin": "B0DM2V62S2",
       "title": "Brooks Men's Cascadia 19 Mountain Trail Running Shoe (Various Colors & Sizes)",
-      "title_es": null,
+      "title_es": "Zapatillas de trail running para hombre Brooks Cascadia 19",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Calzado especializado para correr en montaña que ofrece una gran tracción y estabilidad en terrenos irregulares. Están diseñadas para corredores que buscan comodidad y resistencia en rutas de senderismo o trail.",
+      "post_en": "Specialized trail running shoes offering great traction and stability on uneven terrain. They are designed for runners looking for comfort and durability on hiking or trail routes.",
       "price_new": 89.95,
       "price_old": 149.95,
       "currency": "USD",
@@ -776,10 +776,10 @@
     {
       "asin": "B09H221SH4",
       "title": "Kirby and the Forgotten Land (Nintendo Switch) at Amazon",
-      "title_es": null,
+      "title_es": "Kirby and the Forgotten Land para Nintendo Switch",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un divertido videojuego de plataformas en 3D protagonizado por el icónico personaje rosado de Nintendo. Es ideal para jugadores de todas las edades que disfrutan de aventuras coloridas y cooperativas.",
+      "post_en": "A fun 3D platformer video game starring Nintendo's iconic pink character. It is ideal for players of all ages who enjoy colorful and cooperative adventures.",
       "price_new": 39.99,
       "price_old": 59.99,
       "currency": "USD",
@@ -798,10 +798,10 @@
     {
       "asin": "B017IRZJ0I",
       "title": "6-Pack 3.03-Oz Nongshim Hot & Spicy Bowl Noodle Instant Ramen",
-      "title_es": null,
+      "title_es": "Pack de 6 boles de ramen instantáneo picante Nongshim",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Seis boles de fideos instantáneos con un toque picante y sabroso para preparar en pocos minutos. Una solución práctica y rápida para una comida rápida o un tentempié caliente.",
+      "post_en": "Six bowls of instant noodles with a spicy and savory flavor ready in just a few minutes. A practical and quick solution for a fast meal or a hot snack.",
       "price_new": 6.37,
       "price_old": 35.0,
       "currency": "USD",
@@ -820,10 +820,10 @@
     {
       "asin": "B001NP9S7M",
       "title": "IRWIN QUICK-GRIP One-Handed Mini Bar Clamp 2 Pack, 12\"",
-      "title_es": null,
+      "title_es": "Pack de 2 mini sargentos de mano IRWIN QUICK-GRIP de 12 pulgadas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas pinzas de apriete rápido permiten un manejo cómodo con una sola mano para proyectos de bricolaje y carpintería. Ofrecen una sujeción firme y precisa para fijar piezas de manera segura.",
+      "post_en": "These quick-release clamps allow comfortable one-handed operation for DIY and woodworking projects. They provide a firm and precise hold to secure pieces safely.",
       "price_new": 19.29,
       "price_old": 40.0,
       "currency": "USD",
@@ -947,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523894",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0G3SJ9YMV",
@@ -969,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20518125",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0F44BGWMX",
@@ -991,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20525070",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0FWFJRJK8",
@@ -1013,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513658",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0BZFCRLDW",
@@ -1035,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524842",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0FVKRY2DD",
@@ -1057,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20525022",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0G2T1W5S9",
@@ -1079,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524386",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0GSBS7D93",
@@ -1282,10 +1282,10 @@
     {
       "asin": "B0GMLVTRTM",
       "title": "METAL GEAR SOLID | MASTER COLLECTION Vol. 2 - Nintendo Switch 2 / Nintendo Switch at Amazon",
-      "title_es": null,
+      "title_es": "Metal Gear Solid: Master Collection Vol. 2 para Nintendo Switch",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una recopilación esperada de títulos clásicos de la emblemática saga de acción y sigilo para la consola de Nintendo. Dirigido tanto a nostálgicos como a nuevos jugadores que desean descubrir la historia de la franquicia.",
+      "post_en": "A long-awaited compilation of classic titles from the iconic action-stealth franchise for Nintendo's console. Aimed at both nostalgic fans and new players wanting to discover the franchise's history.",
       "price_new": 29.99,
       "price_old": 49.99,
       "currency": "USD",
@@ -1304,10 +1304,10 @@
     {
       "asin": "B07BHMPSX1",
       "title": "ALLWAY BC5 5-in-1 Painter's Tool w/ Brush Comb",
-      "title_es": null,
+      "title_es": "Herramienta de pintura 5 en 1 ALLWAY BC5 con peine para brochas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta versátil herramienta de pintura incluye cinco funciones esenciales y un práctico peine integrado para limpiar las brochas fácilmente. Es un accesorio indispensable para cualquier aficionado al bricolaje o pintor profesional que busque eficiencia 🛠️.",
+      "post_en": "This versatile 5-in-1 painting tool features essential functions and a built-in brush comb for easy cleaning. It is an indispensable accessory for any DIY enthusiast or professional painter looking for efficiency 🛠️.",
       "price_new": 4.57,
       "price_old": 35.0,
       "currency": "USD",
@@ -1321,15 +1321,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20507142",
       "published_at": "2026-12-13T14:45:40+00:00",
-      "revalidated_at": "2026-12-13T22:30:42+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B000GTOZH4",
       "title": "GEARWRENCH 9-Pair Internal Snap Ring Plier Tips",
-      "title_es": null,
+      "title_es": "Puntas de repuesto GEARWRENCH para alicates de anillos elásticos internos",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este juego incluye nueve pares de puntas diseñadas para alicates de anillos de retención internos, ofreciendo precisión y durabilidad. Es ideal para trabajos de mecánica y mantenimiento en el taller 🔧.",
+      "post_en": "This set includes nine pairs of tips designed for internal snap ring pliers, offering precision and durability. It is ideal for mechanical work and maintenance in the workshop 🔧.",
       "price_new": 8.8,
       "price_old": 35.0,
       "currency": "USD",
@@ -1348,10 +1348,10 @@
     {
       "asin": "B0H9VB786P",
       "title": "Diablo IV Age of Hatred Collection Nintendo Switch 2 [Code in a Box]",
-      "title_es": null,
+      "title_es": "Diablo IV Age of Hatred Collection para Nintendo Switch 2 (Código en caja)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Disfruta de esta completa edición de Diablo IV para Nintendo Switch 2, presentada en formato de código dentro de una caja. Ofrece acción y rol ideales para los fanáticos de la saga que buscan nuevas aventuras portátiles 🎮.",
+      "post_en": "Enjoy this complete edition of Diablo IV for Nintendo Switch 2, presented in a code-in-a-box format. It offers action and RPG gameplay ideal for fans of the franchise looking for new portable adventures 🎮.",
       "price_new": 34.99,
       "price_old": 69.99,
       "currency": "USD",
@@ -1370,10 +1370,10 @@
     {
       "asin": "B0DT7HGRQ1",
       "title": "The North Face Boys' Reversible Shasta Full-Zip Hooded Jacket (Dusk Blue/Summit Navy)",
-      "title_es": null,
+      "title_es": "Chaqueta reversible con capucha The North Face para niño Shasta",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta chaqueta con capucha y cierre completo es reversible, ofreciendo dos estilos diferentes en una sola prenda abrigada. Es perfecta para mantener a los más pequeños cómodos y protegidos durante sus actividades al aire libre 🧥.",
+      "post_en": "This full-zip hooded jacket is reversible, offering two different styles in a single warm garment. It is perfect for keeping kids comfortable and protected during their outdoor activities 🧥.",
       "price_new": 59.99,
       "price_old": 130.0,
       "currency": "USD",
@@ -1392,10 +1392,10 @@
     {
       "asin": "B0G2Q34L8H",
       "title": "Cleer ARC 4 Plus Open-Ear Wireless Earbuds w/ Dolby Atmos & 34H Battery (Black)",
-      "title_es": null,
+      "title_es": "Auriculares inalámbricos de oído abierto Cleer ARC 4 Plus",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos auriculares inalámbricos cuentan con tecnología de oído abierto, sonido espacial Dolby Atmos y una batería de larga duración. Son ideales para quienes disfrutan de su música favorita sin aislarse del entorno 🎧.",
+      "post_en": "These wireless earbuds feature open-ear technology, Dolby Atmos spatial sound, and long-lasting battery life. They are ideal for those who enjoy their favorite music without isolating themselves from their surroundings 🎧.",
       "price_new": 60.0,
       "price_old": 109.99,
       "currency": "USD",
@@ -1414,10 +1414,10 @@
     {
       "asin": "B0BZNNW5F7",
       "title": "77-Piece MULWARK Ratcheting Screwdriver Bit Set",
-      "title_es": null,
+      "title_es": "Juego de puntas y destornillador con carraca MULWARK de 77 piezas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un completo kit de 77 piezas que incluye un destornillador con mecanismo de carraca y una gran variedad de puntas intercambiables. Es una excelente opción para reparaciones en casa y proyectos de montaje 🧰.",
+      "post_en": "A comprehensive 77-piece kit featuring a ratcheting screwdriver and a wide variety of interchangeable bits. It is an excellent choice for home repairs and assembly projects 🧰.",
       "price_new": 14.99,
       "price_old": 24.99,
       "currency": "USD",
@@ -1436,10 +1436,10 @@
     {
       "asin": "B074N4BYPW",
       "title": "Lotus Biscoff Cookies, Caramelized Biscuit Cookie Snack, Dispenser Box (20 sleeves of 2 extra large cookies) Vegan, 0.9 Ounce (Pack of 20)~$5.74 @ Amazon",
-      "title_es": null,
+      "title_es": "Galletas Lotus Biscoff, caja dispensadora de 20 paquetes",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Deliciosas galletas caramelizadas con un toque crujiente único, presentadas en una cómoda caja dispensadora con 20 paquetes dobles. Son aptas para veganos y perfectas para acompañar el café o disfrutar como merienda 🍪.",
+      "post_en": "Delicious caramelized cookies with a unique crunchy texture, presented in a convenient dispenser box with 20 twin packs. They are vegan-friendly and perfect to enjoy with coffee or as a snack 🍪.",
       "price_new": 5.74,
       "price_old": 60.0,
       "currency": "USD",
@@ -1458,10 +1458,10 @@
     {
       "asin": "B00V3UTMC8",
       "title": "24-Oz ARM & HAMMER Clean Scentsation In-Wash Laundry Scent Booster Beads (Various Scents) from",
-      "title_es": null,
+      "title_es": "Perlas potenciadoras de fragancia para la colada ARM & HAMMER",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas perlas aromáticas para añadir durante el lavado proporcionan un frescor duradero a la ropa de toda la familia. Son compatibles con cualquier tipo de tejido y ciclo de lavado 🌸.",
+      "post_en": "These in-wash scent booster beads provide long-lasting freshness to the whole family's laundry. They are compatible with any fabric type and wash cycle 🌸.",
       "price_new": 3.73,
       "price_old": 35.0,
       "currency": "USD",
@@ -1480,10 +1480,10 @@
     {
       "asin": "B0HPTKVFMB",
       "title": "Scarlet Darkness Women's Floral Sundress Summer Spring Smocked Maxi Dress",
-      "title_es": null,
+      "title_es": "Vestido largo estilo bohemio de verano Scarlet Darkness para mujer",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un vestido largo de estilo floral con cuerpo elástico tipo nido de abeja, ideal para la temporada de primavera y verano. Combina comodidad y un diseño fresco para el día a día 👗.",
+      "post_en": "A floral maxi dress featuring a smocked bodice, ideal for the spring and summer season. It combines comfort and a fresh design for everyday wear 👗.",
       "price_new": 15.99,
       "price_old": 39.99,
       "currency": "USD",
@@ -1502,10 +1502,10 @@
     {
       "asin": "B0H2DPPNZQ",
       "title": "K-Swiss Cloud Burst Men's Road Running Shoes (Various Colors & Sizes)",
-      "title_es": null,
+      "title_es": "Zapatillas de running para hombre K-Swiss Cloud Burst",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas zapatillas de running para hombre combinan un diseño funcional con una amortiguación ligera para el asfalto. Son ideales para corredores que buscan comodidad y soporte en sus entrenamientos diarios .🏃‍♂️",
+      "post_en": "These men's road running shoes combine a functional design with lightweight cushioning for pavement. They are ideal for runners looking for comfort and support in their daily workouts 🏃‍♂️.",
       "price_new": 59.97,
       "price_old": 99.95,
       "currency": "USD",
@@ -2025,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502072",
       "published_at": "2026-12-13T06:00:46+00:00",
-      "revalidated_at": "2026-12-13T22:15:37+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0H6FRFZXT",
@@ -2047,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20504736",
       "published_at": "2026-12-13T06:00:46+00:00",
-      "revalidated_at": "2026-12-13T22:15:37+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0CP9Z1S51",
@@ -2069,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523198",
       "published_at": "2026-12-13T06:00:46+00:00",
-      "revalidated_at": "2026-12-13T22:15:37+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B019O6TM0E",
@@ -2179,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20522448",
       "published_at": "2026-12-13T04:15:37+00:00",
-      "revalidated_at": "2026-12-13T22:15:37+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B07YDGB7JQ",
@@ -2377,7 +2377,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20510556",
       "published_at": "2026-12-13T01:45:44+00:00",
-      "revalidated_at": "2026-12-13T22:15:37+00:00"
+      "revalidated_at": "2026-12-14T00:30:41+00:00"
     },
     {
       "asin": "B0FTXCF536",
