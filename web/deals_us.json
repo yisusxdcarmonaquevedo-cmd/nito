@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-14T10:15:34+00:00",
+  "generated_at": "2026-12-14T10:30:38+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0BQSN8ZDK",
+      "title": "Educational Insights Design & Drill Rivet Pop Workshop",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 11.49,
+      "price_old": 31.99,
+      "currency": "USD",
+      "discount_pct": 64.1,
+      "rating": 4.6,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71eZTBnaUyL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0BQSN8ZDK/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20496561",
+      "published_at": "2026-12-14T10:30:38+00:00",
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
+    },
     {
       "asin": "B0BSNX9XWD",
       "title": "140-Oz Arm & Hammer Sensitive Skin Free & Clear Liquid Laundry Detergent",
@@ -124,11 +146,11 @@
       "price_old": 17.99,
       "currency": "USD",
       "discount_pct": 44.5,
-      "rating": null,
+      "rating": 4.3,
       "condition": null,
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22918188.thumb",
+      "image": "https://m.media-amazon.com/images/I/71HOxtgYHuL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HHMTWBCC/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20527557",
@@ -155,7 +177,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20517375",
       "published_at": "2026-12-14T08:30:32+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0F9J9G4GF",
@@ -1189,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20525853",
       "published_at": "2026-12-13T20:45:47+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0HJ597T37",
@@ -1211,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20526066",
       "published_at": "2026-12-13T20:45:47+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0H1SQPN6Y",
@@ -1233,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513481",
       "published_at": "2026-12-13T20:45:47+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0HJ9YNK68",
@@ -1255,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20522445",
       "published_at": "2026-12-13T20:45:47+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0DPWKLMTT",
@@ -1431,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20503488",
       "published_at": "2026-12-13T18:45:39+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B07GD46PQZ",
@@ -1805,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513658",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0BZFCRLDW",
@@ -1827,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524842",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0FVKRY2DD",
@@ -1849,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20525022",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0G2T1W5S9",
@@ -1871,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524386",
       "published_at": "2026-12-13T16:30:54+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0GSBS7D93",
@@ -1981,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523507",
       "published_at": "2026-12-13T16:00:47+00:00",
-      "revalidated_at": "2026-12-14T08:15:29+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0BBYF2SXX",
@@ -2003,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20514345",
       "published_at": "2026-12-13T16:00:47+00:00",
-      "revalidated_at": "2026-12-14T08:15:29+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B0FYCYC1B7",
@@ -2092,28 +2114,6 @@
       "deal_key": "sd:20524710",
       "published_at": "2026-12-13T14:57:20+00:00",
       "revalidated_at": "2026-12-14T09:00:37+00:00"
-    },
-    {
-      "asin": "B07BHMPSX1",
-      "title": "ALLWAY BC5 5-in-1 Painter's Tool w/ Brush Comb",
-      "title_es": "Herramienta de pintura 5 en 1 ALLWAY BC5 con peine para brochas",
-      "headline": null,
-      "post": "Esta versátil herramienta de pintura incluye cinco funciones esenciales y un práctico peine integrado para limpiar las brochas fácilmente. Es un accesorio indispensable para cualquier aficionado al bricolaje o pintor profesional que busque eficiencia 🛠️.",
-      "post_en": "This versatile 5-in-1 painting tool features essential functions and a built-in brush comb for easy cleaning. It is an indispensable accessory for any DIY enthusiast or professional painter looking for efficiency 🛠️.",
-      "price_new": 4.57,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 86.9,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61n43xfxkzL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07BHMPSX1/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20507142",
-      "published_at": "2026-12-13T14:45:40+00:00",
-      "revalidated_at": "2026-12-14T08:30:32+00:00"
     },
     {
       "asin": "B000GTOZH4",
@@ -2245,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20524776",
       "published_at": "2026-12-13T14:15:36+00:00",
-      "revalidated_at": "2026-12-14T08:15:29+00:00"
+      "revalidated_at": "2026-12-14T10:30:38+00:00"
     },
     {
       "asin": "B00V3UTMC8",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20491548",
       "published_at": "2026-12-13T11:15:40+00:00",
       "revalidated_at": "2026-12-14T09:30:31+00:00"
-    },
-    {
-      "asin": "B0DZLJV56K",
-      "title": "8-Oz Cetaphil Nourishing Oil to Foam Facial Cleanser",
-      "title_es": "Limpiador facial nutritivo de aceite a espuma Cetaphil de 8 oz",
-      "headline": null,
-      "post": "Este limpiador facial de Cetaphil transforma su textura de aceite a espuma para eliminar impurezas sin resecar la piel. Es adecuado para quienes buscan una limpieza diaria suave y respetuosa con el rostro ✨.",
-      "post_en": "This Cetaphil facial cleanser transforms from an oil to a foam texture to remove impurities without drying out the skin. It is suitable for those seeking a gentle and nourishing daily facial cleanse ✨.",
-      "price_new": 4.55,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 87.0,
-      "rating": 4.7,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61Zd74ZORML._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DZLJV56K/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20523741",
-      "published_at": "2026-12-13T11:00:36+00:00",
-      "revalidated_at": "2026-12-14T09:45:32+00:00"
     }
   ]
 }
