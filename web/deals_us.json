@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-15T17:45:50+00:00",
+  "generated_at": "2026-12-15T18:00:50+00:00",
   "market": "us",
   "count": 119,
   "deals": [
+    {
+      "asin": "B0GYBV7J8Y",
+      "title": "Seesii 1/2\" Drive Click Torque Wrench (29.5–162.3 ft-lb)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 42.9,
+      "rating": null,
+      "condition": "code",
+      "code": "USFDDWNO",
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22942284.thumb",
+      "url": "https://amazon.com/dp/B0GYBV7J8Y/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20536956",
+      "published_at": "2026-12-15T18:00:50+00:00",
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
+    },
     {
       "asin": "B0GR1N7YMB",
       "title": "Apple MacBook Air 13.6\" Laptop w/ M5, 24GB RAM & 1TB SSD (Silver)",
@@ -14,11 +36,11 @@
       "price_old": 747.0,
       "currency": "USD",
       "discount_pct": 81.4,
-      "rating": null,
+      "rating": 3.1,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/22942584.thumb",
+      "image": "https://m.media-amazon.com/images/I/71txEBdkjxL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GR1N7YMB/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20537025",
@@ -36,11 +58,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.5,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/3/2/3/5/9/2/4/450x450/22894914.thumb",
+      "image": "https://m.media-amazon.com/images/I/81YcYh+2i-L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HG7LDHKL/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20517117",
@@ -243,7 +265,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20499333",
       "published_at": "2026-12-15T16:15:43+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0GWGZCJXF",
@@ -265,7 +287,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509563",
       "published_at": "2026-12-15T16:15:43+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0GZT8YWQM",
@@ -287,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20508648",
       "published_at": "2026-12-15T16:15:43+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0CW6NK142",
@@ -1035,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20534565",
       "published_at": "2026-12-15T10:15:33+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B07PK2F4R2",
@@ -1189,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20533725",
       "published_at": "2026-12-15T06:15:41+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0DBX4SJQF",
@@ -1453,7 +1475,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20502702",
       "published_at": "2026-12-15T04:15:41+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B088Z4LCQW",
@@ -1475,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20500251",
       "published_at": "2026-12-15T04:15:41+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B084WVP9G8",
@@ -1698,28 +1720,6 @@
       "revalidated_at": "2026-12-15T16:30:42+00:00"
     },
     {
-      "asin": "B0GMPN17CC",
-      "title": "Silent Hill: Townfall Day One Edition (PS5)",
-      "title_es": "Silent Hill: Townfall Day One Edition (PS5)",
-      "headline": null,
-      "post": "Nueva entrega de esta conocida saga de terror psicológico para PlayStation 5 en su edición de lanzamiento. Una opción ideal para los aficionados a los videojuegos de suspense y misterio 🎮.",
-      "post_en": "A new entry in this well-known psychological horror franchise for PlayStation 5 in its day one edition. An ideal choice for fans of suspense and mystery video games 🎮.",
-      "price_new": 22.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 34.3,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento",
-      "image": "https://m.media-amazon.com/images/I/81UNjoTx2xL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GMPN17CC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20533185",
-      "published_at": "2026-12-15T02:00:32+00:00",
-      "revalidated_at": "2026-12-15T16:00:44+00:00"
-    },
-    {
       "asin": "B0D9WHQ872",
       "title": "Vaseline Pro VitaB3 Serum Burst Lotion Luminous Glow Healthy, Glowing Skin, Lightweight",
       "title_es": "Loción Corporal Vaseline Pro VitaB3 Serum Burst Luminous Glow",
@@ -1783,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20529492",
       "published_at": "2026-12-15T01:46:00+00:00",
-      "revalidated_at": "2026-12-15T16:00:44+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B092RM6HJF",
@@ -1805,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20529210",
       "published_at": "2026-12-15T01:46:00+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0H8YN96HF",
@@ -1827,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509293",
       "published_at": "2026-12-15T01:46:00+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0HBPKXMS9",
@@ -1849,7 +1849,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20516418",
       "published_at": "2026-12-15T01:30:43+00:00",
-      "revalidated_at": "2026-12-15T16:00:44+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0G876414V",
@@ -1871,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20531085",
       "published_at": "2026-12-15T01:30:43+00:00",
-      "revalidated_at": "2026-12-15T16:00:44+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B0GZ4TZ2YD",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20529597",
       "published_at": "2026-12-15T01:30:43+00:00",
-      "revalidated_at": "2026-12-15T16:15:43+00:00"
+      "revalidated_at": "2026-12-15T18:00:50+00:00"
     },
     {
       "asin": "B07MX56RD6",
