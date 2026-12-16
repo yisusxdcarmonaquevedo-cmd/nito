@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-16T05:30:43+00:00",
+  "generated_at": "2026-12-16T05:45:32+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0BRTC91SZ",
+      "title": "Wheeler 100 Piece Screwdriver Set w/ Stackable Carry Case and Magnetized Tips at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 49.31,
+      "price_old": 120.99,
+      "currency": "USD",
+      "discount_pct": 59.2,
+      "rating": 4.7,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81cVZJUjxcL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0BRTC91SZ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20539809",
+      "published_at": "2026-12-16T05:45:32+00:00",
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
+    },
     {
       "asin": "B0B5Y7KCS8",
       "title": "2-Pack 33.8-Oz Listerine Total Care Anticavity Mouthwash (Intense Mint)",
@@ -102,11 +124,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 58.6,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "7UO4VA9A",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/1/3/3/5/6/0/450x450/22949106.thumb",
+      "image": "https://m.media-amazon.com/images/I/713MXyJHBaL._AC_SL1254_.jpg",
       "url": "https://amazon.com/dp/B0DBSX7PWY/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20539305",
@@ -199,7 +221,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20538171",
       "published_at": "2026-12-16T03:45:39+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0HNSPVRLQ",
@@ -221,7 +243,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535756",
       "published_at": "2026-12-16T03:45:39+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0HK89ZBSD",
@@ -234,11 +256,11 @@
       "price_old": 19.98,
       "currency": "USD",
       "discount_pct": 60.0,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22916247.thumb",
+      "image": "https://m.media-amazon.com/images/I/71ghhZE5k9L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HK89ZBSD/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20526750",
@@ -397,29 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20539536",
       "published_at": "2026-12-16T01:45:35+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
-    },
-    {
-      "asin": "B0DR9PFHMP",
-      "title": "Stanley 30-Oz IceFlow 2.0 Flip Straw Tumbler (Toast)",
-      "title_es": "Vaso térmico con pajita abatible Stanley IceFlow 2.0 de 30 oz (Toast)",
-      "headline": null,
-      "post": "Este vaso térmico de Stanley mantiene tus bebidas frías durante horas gracias a su excelente aislamiento y práctica pajita abatible. Su diseño en tono tostado y su gran capacidad lo convierten en un compañero ideal para el día a día 🥤.",
-      "post_en": "This Stanley insulated tumbler keeps your drinks cold for hours thanks to its excellent insulation and convenient flip straw. Its toasted color design and large capacity make it an ideal everyday companion 🥤.",
-      "price_new": 24.0,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 31.4,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/1/3/5/8/6/2/3/450x450/22916952.thumb",
-      "url": "https://amazon.com/dp/B0DR9PFHMP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20527005",
-      "published_at": "2026-12-16T01:45:35+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0GK35Y179",
@@ -551,7 +551,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20534871",
       "published_at": "2026-12-15T23:46:55+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0BV11YNBT",
@@ -573,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523411",
       "published_at": "2026-12-15T23:46:55+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0FRNQ8T7P",
@@ -595,7 +595,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20534385",
       "published_at": "2026-12-15T23:46:55+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0000632EN",
@@ -872,11 +872,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.9,
-      "rating": null,
+      "rating": 4.7,
       "condition": "prime",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/1/9/1/2/6/8/2/450x450/22942749.thumb",
+      "image": "https://m.media-amazon.com/images/I/71zm4XlUwIL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B089C6D8W8/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20537079",
@@ -894,11 +894,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 52.9,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": "260A96KK",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/8/3/9/2/450x450/22943169.thumb",
+      "image": "https://m.media-amazon.com/images/I/71WkRkJyP3L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0D1XVT5XB/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20537235",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20537001",
       "published_at": "2026-12-15T19:30:45+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0FJM5PLH1",
@@ -1365,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536611",
       "published_at": "2026-12-15T19:30:45+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0FKTH4F1D",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536788",
       "published_at": "2026-12-15T19:30:45+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0GZY7XXZ9",
@@ -1409,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20531736",
       "published_at": "2026-12-15T19:30:45+00:00",
-      "revalidated_at": "2026-12-16T03:45:39+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B01C5IHGJW",
@@ -1607,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536653",
       "published_at": "2026-12-15T17:15:34+00:00",
-      "revalidated_at": "2026-12-16T03:30:36+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B0HKHCPZWV",
@@ -2487,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509869",
       "published_at": "2026-12-15T10:46:05+00:00",
-      "revalidated_at": "2026-12-16T03:30:36+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     },
     {
       "asin": "B09DYP35RC",
@@ -2619,29 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20509746",
       "published_at": "2026-12-15T08:45:48+00:00",
-      "revalidated_at": "2026-12-16T03:30:36+00:00"
-    },
-    {
-      "asin": "B0HK4B1B3X",
-      "title": "Baseus Spacemate RD1 Plus Docking Station 14-in-1 for Dual Monitor Windows",
-      "title_es": "Estación de acoplamiento 14 en 1 Baseus Spacemate RD1 Plus para monitor dual Windows",
-      "headline": null,
-      "post": "Esta estación de acoplamiento Baseus 14 en 1 ofrece una amplia conectividad para configuraciones de doble monitor en ordenadores Windows. Es ideal para profesionales que necesitan conectar múltiples periféricos sin complicaciones 💻.",
-      "post_en": "This Baseus 14-in-1 docking station offers extensive connectivity for dual monitor setups on Windows computers. It is ideal for professionals who need to connect multiple peripherals without hassle 💻.",
-      "price_new": 131.99,
-      "price_old": 259.99,
-      "currency": "USD",
-      "discount_pct": 49.2,
-      "rating": 4.5,
-      "condition": "coupon",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61rAnDdflUL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HK4B1B3X/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20527809",
-      "published_at": "2026-12-15T08:45:48+00:00",
-      "revalidated_at": "2026-12-16T03:30:36+00:00"
+      "revalidated_at": "2026-12-16T05:45:32+00:00"
     }
   ]
 }
