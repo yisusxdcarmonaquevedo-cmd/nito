@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:32:55+00:00",
+  "generated_at": "2026-12-17T22:46:08+00:00",
   "market": "us",
   "count": 120,
   "deals": [
@@ -168,11 +168,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 42.9,
-      "rating": null,
+      "rating": 4.5,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/6/0/0/8/3/1/0/450x450/22975380.thumb",
+      "image": "https://m.media-amazon.com/images/I/71GjZ+IckeL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B08Y642T3X/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20549181",
@@ -265,7 +265,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20528940",
       "published_at": "2026-12-17T21:00:33+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0HJHC2LCZ",
@@ -278,16 +278,16 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 31.4,
-      "rating": null,
+      "rating": 4.8,
       "condition": "code",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/0/6/6/3/5/5/9/450x450/22971609.thumb",
+      "image": "https://m.media-amazon.com/images/I/61ALPyaiB4L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HJHC2LCZ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20548236",
       "published_at": "2026-12-17T21:00:33+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0CMJT5K4P",
@@ -344,11 +344,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 85.7,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": "2H2F11X0",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/1/7/1/9/9/0/1/450x450/22976751.thumb",
+      "image": "https://m.media-amazon.com/images/I/71KEhQbY91L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FJY9X8MR/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20549586",
@@ -366,11 +366,11 @@
       "price_old": 19.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.6,
       "condition": null,
       "code": null,
       "category": "Deporte y Fitness",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22937964.thumb",
+      "image": "https://m.media-amazon.com/images/I/71XpNTRDgHL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0F4XL8M53/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20535735",
@@ -419,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547426",
       "published_at": "2026-12-17T19:00:59+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B07X4TJ1GH",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548053",
       "published_at": "2026-12-17T15:15:52+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0GJ59SFCX",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20532459",
       "published_at": "2026-12-17T15:15:52+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0F74CYKZV",
@@ -881,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547201",
       "published_at": "2026-12-17T15:15:52+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B004CFAWES",
@@ -1431,7 +1431,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20508978",
       "published_at": "2026-12-17T05:15:35+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B07VG887Z7",
@@ -1585,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535879",
       "published_at": "2026-12-17T03:30:24+00:00",
-      "revalidated_at": "2026-12-17T21:00:33+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0HCTPZ67P",
@@ -1695,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20541963",
       "published_at": "2026-12-17T03:00:43+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0FG7MHMDP",
@@ -2025,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544639",
       "published_at": "2026-12-16T23:15:38+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0D985MGWV",
@@ -2311,7 +2311,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20538753",
       "published_at": "2026-12-16T19:00:34+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0FYHGZB65",
@@ -2399,7 +2399,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20511213",
       "published_at": "2026-12-16T18:26:51+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0H8YVT4VN",
@@ -2421,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20540064",
       "published_at": "2026-12-16T18:26:51+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0DLJ9GBMT",
@@ -2509,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20543313",
       "published_at": "2026-12-16T18:16:12+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0DT4P5468",
@@ -2531,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20539689",
       "published_at": "2026-12-16T18:16:12+00:00",
-      "revalidated_at": "2026-12-17T20:45:26+00:00"
+      "revalidated_at": "2026-12-17T22:46:08+00:00"
     },
     {
       "asin": "B0DHRGZ85Q",
