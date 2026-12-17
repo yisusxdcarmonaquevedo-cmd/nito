@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:15:39+00:00",
+  "generated_at": "2026-12-17T00:30:28+00:00",
   "market": "us",
   "count": 120,
   "deals": [
@@ -111,7 +111,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20543484",
       "published_at": "2026-12-16T22:30:52+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0DBHNLDZP",
@@ -133,7 +133,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544582",
       "published_at": "2026-12-16T22:30:52+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0FDX38NHJ",
@@ -270,10 +270,10 @@
     {
       "asin": "B01DUZZ59W",
       "title": "7-Count Fresh Step Large Drawstring Cat Litter Box Liners (Fresh Scent)",
-      "title_es": null,
+      "title_es": "Bolsas grandes con asas Fresh Step para arenero de gatos (7 unidades)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas bolsas con cordón facilitan la limpieza y el mantenimiento del arenero de tu gato. Cuentan con un aroma fresco y son ideales para dueños de mascotas que buscan comodidad en el día a día. 🐈",
+      "post_en": "These drawstring liners make cleaning and maintaining your cat's litter box effortless. They feature a fresh scent and are ideal for pet owners looking for daily convenience. 🐈",
       "price_new": 2.97,
       "price_old": 35.0,
       "currency": "USD",
@@ -287,7 +287,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512740",
       "published_at": "2026-12-16T20:30:39+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0FR8WX4S4",
@@ -309,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536725",
       "published_at": "2026-12-16T20:30:39+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0DWFBPSS2",
@@ -331,7 +331,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20518239",
       "published_at": "2026-12-16T20:30:39+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0DG2W9JHV",
@@ -441,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20508615",
       "published_at": "2026-12-16T18:30:42+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0H2VZHPH1",
@@ -930,10 +930,10 @@
     {
       "asin": "B0BZC23JYR",
       "title": "Bruno Marc Men's Dress Oxfords Casual Derby Sneakers",
-      "title_es": null,
+      "title_es": "Zapatillas Bruno Marc Casual Derby para hombre",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos zapatos combinan la elegancia clásica de unos Oxfords con la comodidad de unas zapatillas deportivas. Son ideales para hombres que buscan un calzado versátil para el día a día o la oficina. 👞",
+      "post_en": "These shoes combine the classic elegance of Oxfords with the comfort of casual sneakers. They are ideal for men looking for versatile footwear for daily wear or the office. 👞",
       "price_new": 35.31,
       "price_old": 56.99,
       "currency": "USD",
@@ -952,10 +952,10 @@
     {
       "asin": "B0D16L5F2M",
       "title": "1.01-Oz medicube Exosome Shot Zero Facial Serum",
-      "title_es": null,
+      "title_es": "Sérum facial medicube Exosome Shot Zero de 1.01 oz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este sérum facial avanzado ayuda a mejorar la textura de la piel y refinar los poros gracias a su fórmula con exosomas. Es perfecto para quienes buscan un cuidado facial intensivo y una apariencia más uniforme. ✨",
+      "post_en": "This advanced facial serum helps improve skin texture and refine pores thanks to its exosome formula. It is perfect for those looking for intensive facial care and a more even appearance. ✨",
       "price_new": 10.0,
       "price_old": 35.0,
       "currency": "USD",
@@ -974,10 +974,10 @@
     {
       "asin": "B0HJ2DKK6L",
       "title": "Pudolla Men's Fleece Lined Golf & Hiking Pants w/ 5 Pockets (various)",
-      "title_es": null,
+      "title_es": "Pantalones de senderismo y golf forrados de felpa Pudolla para hombre",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos pantalones con forro polar cuentan con cinco bolsillos y ofrecen una gran comodidad en climas fríos. Son una excelente opción para los amantes de las actividades al aire libre que no quieren pasar frío. 🥾",
+      "post_en": "These fleece-lined pants feature five pockets and offer great comfort in cold weather. They are an excellent choice for outdoor enthusiasts who want to stay warm. 🥾",
       "price_new": 19.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -996,10 +996,10 @@
     {
       "asin": "B00NR1YIKM",
       "title": "0.5-Oz Neutrogena Hydro Boost Hydrating Eye Gel-Cream",
-      "title_es": null,
+      "title_es": "Gel-crema hidratante para el contorno de ojos Neutrogena Hydro Boost de 0.5 oz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este gel en crema hidrata intensamente la delicada zona del contorno de ojos gracias a su contenido de ácido hialurónico. Es ideal para mantener la mirada fresca y sin signos de fatiga durante todo el día. 💧",
+      "post_en": "This gel-cream intensely hydrates the delicate eye contour area thanks to its hyaluronic acid content. It is ideal for keeping your eyes looking fresh and free of fatigue signs all day. 💧",
       "price_new": 6.12,
       "price_old": 35.0,
       "currency": "USD",
@@ -1018,10 +1018,10 @@
     {
       "asin": "B0DSQNRZLL",
       "title": "Burt's Bees Tips and Toes Kit 6-Piece Travel Size Skin Care Gift Set",
-      "title_es": null,
+      "title_es": "Set de regalo de cuidado personal Burt's Bees Tips and Toes Kit de 6 piezas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este completo set incluye cremas y bálsamos de tamaño de viaje elaborados con ingredientes naturales para manos y pies. Es un detalle perfecto para regalar o para mantener la piel nutrida vayas donde vayas. 🌿",
+      "post_en": "This complete set includes travel-size creams and balms made with natural ingredients for hands and feet. It is a perfect gift or a great way to keep your skin nourished wherever you go. 🌿",
       "price_new": 8.47,
       "price_old": 35.0,
       "currency": "USD",
@@ -1040,10 +1040,10 @@
     {
       "asin": "B0G22CGR75",
       "title": "Philips Norelco All-in-One 7000 22-in-1 Trimmer, Face, Hair & Body",
-      "title_es": null,
+      "title_es": "Recortadora 22 en 1 Philips Norelco All-in-One 7000 para cara, cabello y cuerpo",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta recortadora multifunción incluye 22 accesorios para el cuidado completo de la barba, el cabello y el cuerpo. Es una herramienta muy completa para quienes buscan precisión y versatilidad en su rutina de aseo. ✂️",
+      "post_en": "This multi-grooming trimmer includes 22 attachments for complete care of the beard, hair, and body. It is a comprehensive tool for those looking for precision and versatility in their grooming routine. ✂️",
       "price_new": 54.0,
       "price_old": 80.0,
       "currency": "USD",
@@ -1062,10 +1062,10 @@
     {
       "asin": "B0F9J53SVM",
       "title": "27L The North Face Women's Borealis Backpack",
-      "title_es": null,
+      "title_es": "Mochila The North Face Borealis para mujer de 27L",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta mochila de 27 litros cuenta con un diseño ergonómico adaptado y múltiples compartimentos organizadores. Es perfecta tanto para el uso diario en la ciudad como para pequeñas excursiones de fin de semana. 🎒",
+      "post_en": "This 27-liter backpack features an adapted ergonomic design and multiple organizing compartments. It is perfect for both daily city use and small weekend excursions. 🎒",
       "price_new": 50.43,
       "price_old": 115.0,
       "currency": "USD",
@@ -1084,10 +1084,10 @@
     {
       "asin": "B0FKTH4V7V",
       "title": "2-Pack Taiofan Magnetic Rechargeable Electric Hand Warmers w/ LED Display (Various)",
-      "title_es": null,
+      "title_es": "Paquete de 2 calentadores de manos eléctricos recargables Taiofan con pantalla LED",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos calentadores de manos magnéticos cuentan con pantalla LED y ofrecen calor rápido para los días más fríos. Son un accesorio muy práctico para llevar en el bolsillo durante el invierno o al hacer deporte al aire libre. 🔥",
+      "post_en": "These magnetic rechargeable hand washers feature an LED display and provide quick warmth on colder days. They are a very practical accessory to carry in your pocket during winter or outdoor sports. 🔥",
       "price_new": 6.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1101,15 +1101,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20538585",
       "published_at": "2026-12-16T14:45:41+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B08WHMBTM6",
       "title": "12-Pack 11-Oz Ensure Max Protein Creamy Strawberry Shakes (30g Protein)",
-      "title_es": null,
+      "title_es": "Paquete de 12 batidos de proteínas Ensure Max sabor fresa cremosa de 11 oz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Cada batido aporta 30 gramos de proteína y nutrientes esenciales para complementar la dieta diaria. Son una opción cómoda y nutritiva para recuperar energía después de entrenar o como tentempié saludable. 🥛",
+      "post_en": "Each shake provides 30 grams of protein and essential nutrients to complement your daily diet. They are a convenient and nutritious option to recover energy after workouts or as a healthy snack. 🥛",
       "price_new": 15.38,
       "price_old": 35.0,
       "currency": "USD",
@@ -1123,15 +1123,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20539740",
       "published_at": "2026-12-16T14:45:41+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B07VDCRW8Q",
       "title": "2-Pack LOTTS Stackable Steel Wire Pantry Baskets w/ Handles (12.6\" x 6.5\" x 7.6\")",
-      "title_es": null,
+      "title_es": "Paquete de 2 cestas organizadoras apilables de alambre de acero LOTTS con asas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas cestas de alambre metálico con asas son ideales para mantener ordenada la despensa, la cocina o el baño. Su diseño apilable permite aprovechar al máximo el espacio de almacenamiento disponible. 🧺",
+      "post_en": "These wire storage baskets with handles are ideal for keeping the pantry, kitchen, or bathroom organized. Their stackable design allows you to make the most of available storage space. 🧺",
       "price_new": 15.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1167,7 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20541114",
       "published_at": "2026-12-16T14:30:51+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0DPGJVJZV",
@@ -1189,7 +1189,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20520552",
       "published_at": "2026-12-16T14:30:51+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0H7X6X3CR",
@@ -1211,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536107",
       "published_at": "2026-12-16T14:30:51+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0G6DNZ4F1",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20505330",
       "published_at": "2026-12-16T12:45:50+00:00",
-      "revalidated_at": "2026-12-16T22:30:52+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0FQG8X3RH",
@@ -2069,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20534799",
       "published_at": "2026-12-16T02:15:42+00:00",
-      "revalidated_at": "2026-12-16T22:16:01+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0FWF2RMTL",
@@ -2091,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20532672",
       "published_at": "2026-12-16T02:15:42+00:00",
-      "revalidated_at": "2026-12-16T22:16:01+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B007TRUTHQ",
@@ -2113,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20512995",
       "published_at": "2026-12-16T02:15:42+00:00",
-      "revalidated_at": "2026-12-16T22:16:01+00:00"
+      "revalidated_at": "2026-12-17T00:30:28+00:00"
     },
     {
       "asin": "B0FCXYWCSM",
