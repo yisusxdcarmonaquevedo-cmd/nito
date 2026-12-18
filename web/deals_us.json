@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-18T00:30:39+00:00",
+  "generated_at": "2026-12-18T00:45:34+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B09C13PZX7",
+      "title": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black",
+      "title_es": "Ratón ergonómico para juegos con cable RGB personalizable Razer Basilisk V3, Negro",
+      "headline": null,
+      "post": "Este ratón gaming cuenta con iluminación RGB personalizable y múltiples botones programables para adaptarse a tu estilo de juego. Es ideal para jugadores que buscan precisión, comodidad y un control avanzado en sus partidas.",
+      "post_en": "This gaming mouse features customizable RGB lighting and multiple programmable buttons to suit your playstyle. It is ideal for gamers looking for precision, comfort, and advanced control during matches.",
+      "price_new": 32.99,
+      "price_old": 69.99,
+      "currency": "USD",
+      "discount_pct": 52.9,
+      "rating": 4.5,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/61AcT0ZuO3L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B09C13PZX7/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20538108",
+      "published_at": "2026-12-18T00:45:34+00:00",
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
+    },
+    {
+      "asin": "B0F4RC7JDT",
+      "title": "HOTO 40-Piece Household Tool Kit with LED Electric Screwdriver, 3 Torque Modes",
+      "title_es": "Kit de herramientas para el hogar HOTO de 40 piezas con destornillador eléctrico LED y 3 modos de par",
+      "headline": null,
+      "post": "Este completo maletín incluye herramientas esenciales de mano y un práctico destornillador eléctrico con luz LED. Es una solución muy útil para reparaciones domésticas, montaje de muebles y tareas de bricolaje básico.",
+      "post_en": "This complete kit includes essential hand tools and a handy electric screwdriver with an LED light. It is a very useful solution for home repairs, furniture assembly, and basic DIY tasks.",
+      "price_new": 33.12,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 44.8,
+      "rating": 4.5,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71XVyb7STNL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0F4RC7JDT/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20550879",
+      "published_at": "2026-12-18T00:45:34+00:00",
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
+    },
     {
       "asin": "B0FBG5W85J",
       "title": "4-Tier Kmiectse 92-Qt Clear Stackable Storage Bins w/ Lids & Wheels (White)",
@@ -14,11 +58,11 @@
       "price_old": 55.99,
       "currency": "USD",
       "discount_pct": 35.7,
-      "rating": null,
+      "rating": 4.3,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/4/0/4/0/3/4/4/450x450/22934580.thumb",
+      "image": "https://m.media-amazon.com/images/I/714wFnFnM8L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FBG5W85J/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20534352",
@@ -36,11 +80,11 @@
       "price_old": 229.0,
       "currency": "USD",
       "discount_pct": 30.1,
-      "rating": null,
+      "rating": 4.6,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/9/5/0/4/0/450x450/22952604.thumb",
+      "image": "https://m.media-amazon.com/images/I/81nfZzI4c0L._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0B7LMB22Q/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20540625",
@@ -58,11 +102,11 @@
       "price_old": 89.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/5/5/9/8/9/2/7/450x450/22973238.thumb",
+      "image": "https://m.media-amazon.com/images/I/81CG1wZZoLL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H38NQRJG/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20548317",
@@ -595,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20528940",
       "published_at": "2026-12-17T21:00:33+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0HJHC2LCZ",
@@ -617,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548236",
       "published_at": "2026-12-17T21:00:33+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0CMJT5K4P",
@@ -749,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547426",
       "published_at": "2026-12-17T19:00:59+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B07X4TJ1GH",
@@ -1167,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548053",
       "published_at": "2026-12-17T15:15:52+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0GJ59SFCX",
@@ -1189,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20532459",
       "published_at": "2026-12-17T15:15:52+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0F74CYKZV",
@@ -1211,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547201",
       "published_at": "2026-12-17T15:15:52+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B004CFAWES",
@@ -1326,10 +1370,10 @@
     {
       "asin": "B0CN9T685Q",
       "title": "28L The North Face Jester Laptop Backpack w/ 16\" Sleeve (Leather Brown/TNF Black)",
-      "title_es": null,
+      "title_es": "Mochila para portátil The North Face Jester 28L",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta versátil mochila cuenta con un compartimento específico para portátiles de hasta 16 pulgadas y un diseño cómodo para el día a día. Es una opción excelente tanto para estudiantes como para profesionales que buscan organización y durabilidad 🎒.",
+      "post_en": "This versatile backpack features a dedicated sleeve for laptops up to 16 inches and a comfortable design for daily use. It's an excellent choice for students and professionals looking for organization and durability 🎒.",
       "price_new": 40.36,
       "price_old": 90.0,
       "currency": "USD",
@@ -1348,10 +1392,10 @@
     {
       "asin": "B01N6B47GF",
       "title": "$5.30 S&S Meguiar's Quik Interior Detailer Wipes - This Non-Greasy Formula Cleans and Protects All Interior Surfaces -  Amazon",
-      "title_es": null,
+      "title_es": "Toallitas limpiadoras Meguiar's Quik Interior Detailer",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas toallitas con fórmula no grasa limpian y protegen de forma segura todas las superficies interiores del vehículo. Son ideales para quienes buscan un mantenimiento rápido y sencillo del habitáculo de su coche ✨.",
+      "post_en": "These wipes with a non-greasy formula safely clean and protect all interior vehicle surfaces. They are ideal for anyone looking for quick and easy maintenance for their car's interior ✨.",
       "price_new": 5.3,
       "price_old": 60.0,
       "currency": "USD",
@@ -1370,10 +1414,10 @@
     {
       "asin": "B08L6CGWTF",
       "title": "12V Bosch PS21N Max Two-Speed Pocket Driver (Bare Tool)",
-      "title_es": null,
+      "title_es": "Atornillador de bolsillo de dos velocidades Bosch PS21N 12V",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta herramienta compacta sin batería ofrece dos velocidades y un diseño ligero para acceder a espacios reducidos. Es perfecta para entusiastas del bricolaje y profesionales que necesitan precisión en proyectos pequeños 🛠️.",
+      "post_en": "This compact bare tool offers two speeds and a lightweight design to access tight spaces. It is perfect for DIYers and professionals who need precision in small projects 🛠️.",
       "price_new": 49.95,
       "price_old": 125.0,
       "currency": "USD",
@@ -1392,10 +1436,10 @@
     {
       "asin": "B0H9QYRF9R",
       "title": "Dirt Trapper Door Mat w/ Promo Code",
-      "title_es": null,
+      "title_es": "Alfombrilla atrapasuciedad para la entrada",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta felpudo absorbe eficazmente la suciedad y la humedad antes de que entren en el hogar. Es un complemento muy práctico para mantener la entrada limpia sin esfuerzo 🚪.",
+      "post_en": "This doormat effectively absorbs dirt and moisture before they enter the home. It is a very practical addition to keep the entryway clean effortlessly 🚪.",
       "price_new": 9.49,
       "price_old": 18.99,
       "currency": "USD",
@@ -1414,10 +1458,10 @@
     {
       "asin": "B0G2T3BVS1",
       "title": "LEGO Fortnite Tomatohead Building Toy (210 Pcs, 77079) at Amazon",
-      "title_es": null,
+      "title_es": "Set de construcción LEGO Fortnite Cabeza de Tomate",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este divertido set de 210 piezas permite recrear al icónico personaje del universo Fortnite. Es un regalo ideal para fans del juego y entusiastas de la construcción de todas las edades 🧱.",
+      "post_en": "This fun 210-piece building set lets you recreate the iconic character from the Fortnite universe. It's an ideal gift for fans of the game and building enthusiasts of all ages 🧱.",
       "price_new": 6.99,
       "price_old": 17.99,
       "currency": "USD",
@@ -1436,10 +1480,10 @@
     {
       "asin": "B0GMKX212J",
       "title": "Elf on the Shelf Harry Potter Gryffindor Pajama Set",
-      "title_es": null,
+      "title_es": "Pijama de Harry Potter Gryffindor para Elf on the Shelf",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este conjunto de pijama inspirado en Gryffindor viste a tu figura navideña con el espíritu de Hogwarts. Es un detalle divertido para sorprender a los más pequeños durante las fiestas ⚡.",
+      "post_en": "This Gryffindor-inspired pajama set dresses your holiday figure in the spirit of Hogwarts. It's a fun detail to surprise little ones during the holidays ⚡.",
       "price_new": 11.18,
       "price_old": 16.95,
       "currency": "USD",
@@ -1458,10 +1502,10 @@
     {
       "asin": "B07BHB5DHM",
       "title": "12-Pack 7.25-Oz Palmer's Cocoa Butter Formula Daily Skin Therapy Solid Lotion Balm",
-      "title_es": null,
+      "title_es": "Bálsamo en loción sólida Palmer's Cocoa Butter Formula 12 unidades",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este tratamiento diario con manteca de cacao nutre en profundidad y suaviza las pieles muy secas. Su formato sólido resulta muy práctico para una hidratación corporal duradera 🧴.",
+      "post_en": "This daily treatment with cocoa butter deeply nourishes and softens very dry skin. Its solid format is very practical for long-lasting body hydration 🧴.",
       "price_new": 2.36,
       "price_old": 35.0,
       "currency": "USD",
@@ -1480,10 +1524,10 @@
     {
       "asin": "B0C7HNSJ4R",
       "title": "CRAFTSMAN V20 Mini Cordless Chainsaw, Pruning Saw, 6\", 2Ah Battery",
-      "title_es": null,
+      "title_es": "Mini motosierra inalámbrica Craftsman V20 con batería de 2Ah",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta sierra de poda de 6 pulgadas funciona con batería y facilita el corte de ramas y arbustos sin cables de por medio. Es una gran aliada para las labores de mantenimiento en el jardín 🌿.",
+      "post_en": "This 6-inch cordless pruning saw runs on a battery and makes cutting branches and shrubs easy without tangled cords. It's a great companion for garden maintenance tasks 🌿.",
       "price_new": 89.0,
       "price_old": 129.0,
       "currency": "USD",
@@ -1502,10 +1546,10 @@
     {
       "asin": "B0FJ1Q18NN",
       "title": "SUEDI Men's Insulated Sherpa Fleece Snow Boots",
-      "title_es": null,
+      "title_es": "Botas de nieve con forro de borreguito SUEDI para hombre",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas botas impermeables incorporan un cálido aislamiento interior para mantener los pies abrigados en climas fríos. Son la opción perfecta para caminar con comodidad durante el invierno ❄️.",
+      "post_en": "These insulated boots feature a warm fleece lining to keep feet cozy in cold weather. They are the perfect choice for walking comfortably during the winter ❄️.",
       "price_new": 20.99,
       "price_old": 59.99,
       "currency": "USD",
@@ -1761,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20508978",
       "published_at": "2026-12-17T05:15:35+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B07VG887Z7",
@@ -1915,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535879",
       "published_at": "2026-12-17T03:30:24+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0HCTPZ67P",
@@ -2377,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20543646",
       "published_at": "2026-12-16T23:00:38+00:00",
-      "revalidated_at": "2026-12-17T22:32:55+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0FN418W8Z",
@@ -2487,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20533029",
       "published_at": "2026-12-16T21:02:26+00:00",
-      "revalidated_at": "2026-12-17T22:32:55+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0GS9C74W6",
@@ -2509,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544597",
       "published_at": "2026-12-16T21:02:26+00:00",
-      "revalidated_at": "2026-12-17T22:32:55+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0HC1G45GF",
@@ -2531,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20538204",
       "published_at": "2026-12-16T20:45:34+00:00",
-      "revalidated_at": "2026-12-17T22:32:55+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B01DUZZ59W",
@@ -2575,7 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20518239",
       "published_at": "2026-12-16T20:30:39+00:00",
-      "revalidated_at": "2026-12-17T22:32:55+00:00"
+      "revalidated_at": "2026-12-18T00:45:34+00:00"
     },
     {
       "asin": "B0DG2W9JHV",
@@ -2598,50 +2642,6 @@
       "deal_key": "sd:20543298",
       "published_at": "2026-12-16T20:15:34+00:00",
       "revalidated_at": "2026-12-17T23:45:34+00:00"
-    },
-    {
-      "asin": "B0FW8P948C",
-      "title": "SONGMICS 3-Layer Glass Top Jewelry Box w/ 3 Drawers (Cream White)",
-      "title_es": "Joyero SONGMICS de 3 niveles con tapa de cristal",
-      "headline": null,
-      "post": "Este elegante joyero en color blanco crema cuenta con tres cajones y una práctica tapa de cristal para organizar tus accesorios. Es perfecto para tener pendientes, anillos y collares ordenados y visibles 💍.",
-      "post_en": "This elegant cream white jewelry box features three drawers and a practical glass lid to organize your accessories. It is perfect for keeping earrings, rings, and necklaces neat and visible 💍.",
-      "price_new": 11.72,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 66.5,
-      "rating": 4.1,
-      "condition": "code",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/71+jkVlMtbL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FW8P948C/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20506377",
-      "published_at": "2026-12-16T20:00:40+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
-    },
-    {
-      "asin": "B074CRYZJY",
-      "title": "80\" x 27\" maamgic Women's Lightweight Blanket Scarf/Shawl (Various Colors)",
-      "title_es": "Bufanda manta ligera para mujer maamgic de 80\" x 27\"",
-      "headline": null,
-      "post": "Esta bufanda tipo chal destaca por su tejido ligero, amplio tamaño y gran versatilidad para abrigarse con estilo. Es un complemento ideal para los días frescos de otoño e invierno 🧣.",
-      "post_en": "This blanket scarf features a lightweight fabric, generous size, and great versatility for staying warm with style. It is an ideal accessory for crisp autumn and winter days 🧣.",
-      "price_new": 7.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 77.2,
-      "rating": 4.7,
-      "condition": "code",
-      "code": "25LLYBJ3",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61e0zkJSAUL._AC_SL1000_.jpg",
-      "url": "https://amazon.com/dp/B074CRYZJY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20538753",
-      "published_at": "2026-12-16T19:00:34+00:00",
-      "revalidated_at": "2026-12-17T22:46:08+00:00"
     }
   ]
 }
