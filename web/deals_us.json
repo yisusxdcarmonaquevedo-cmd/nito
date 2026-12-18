@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T01:30:42+00:00",
+  "generated_at": "2026-12-18T01:42:21+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
     {
       "asin": "B0FP1JF9YL",
@@ -36,11 +36,11 @@
       "price_old": 149.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "S7N0O3EX",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/9/3/0/4/6/1/9/450x450/22973739.thumb",
+      "image": "https://m.media-amazon.com/images/I/71qeQSYCbTL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H6WBC1LV/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20548497",
@@ -80,11 +80,11 @@
       "price_old": 21.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.8,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/22956381.thumb",
+      "image": "https://m.media-amazon.com/images/I/61JPdoQiBrL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0DX793SB7/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20542305",
@@ -234,11 +234,11 @@
       "price_old": 150.0,
       "currency": "USD",
       "discount_pct": 33.3,
-      "rating": null,
+      "rating": 4.4,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/9/0/9/7/3/8/5/450x450/22908537.thumb",
+      "image": "https://m.media-amazon.com/images/I/71QRgmpR8rL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B09Z67VNZ7/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20522925",
@@ -256,11 +256,11 @@
       "price_old": 649.99,
       "currency": "USD",
       "discount_pct": 30.8,
-      "rating": null,
+      "rating": 4.6,
       "condition": null,
       "code": null,
       "category": "Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/22973904.thumb",
+      "image": "https://m.media-amazon.com/images/I/61VUJ-07i1L._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HDVZRVTQ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20548557",
@@ -353,7 +353,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20539431",
       "published_at": "2026-12-17T23:45:34+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0HC7DJ1Z2",
@@ -796,28 +796,6 @@
       "revalidated_at": "2026-12-18T00:00:38+00:00"
     },
     {
-      "asin": "B0FJY9X8MR",
-      "title": "Roadbox Men's Fleece-Lined Thermal Compression Pants w/ Pockets (Various)",
-      "title_es": "Pantalones térmicos de compresión con bolsillos para hombre Roadbox",
-      "headline": null,
-      "post": "Estos pantalones térmicos con interior afelpado cuentan con prácticos bolsillos laterales para llevar el móvil mientras entrenas. Son ideales para correr o hacer ejercicio al aire libre durante los días más fríos del año 🏃‍♂️.",
-      "post_en": "These fleece-lined thermal pants feature practical side pockets to carry your phone while working out. They are ideal for running or outdoor training during the coldest days of the year 🏃‍♂️.",
-      "price_new": 4.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 85.7,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "2H2F11X0",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71KEhQbY91L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FJY9X8MR/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20549586",
-      "published_at": "2026-12-17T20:00:44+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
-    },
-    {
       "asin": "B0F4XL8M53",
       "title": "G Gradual Men's Athletic Workout T-Shirts Moisture Wicking Running Shirts",
       "title_es": "Camisetas deportivas de manga corta G Gradual para hombre",
@@ -1255,7 +1233,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544243",
       "published_at": "2026-12-17T15:46:01+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0FZRP1NX9",
@@ -1409,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547150",
       "published_at": "2026-12-17T14:15:37+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "1644723344",
@@ -1431,7 +1409,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544024",
       "published_at": "2026-12-17T14:00:49+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0CN9T685Q",
@@ -1453,7 +1431,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20513262",
       "published_at": "2026-12-17T14:00:49+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B01N6B47GF",
@@ -1497,7 +1475,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547132",
       "published_at": "2026-12-17T12:31:04+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0H9QYRF9R",
@@ -1519,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20542920",
       "published_at": "2026-12-17T12:31:04+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0G2T3BVS1",
@@ -1541,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547333",
       "published_at": "2026-12-17T12:17:57+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0GMKX212J",
@@ -1563,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20515089",
       "published_at": "2026-12-17T12:17:57+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B07BHB5DHM",
@@ -1651,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20533482",
       "published_at": "2026-12-17T10:15:37+00:00",
-      "revalidated_at": "2026-12-17T23:45:34+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0CT8GDXLW",
@@ -1783,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20543349",
       "published_at": "2026-12-17T06:00:36+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0B31ZWBNL",
@@ -2292,28 +2270,6 @@
       "revalidated_at": "2026-12-18T00:00:38+00:00"
     },
     {
-      "asin": "B0GJ4SLGF8",
-      "title": "8-Pack 24-Gallon SAVER4ALL Heavy Duty Moving Bags",
-      "title_es": "SAVER4ALL Bolsas de mudanza resistentes de 90 litros, paquete de 8",
-      "headline": null,
-      "post": "Estas bolsas de mudanza extragrandes y resistentes son ideales para organizar, almacenar ropa o transportar objetos con total comodidad. Cuentan con asas reforzadas y cierres seguros, perfectas para optimizar espacio en el hogar 📦.",
-      "post_en": "These heavy-duty, extra-large moving bags are ideal for organizing, storing clothes, or transporting items with ease. They feature reinforced handles and secure zippers, perfect for optimizing space at home 📦.",
-      "price_new": 14.99,
-      "price_old": 29.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.8,
-      "condition": "code",
-      "code": "9N1OL1ZN",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71ISylyT4JL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GJ4SLGF8/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20545227",
-      "published_at": "2026-12-17T01:45:50+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
-    },
-    {
       "asin": "B0HNN4XHFB",
       "title": "Zeagoo Womens Beach Polka Dot Dress Boho Sun Dresses Vacation Flowy Dress",
       "title_es": "Zeagoo Vestido playero de lunares para mujer estilo bohemio",
@@ -2333,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20542308",
       "published_at": "2026-12-17T01:45:50+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B0GY5YZBKF",
@@ -2575,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20506800",
       "published_at": "2026-12-16T22:00:41+00:00",
-      "revalidated_at": "2026-12-17T23:30:36+00:00"
+      "revalidated_at": "2026-12-18T01:42:21+00:00"
     },
     {
       "asin": "B07SYCY2SW",
