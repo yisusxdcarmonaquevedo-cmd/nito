@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-18T19:15:38+00:00",
+  "generated_at": "2026-12-18T19:30:43+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0CVSDJNKS",
+      "title": "Warhammer 40,000: Space Marine 2 (PlayStation 5) at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.99,
+      "price_old": 29.99,
+      "currency": "USD",
+      "discount_pct": 33.3,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/22988706.thumb",
+      "url": "https://amazon.com/dp/B0CVSDJNKS/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20554095",
+      "published_at": "2026-12-18T19:30:43+00:00",
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
+    },
     {
       "asin": "B0DC11BZKC",
       "title": "1900 Psi Greenworks 1.2 GPM Electric Pressure Washer (GPW1903A)",
@@ -441,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20519247",
       "published_at": "2026-12-18T15:30:52+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0D3J8S6S5",
@@ -639,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20537517",
       "published_at": "2026-12-18T13:46:03+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0FYCYZH3C",
@@ -661,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20552454",
       "published_at": "2026-12-18T13:46:03+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0F6WG7SM9",
@@ -683,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20553558",
       "published_at": "2026-12-18T13:46:03+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0CRYZGWBB",
@@ -1035,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20519292",
       "published_at": "2026-12-18T06:00:45+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0H6VC87LT",
@@ -1057,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20538018",
       "published_at": "2026-12-18T06:00:45+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0BYYTQMTR",
@@ -1079,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536938",
       "published_at": "2026-12-18T06:00:45+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0HDT1VP2Z",
@@ -1101,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20538690",
       "published_at": "2026-12-18T06:00:45+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0F32P9N24",
@@ -1123,7 +1145,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551059",
       "published_at": "2026-12-18T05:45:48+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0GL1WGTJF",
@@ -1145,29 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20550972",
       "published_at": "2026-12-18T05:45:48+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
-    },
-    {
-      "asin": "B0DBQN85TQ",
-      "title": "Gardtech 1500W PTC Ceramic Portable Space Heater (Neon Lime)",
-      "title_es": "Calefactor cerámico portátil Gardtech de 1500W",
-      "headline": null,
-      "post": "Este calefactor portátil de tecnología cerámica ofrece un calentamiento rápido para espacios pequeños. Es una opción práctica para mantener una temperatura agradable en oficinas o habitaciones. 🏠",
-      "post_en": "This portable ceramic space heater offers quick heating for small spaces. It is a practical option to maintain a comfortable temperature in offices or bedrooms. 🏠",
-      "price_new": 22.79,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 34.9,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "MPIDHB2O",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71t+muvE7kL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DBQN85TQ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20549487",
-      "published_at": "2026-12-18T05:45:48+00:00",
-      "revalidated_at": "2026-12-18T17:30:40+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0FSJNM4LR",
@@ -2333,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549181",
       "published_at": "2026-12-17T21:30:47+00:00",
-      "revalidated_at": "2026-12-18T17:15:42+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B016LBC8EC",
@@ -2509,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535735",
       "published_at": "2026-12-17T19:30:51+00:00",
-      "revalidated_at": "2026-12-18T17:15:42+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0GKC1DJCK",
@@ -2531,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536356",
       "published_at": "2026-12-17T19:15:41+00:00",
-      "revalidated_at": "2026-12-18T17:15:42+00:00"
+      "revalidated_at": "2026-12-18T19:30:43+00:00"
     },
     {
       "asin": "B0F9J1SF1C",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20517516",
       "published_at": "2026-12-17T18:30:41+00:00",
       "revalidated_at": "2026-12-18T18:16:10+00:00"
-    },
-    {
-      "asin": "B0G7DG3HP4",
-      "title": "wegear WL500 Rechargeable Silent Wireless Mouse (Black)",
-      "title_es": "Ratón inalámbrico silencioso recargable wegear WL500",
-      "headline": null,
-      "post": "Este ratón inalámbrico cuenta con botones silenciosos para evitar molestias en entornos de trabajo compartidos. Incluye batería recargable y un diseño ergonómico que facilita el uso diario con ordenadores portátiles o de sobremesa 🖱️.",
-      "post_en": "This wireless mouse features quiet buttons to avoid distractions in shared work environments. It includes a rechargeable battery and an ergonomic design that facilitates daily use with laptops or desktops 🖱️.",
-      "price_new": 6.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 80.0,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "UWKQL8P4",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/51baKl04P1L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G7DG3HP4/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20548104",
-      "published_at": "2026-12-17T17:45:35+00:00",
-      "revalidated_at": "2026-12-18T17:15:42+00:00"
     }
   ]
 }
