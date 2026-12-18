@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-18T22:15:48+00:00",
+  "generated_at": "2026-12-18T22:29:23+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0DB5NFZHD",
+      "title": "16-Pack 10\" STYPOP Reusable Christmas Gift Bags with Tissue Paper",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 1.78,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 94.9,
+      "rating": 4.6,
+      "condition": "code",
+      "code": "MQXM5JI6",
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/81ex8BqATTL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DB5NFZHD/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20556366",
+      "published_at": "2026-12-18T22:29:23+00:00",
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
+    },
+    {
+      "asin": "B0GC5MCH2M",
+      "title": "TALIX 12800mAh 125W Portable Laptop Power Bank w/ LED Display & 240W USB-C Cable",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 19.99,
+      "price_old": 45.99,
+      "currency": "USD",
+      "discount_pct": 56.5,
+      "rating": 4.2,
+      "condition": "code",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/51DEyP2odkL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GC5MCH2M/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20555841",
+      "published_at": "2026-12-18T22:29:23+00:00",
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
+    },
+    {
+      "asin": "B0HGXH8811",
+      "title": "6\" KEEMAKE German High-Carbon Stainless Steel Boning & Fillet Knife w/ Pakkawood Handle",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.39,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 58.9,
+      "rating": 4.6,
+      "condition": "code",
+      "code": "WR2W2M03",
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/61B4pehqfsL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0HGXH8811/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20555199",
+      "published_at": "2026-12-18T22:29:23+00:00",
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
+    },
+    {
+      "asin": "B0GWHZ15T1",
+      "title": "Behome 1000W Portable Handheld Clothes Steamer w/ Ceramic Plate, 6 Modes & 5.75-Oz Tank",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 57.2,
+      "rating": 4.5,
+      "condition": "code",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81WaFsnAV8L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GWHZ15T1/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20555952",
+      "published_at": "2026-12-18T22:29:23+00:00",
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
+    },
+    {
+      "asin": "B0G1BRL1DF",
+      "title": "6-pk 28-oz JINGUS Ceramic Soup & Cereal Bowls (Blue & White Boho)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 22.0,
+      "price_old": 43.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": 4.8,
+      "condition": "code",
+      "code": "AXLDWQ8N7",
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71c+3IgpHCL._AC_SL1254_.jpg",
+      "url": "https://amazon.com/dp/B0G1BRL1DF/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20544186",
+      "published_at": "2026-12-18T22:29:23+00:00",
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
+    },
     {
       "asin": "B0GMPW99RG",
       "title": "HEMRLY Light-Up Musical Train Gear Building Set (Various)",
@@ -14,11 +124,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 80.8,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/3/2/3/5/9/2/4/450x450/22991715.thumb",
+      "image": "https://m.media-amazon.com/images/I/711tBvTJtwL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0GMPW99RG/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20555097",
@@ -375,7 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548980",
       "published_at": "2026-12-18T18:30:51+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0FRRXQTMP",
@@ -573,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20516607",
       "published_at": "2026-12-18T16:30:59+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0GZL1F3ZV",
@@ -595,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20531700",
       "published_at": "2026-12-18T16:30:59+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B083L8RNJR",
@@ -617,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20527671",
       "published_at": "2026-12-18T16:30:59+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0HMJ6N3M3",
@@ -837,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20553138",
       "published_at": "2026-12-18T14:30:40+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0D9PZNL7H",
@@ -1145,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535648",
       "published_at": "2026-12-18T10:45:37+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0GHNDCQLQ",
@@ -1497,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551047",
       "published_at": "2026-12-18T05:00:43+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0CJ4KF5J7",
@@ -1519,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20550087",
       "published_at": "2026-12-18T05:00:43+00:00",
-      "revalidated_at": "2026-12-18T20:30:47+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B09TPV56N2",
@@ -1893,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20550726",
       "published_at": "2026-12-18T02:15:55+00:00",
-      "revalidated_at": "2026-12-18T20:15:40+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0D1KC72YP",
@@ -1915,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535240",
       "published_at": "2026-12-18T02:15:55+00:00",
-      "revalidated_at": "2026-12-18T20:15:40+00:00"
+      "revalidated_at": "2026-12-18T22:29:23+00:00"
     },
     {
       "asin": "B0DR37VWDX",
@@ -2531,116 +2641,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20549328",
       "published_at": "2026-12-17T21:30:47+00:00",
-      "revalidated_at": "2026-12-18T21:30:50+00:00"
-    },
-    {
-      "asin": "B07DNGPJK3",
-      "title": "Red Dead Redemption 2: Ultimate Edition (Xbox One Digital Code) at Amazon",
-      "title_es": "Red Dead Redemption 2: Ultimate Edition (Código digital para Xbox One)",
-      "headline": null,
-      "post": "Sumérgete en la aclamada aventura del Salvaje Oeste con esta edición definitiva que incluye contenido adicional para el juego. Es una excelente opción para los amantes de las historias profundas y los mundos abiertos detallados. 🎮",
-      "post_en": "Immerse yourself in the acclaimed Wild West adventure with this ultimate edition that includes extra in-game content. It is a great choice for fans of deep stories and detailed open worlds. 🎮",
-      "price_new": 20.0,
-      "price_old": 99.99,
-      "currency": "USD",
-      "discount_pct": 80.0,
-      "rating": 4.5,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71N9NKyX05L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07DNGPJK3/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20549148",
-      "published_at": "2026-12-17T21:30:47+00:00",
-      "revalidated_at": "2026-12-18T21:30:50+00:00"
-    },
-    {
-      "asin": "B08Y642T3X",
-      "title": "14.5\" Rachael Ray Create Delicious Aluminum Nonstick Induction Frying Pan w/ Helper Handle (Teal)",
-      "title_es": "Sartén antiadherente de aluminio para inducción Rachael Ray Create Delicious de 14.5 pulgadas",
-      "headline": null,
-      "post": "Esta sartén amplia de aluminio con mango auxiliar facilita cocinar de forma uniforme y sin que los alimentos se peguen. 🍳 Es una herramienta muy útil para preparar grandes comidas familiares en cualquier tipo de cocina.",
-      "post_en": "This wide aluminum frying pan with a helper helper handle makes it easy to cook evenly without food sticking. 🍳 It is a very useful tool for preparing large family meals on any stovetop.",
-      "price_new": 19.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 42.9,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71GjZ+IckeL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B08Y642T3X/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20549181",
-      "published_at": "2026-12-17T21:30:47+00:00",
-      "revalidated_at": "2026-12-18T21:45:58+00:00"
-    },
-    {
-      "asin": "B016LBC8EC",
-      "title": "6-Pack 32-Oz Silk Unsweetened Almond Milk (Shelf-Stable)",
-      "title_es": "Pack de 6 bricks de leche de almendras sin azúcar Silk de 32 oz",
-      "headline": null,
-      "post": "Una alternativa vegetal suave y sin azúcares añadidos, perfecta para acompañar tu café, cereales o batidos. 🥛 Al ser de larga duración, resulta muy cómoda para tener siempre en la despensa.",
-      "post_en": "A smooth, unsweetened plant-based alternative, perfect for your coffee, cereal, or smoothies. 🥛 Being shelf-stable, it is very convenient to keep readily available in your pantry.",
-      "price_new": 10.91,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 68.8,
-      "rating": 4.8,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/713ticXkt4L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B016LBC8EC/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20534436",
-      "published_at": "2026-12-17T21:15:30+00:00",
-      "revalidated_at": "2026-12-18T21:15:50+00:00"
-    },
-    {
-      "asin": "B0GXKSHK2Q",
-      "title": "wegear C100 1080p USB-A Webcam w/ Dual Mics & Sliding Privacy Cover",
-      "title_es": "Webcam USB-A 1080p wegear C100 con micrófonos duales y cubierta de privacidad",
-      "headline": null,
-      "post": "Mejora la calidad de tus videollamadas con esta cámara web de alta definición que incluye micrófonos integrados y tapa física para mayor privacidad. 💻 Es ideal para teletrabajo, clases online o reuniones familiares.",
-      "post_en": "Upgrade your video calls with this high-definition webcam featuring built-in dual mics and a physical privacy shutter. 💻 It is ideal for remote work, online classes, or catching up with family.",
-      "price_new": 10.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 68.6,
-      "rating": 4.6,
-      "condition": "code",
-      "code": "G9Y4D6EF",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71wXrdjaY3L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GXKSHK2Q/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20548266",
-      "published_at": "2026-12-17T21:15:30+00:00",
-      "revalidated_at": "2026-12-18T21:15:50+00:00"
-    },
-    {
-      "asin": "B0G86TCCQS",
-      "title": "Ninja UltraCrush Pro Kitchen System, 1500W, 72oz Blender, Silver, BP401 at Amazon",
-      "title_es": "Sistema de cocina Ninja UltraCrush Pro de 1500W",
-      "headline": null,
-      "post": "Este potente sistema de cocina incluye un vaso de gran capacidad para preparar batidos, sopas y picar hielo con facilidad. 🧊 Es una opción excelente para quienes buscan versatilidad y potencia en la preparación de recetas diarias.",
-      "post_en": "This powerful kitchen system includes a large-capacity pitcher to easily blend smoothies, soups, and crush ice. 🧊 It is an excellent choice for anyone looking for versatility and power in daily meal prep.",
-      "price_new": 99.99,
-      "price_old": 219.99,
-      "currency": "USD",
-      "discount_pct": 54.5,
-      "rating": 4.4,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81MdinDfX3L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0G86TCCQS/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20547411",
-      "published_at": "2026-12-17T21:15:30+00:00",
       "revalidated_at": "2026-12-18T21:30:50+00:00"
     }
   ]
