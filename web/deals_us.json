@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-19T10:00:36+00:00",
+  "generated_at": "2026-12-19T10:15:49+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B07RDRS227",
+      "title": "Makita 6\" Stringer Bead Twist Wire Wheel for Angle Grinder (A-98538)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 9.64,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 72.5,
+      "rating": 4.7,
+      "condition": "prime",
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/61MCuGjgu9L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B07RDRS227/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20552754",
+      "published_at": "2026-12-19T10:15:49+00:00",
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
+    },
     {
       "asin": "B000GG6D9A",
       "title": "240-Count Nature's Bounty 3mg Melatonin Quick Dissolve Tablets (Cherry)",
@@ -14,11 +36,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 89.3,
-      "rating": null,
+      "rating": 4.7,
       "condition": "coupon",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/5/6/4/5/1/8/7/450x450/22998918.thumb",
+      "image": "https://m.media-amazon.com/images/I/71kPTHKnBIL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B000GG6D9A/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20558037",
@@ -36,11 +58,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 65.7,
-      "rating": null,
+      "rating": 4.2,
       "condition": "code",
       "code": "N81OULTU",
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22947879.thumb",
+      "image": "https://m.media-amazon.com/images/I/61MMcOGoRNL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0F9FSFV8X/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20538798",
@@ -68,28 +90,6 @@
       "deal_key": "sd:20542368",
       "published_at": "2026-12-19T09:15:38+00:00",
       "revalidated_at": "2026-12-19T09:15:38+00:00"
-    },
-    {
-      "asin": "B093R4F4KF",
-      "title": "50-Lb CAP Rubber Coated Hex Dumbbell w/ Chrome Handle",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 14.0,
-      "price_old": 79.99,
-      "currency": "USD",
-      "discount_pct": 82.5,
-      "rating": 4.7,
-      "condition": null,
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/814xUYK0WiL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B093R4F4KF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20559015",
-      "published_at": "2026-12-19T08:15:35+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
     },
     {
       "asin": "B0H29DVWMN",
@@ -177,7 +177,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20553528",
       "published_at": "2026-12-19T06:30:34+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0HQP784VW",
@@ -375,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544474",
       "published_at": "2026-12-19T04:30:33+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0G4185P8J",
@@ -551,7 +551,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556162",
       "published_at": "2026-12-19T02:30:41+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0FVLZS41H",
@@ -573,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20535609",
       "published_at": "2026-12-19T02:30:41+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0772BZ6QR",
@@ -815,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556999",
       "published_at": "2026-12-19T00:45:36+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B07PBXRJ7G",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556183",
       "published_at": "2026-12-19T00:45:36+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0HHM9993H",
@@ -1497,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555199",
       "published_at": "2026-12-18T22:29:23+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0GWHZ15T1",
@@ -1519,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555952",
       "published_at": "2026-12-18T22:29:23+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0G1BRL1DF",
@@ -1541,7 +1541,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20544186",
       "published_at": "2026-12-18T22:29:23+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0GMPW99RG",
@@ -1563,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555097",
       "published_at": "2026-12-18T22:15:48+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0F613RWFG",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20542197",
       "published_at": "2026-12-18T20:45:40+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B092MXJFNS",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20554926",
       "published_at": "2026-12-18T18:16:10+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0D48X1XRG",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20530380",
       "published_at": "2026-12-18T18:16:10+00:00",
-      "revalidated_at": "2026-12-19T08:15:35+00:00"
+      "revalidated_at": "2026-12-19T10:15:49+00:00"
     },
     {
       "asin": "B0FMS37S9B",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20535648",
       "published_at": "2026-12-18T10:45:37+00:00",
       "revalidated_at": "2026-12-19T09:00:33+00:00"
-    },
-    {
-      "asin": "B0GHNDCQLQ",
-      "title": "Women Summer Casual Spaghetti Strap Midi Cotton Sundress with Pockets Adjustable Drawstring & Straps, Light Blue",
-      "title_es": "Vestido midi veraniego de algodón con tirantes y bolsillos",
-      "headline": null,
-      "post": "Un vestido fresco y cómodo con tirantes ajustables y bolsillos laterales muy prácticos. Es una prenda estupenda para los días cálidos de verano y paseos casuales 👗.",
-      "post_en": "A fresh and comfortable dress featuring adjustable straps and very practical side pockets. It is a great garment for warm summer days and casual strolls 👗.",
-      "price_new": 22.99,
-      "price_old": 45.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.2,
-      "condition": "coupon",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81iLozg97DL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GHNDCQLQ/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20550921",
-      "published_at": "2026-12-18T10:30:43+00:00",
-      "revalidated_at": "2026-12-19T08:45:33+00:00"
     }
   ]
 }
