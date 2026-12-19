@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-19T02:46:01+00:00",
+  "generated_at": "2026-12-19T03:00:39+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B0F8W6WNKK",
+      "title": "5-Pack Philips Norelco OneBlade 360 Replacement Blades",
+      "title_es": "Paquete de 5 cuchillas de repuesto Philips Norelco OneBlade 360",
+      "headline": null,
+      "post": "Pack de cinco cuchillas de repuesto diseñadas para adaptarse a cualquier mango OneBlade, permitiendo afeitar, recortar y perfilar con facilidad. Son ideales para mantener tu afeitadora siempre lista con un corte apurado y cómodo 🪒.",
+      "post_en": "Pack of five replacement blades designed to fit any OneBlade handle, allowing you to shave, trim, and edge with ease. They are ideal for keeping your shaver ready for a close and comfortable trim 🪒.",
+      "price_new": 27.46,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 54.2,
+      "rating": 4.7,
+      "condition": "coupon",
+      "code": null,
+      "category": "Belleza y Cuidado Personal",
+      "image": "https://m.media-amazon.com/images/I/81W2Toj5gzL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0F8W6WNKK/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20557959",
+      "published_at": "2026-12-19T03:00:39+00:00",
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
+    },
     {
       "asin": "B0GVG86Y8P",
       "title": "Kenmore 6\" Rechargeable Portable USB Desk Fan w/ 4 Speeds",
@@ -234,11 +256,11 @@
       "price_old": 49.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.6,
       "condition": "code",
       "code": "QMRBFS0F",
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/2/3/4/4/9/450x450/22958379.thumb",
+      "image": "https://m.media-amazon.com/images/I/61wfMIqyeNL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0DZCM7NSJ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20542911",
@@ -256,11 +278,11 @@
       "price_old": 28.99,
       "currency": "USD",
       "discount_pct": 62.5,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22949817.thumb",
+      "image": "https://m.media-amazon.com/images/I/71f0QfygFmL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HHQT7TBZ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20539575",
@@ -309,7 +331,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20537919",
       "published_at": "2026-12-19T01:15:57+00:00",
-      "revalidated_at": "2026-12-19T01:15:57+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0DRRYM7GL",
@@ -331,7 +353,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551362",
       "published_at": "2026-12-19T01:15:57+00:00",
-      "revalidated_at": "2026-12-19T01:15:57+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0FKTV8TH6",
@@ -353,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20557389",
       "published_at": "2026-12-19T01:15:57+00:00",
-      "revalidated_at": "2026-12-19T01:15:57+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0B3F6KJJ2",
@@ -366,11 +388,11 @@
       "price_old": 249.99,
       "currency": "USD",
       "discount_pct": 34.0,
-      "rating": null,
+      "rating": 4.2,
       "condition": "code",
       "code": "01HNZ2P1",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/8/3/9/2/450x450/22993920.thumb",
+      "image": "https://m.media-amazon.com/images/I/61NBq-QGAQL._AC_SL1381_.jpg",
       "url": "https://amazon.com/dp/B0B3F6KJJ2/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20555880",
@@ -410,11 +432,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 52.0,
-      "rating": null,
+      "rating": 4.8,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/22994757.thumb",
+      "image": "https://m.media-amazon.com/images/I/71IBZP94DKL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B07PBXRJ7G/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20556183",
@@ -947,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20545377",
       "published_at": "2026-12-18T23:15:40+00:00",
-      "revalidated_at": "2026-12-19T01:15:57+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0G2SZ6DS8",
@@ -969,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556408",
       "published_at": "2026-12-18T23:15:40+00:00",
-      "revalidated_at": "2026-12-19T01:15:57+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0F6TJJP9N",
@@ -1035,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20554254",
       "published_at": "2026-12-18T22:45:43+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0DB5NFZHD",
@@ -1233,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548419",
       "published_at": "2026-12-18T21:01:05+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0DK8V9LSV",
@@ -1255,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20540829",
       "published_at": "2026-12-18T21:01:05+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0HGLMLYTY",
@@ -1563,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20552973",
       "published_at": "2026-12-18T17:00:47+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0DWG5LNP6",
@@ -1651,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20553963",
       "published_at": "2026-12-18T16:45:54+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0GFMSXXS9",
@@ -1915,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20523780",
       "published_at": "2026-12-18T15:00:50+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0C737Y5VR",
@@ -2091,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551902",
       "published_at": "2026-12-18T13:15:47+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0GVGTGBX4",
@@ -2113,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551275",
       "published_at": "2026-12-18T13:00:50+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B082TND9DT",
@@ -2135,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548416",
       "published_at": "2026-12-18T13:00:50+00:00",
-      "revalidated_at": "2026-12-19T01:00:35+00:00"
+      "revalidated_at": "2026-12-19T03:00:39+00:00"
     },
     {
       "asin": "B0G2T8R2BR",
