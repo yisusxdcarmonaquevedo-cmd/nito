@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T04:15:31+00:00",
+  "generated_at": "2026-12-21T04:30:31+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
     {
       "asin": "B0G4RK6QZX",
@@ -124,11 +124,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 90.2,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/1/3/5/8/6/2/3/450x450/23015448.thumb",
+      "image": "https://m.media-amazon.com/images/I/617M5noo4vL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B000N758A2/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20565456",
@@ -146,11 +146,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 71.5,
-      "rating": null,
+      "rating": 4.7,
       "condition": "code",
       "code": "ZTGSZW1205",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/22972713.thumb",
+      "image": "https://m.media-amazon.com/images/I/71YMwypLtjL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FLK2J5FW/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20548206",
@@ -190,11 +190,11 @@
       "price_old": 29.99,
       "currency": "USD",
       "discount_pct": 58.0,
-      "rating": null,
+      "rating": 4.7,
       "condition": null,
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23013132.thumb",
+      "image": "https://m.media-amazon.com/images/I/81DcZRqBZQL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B08TPLKMYT/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20564412",
@@ -300,11 +300,11 @@
       "price_old": 329.99,
       "currency": "USD",
       "discount_pct": 60.6,
-      "rating": null,
+      "rating": 4.5,
       "condition": null,
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/22931691.thumb",
+      "image": "https://m.media-amazon.com/images/I/71MrP8iF9-L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FKT8B1JP/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20532660",
@@ -507,7 +507,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20542341",
       "published_at": "2026-12-21T02:30:43+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FSK18ZTQ",
@@ -708,28 +708,6 @@
       "revalidated_at": "2026-12-21T02:45:38+00:00"
     },
     {
-      "asin": "B0GQXW94WN",
-      "title": "2-Pack 10' Tagzilo 25W Qi2 Magnetic Wireless Charging Pads for iPhone & AirPods (White)",
-      "title_es": "Pack de 2 bases de carga inalámbrica magnética Qi2 de 25W de 3 metros Tagzilo para iPhone y AirPods (Blanco)",
-      "headline": null,
-      "post": "Este pack incluye dos bases de carga inalámbrica magnética compatibles con la tecnología Qi2 para mantener tus dispositivos siempre listos. Es una solución cómoda y ordenada para la mesita de noche o el escritorio, ideal para usuarios de iPhone y AirPods 📱.",
-      "post_en": "This pack includes two magnetic wireless charging pads featuring Qi2 technology to keep your devices powered up. It is a convenient and tidy solution for your nightstand or desk, ideal for iPhone and AirPods users 📱.",
-      "price_new": 11.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 65.7,
-      "rating": 4.2,
-      "condition": "code",
-      "code": "F2GX4C67",
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61273VdemkL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GQXW94WN/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20564907",
-      "published_at": "2026-12-21T00:15:40+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
-    },
-    {
       "asin": "B0DSBRH5HC",
       "title": "203' KNONEW 600LED Dimmable Plug-in Fairy Lights",
       "title_es": "Guirnalda de luces LED regulables KNONEW de 60 metros y 600 LEDs",
@@ -749,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555970",
       "published_at": "2026-12-21T00:15:40+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0CN8QLS4K",
@@ -771,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20560737",
       "published_at": "2026-12-21T00:15:40+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FMY1YJPR",
@@ -793,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20550171",
       "published_at": "2026-12-21T00:00:58+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0CPN9X2KL",
@@ -815,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556963",
       "published_at": "2026-12-21T00:00:58+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0G2CM426G",
@@ -837,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20563896",
       "published_at": "2026-12-21T00:00:58+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FY4FVCY8",
@@ -859,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564964",
       "published_at": "2026-12-21T00:00:58+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FSL326PL",
@@ -881,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20542785",
       "published_at": "2026-12-21T00:00:58+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FHH6KBGX",
@@ -903,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20479005",
       "published_at": "2026-12-21T00:00:58+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0GK8DCY1W",
@@ -947,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564490",
       "published_at": "2026-12-20T22:00:39+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B088KRPCQJ",
@@ -969,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20562921",
       "published_at": "2026-12-20T22:00:39+00:00",
-      "revalidated_at": "2026-12-21T02:15:44+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FXG2BDTJ",
@@ -1167,7 +1145,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20545461",
       "published_at": "2026-12-20T20:02:22+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0FJLLD577",
@@ -1189,7 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536932",
       "published_at": "2026-12-20T20:02:22+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0CNKXHGZT",
@@ -1211,7 +1189,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20554713",
       "published_at": "2026-12-20T20:02:22+00:00",
-      "revalidated_at": "2026-12-21T02:30:43+00:00"
+      "revalidated_at": "2026-12-21T04:30:31+00:00"
     },
     {
       "asin": "B0DGZFJ74R",
