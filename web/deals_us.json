@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T01:19:36+00:00",
+  "generated_at": "2026-12-21T01:45:55+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
     {
       "asin": "B0749YVKYV",
@@ -463,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20553879",
       "published_at": "2026-12-20T21:30:40+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0H2HZ1B4L",
@@ -485,7 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20539443",
       "published_at": "2026-12-20T21:30:40+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0H7Z164PJ",
@@ -872,11 +872,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 96.6,
-      "rating": null,
+      "rating": 4.6,
       "condition": "coupon",
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/3/0/4/6/9/4/2/0/450x450/23012064.thumb",
+      "image": "https://m.media-amazon.com/images/I/81yTbZJ72nL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B09FXVQ8WN/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20563950",
@@ -1057,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20545422",
       "published_at": "2026-12-20T17:15:55+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0D5GQZQBG",
@@ -1079,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549241",
       "published_at": "2026-12-20T17:15:55+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B08B64YW3D",
@@ -1092,11 +1092,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 54.3,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": "R7DAOMUL",
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/5/8/2/5/6/8/8/450x450/22968633.thumb",
+      "image": "https://m.media-amazon.com/images/I/711XNTCPiIL._AC_SL1200_.jpg",
       "url": "https://amazon.com/dp/B08B64YW3D/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20546631",
@@ -1365,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551776",
       "published_at": "2026-12-20T15:15:49+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B071DKBZ31",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20538567",
       "published_at": "2026-12-20T15:15:49+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0045VJQC8",
@@ -1563,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20554140",
       "published_at": "2026-12-20T13:30:45+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0FK4DQQHK",
@@ -1585,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20529741",
       "published_at": "2026-12-20T13:30:45+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0F9J8NLZX",
@@ -1676,28 +1676,6 @@
       "revalidated_at": "2026-12-21T01:15:52+00:00"
     },
     {
-      "asin": "B0FQY8RGQ6",
-      "title": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2)",
-      "title_es": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2)",
-      "headline": null,
-      "post": "Una nueva entrega de acción táctica ambientada en el universo de Zelda para la consola de Nintendo. Es ideal para los fanáticos de la saga que buscan combates masivos y una historia expandida ⚔️.",
-      "post_en": "A new tactical action game set in the Zelda universe for Nintendo's console. It is ideal for fans of the franchise looking for massive battles and an expanded story ⚔️.",
-      "price_new": 34.99,
-      "price_old": 57.0,
-      "currency": "USD",
-      "discount_pct": 38.6,
-      "rating": null,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/3/6/0/4/2/3/2/7/450x450/23009997.thumb",
-      "url": "https://amazon.com/dp/B0FQY8RGQ6/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20562960",
-      "published_at": "2026-12-20T13:00:56+00:00",
-      "revalidated_at": "2026-12-20T23:15:45+00:00"
-    },
-    {
       "asin": "B0HV7S2KQD",
       "title": "BRADEM Unisex Sensory Fidget Hoodie w/ Built-In Cuff Stress Ball & Silicone Drawstrings (Purple, Select Sizes)",
       "title_es": "Sudadera Sensorial Fidget BRADEM (Morado)",
@@ -1783,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20560746",
       "published_at": "2026-12-20T11:30:41+00:00",
-      "revalidated_at": "2026-12-20T23:32:03+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B00486GE48",
@@ -1805,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20562486",
       "published_at": "2026-12-20T11:00:50+00:00",
-      "revalidated_at": "2026-12-20T23:15:45+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0F9J53SVM",
@@ -1827,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20562357",
       "published_at": "2026-12-20T11:00:50+00:00",
-      "revalidated_at": "2026-12-20T23:15:45+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0GTLJJ3Z5",
@@ -1849,7 +1827,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20532282",
       "published_at": "2026-12-20T11:00:50+00:00",
-      "revalidated_at": "2026-12-20T23:15:45+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0FQBD92RX",
@@ -2597,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20560560",
       "published_at": "2026-12-20T00:45:36+00:00",
-      "revalidated_at": "2026-12-20T23:15:45+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0H43ZMDPR",
@@ -2619,7 +2597,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20547981",
       "published_at": "2026-12-20T00:45:36+00:00",
-      "revalidated_at": "2026-12-20T23:15:45+00:00"
+      "revalidated_at": "2026-12-21T01:45:55+00:00"
     },
     {
       "asin": "B0DP9LL3Z6",
