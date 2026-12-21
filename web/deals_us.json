@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-21T17:09:19+00:00",
+  "generated_at": "2026-12-21T17:15:49+00:00",
   "market": "us",
   "count": 119,
   "deals": [
+    {
+      "asin": "B0G7VB52L5",
+      "title": "Fanttik F2 Master Eng Cordless Engraving Pen w/ 20-Piece Bit Set",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 39.05,
+      "price_old": 75.99,
+      "currency": "USD",
+      "discount_pct": 48.6,
+      "rating": 4.2,
+      "condition": "coupon",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/71Q3SpzFxGL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0G7VB52L5/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20566983",
+      "published_at": "2026-12-21T17:15:49+00:00",
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
+    },
     {
       "asin": "B0FC2C2FGK",
       "title": "WORKPRO 500 LBS 2-Tier Utility Service Cart, Rolling Tool Cart with 360° Swivel Locking Casters, 39\"x17\"x33\" PP Plastic Work Station for Garage & Home",
@@ -102,11 +124,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 57.2,
-      "rating": null,
+      "rating": 4.2,
       "condition": "coupon",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/7/2/2/9/6/4/450x450/23020650.thumb",
+      "image": "https://m.media-amazon.com/images/I/81mw776eRRL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HJ7Y23ZC/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20567598",
@@ -199,29 +221,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551017",
       "published_at": "2026-12-21T15:30:44+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
-    },
-    {
-      "asin": "B0CW5ZJR99",
-      "title": "45W USB C Super Fast Charger & 10ft Type C Cable w/ Promo Code",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 8.99,
-      "price_old": 17.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": null,
-      "condition": "code",
-      "code": "9RSI3QGC",
-      "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/3/4/4/9/450x450/23020200.thumb",
-      "url": "https://amazon.com/dp/B0CW5ZJR99/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20567508",
-      "published_at": "2026-12-21T15:30:44+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0F2MM5XFB",
@@ -573,7 +573,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20536578",
       "published_at": "2026-12-21T09:30:34+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0DJPZ9CM9",
@@ -661,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20566011",
       "published_at": "2026-12-21T07:30:47+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0GL4FQHCN",
@@ -815,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20528001",
       "published_at": "2026-12-21T05:45:58+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0DQWTGC5X",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564493",
       "published_at": "2026-12-21T05:45:58+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0FCFZ7L4T",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20550081",
       "published_at": "2026-12-21T05:45:58+00:00",
-      "revalidated_at": "2026-12-21T15:30:44+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0GJ5KRB59",
@@ -1167,7 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564892",
       "published_at": "2026-12-21T03:30:47+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B08TPLKMYT",
@@ -1189,7 +1189,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564412",
       "published_at": "2026-12-21T03:30:47+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0H2K3HQFS",
@@ -1299,7 +1299,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20561478",
       "published_at": "2026-12-21T03:15:52+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0H68WFN8H",
@@ -1321,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555034",
       "published_at": "2026-12-21T03:15:52+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0FDB23CRD",
@@ -2465,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20563326",
       "published_at": "2026-12-20T17:45:53+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B00VODRK64",
@@ -2597,7 +2597,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20563548",
       "published_at": "2026-12-20T16:30:38+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     },
     {
       "asin": "B0GZP6WFFF",
@@ -2619,7 +2619,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20534307",
       "published_at": "2026-12-20T16:17:03+00:00",
-      "revalidated_at": "2026-12-21T15:15:45+00:00"
+      "revalidated_at": "2026-12-21T17:15:49+00:00"
     }
   ]
 }
