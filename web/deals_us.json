@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T19:00:47+00:00",
+  "generated_at": "2026-12-23T19:16:01+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
     {
       "asin": "B0HCMXDRL9",
@@ -14,11 +14,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 68.9,
-      "rating": null,
+      "rating": 4.1,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/5/6/4/5/1/8/7/450x450/22965576.thumb",
+      "image": "https://m.media-amazon.com/images/I/510zPK8xOBL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HCMXDRL9/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20545260",
@@ -58,11 +58,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 97.5,
-      "rating": null,
+      "rating": 4.8,
       "condition": "coupon",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/5/5/9/8/9/2/7/450x450/23048391.thumb",
+      "image": "https://m.media-amazon.com/images/I/912aYYXJbML._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0012OV5WA/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20578206",
@@ -80,11 +80,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 89.3,
-      "rating": null,
+      "rating": 4.3,
       "condition": "code",
       "code": "OWL2DAFN",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/23039226.thumb",
+      "image": "https://m.media-amazon.com/images/I/81oepW202hL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H5JLNB67/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20574552",
@@ -102,11 +102,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 65.7,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "DMA723TD",
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/23050476.thumb",
+      "image": "https://m.media-amazon.com/images/I/71BNkD+FzgL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FH4R5WM5/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20579067",
@@ -331,7 +331,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20577789",
       "published_at": "2026-12-23T15:30:33+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0G2SSGJ1Z",
@@ -947,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549646",
       "published_at": "2026-12-23T09:45:34+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0093CMYRS",
@@ -1189,7 +1189,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20563746",
       "published_at": "2026-12-23T05:30:33+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0F7HTMFP3",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20575461",
       "published_at": "2026-12-23T03:46:14+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0G4R3K9CC",
@@ -1365,7 +1365,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555088",
       "published_at": "2026-12-23T03:46:14+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0F48MH6WK",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20559756",
       "published_at": "2026-12-23T02:00:43+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0FCFCTSY3",
@@ -1695,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548341",
       "published_at": "2026-12-23T02:00:43+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0F9PN3BZN",
@@ -1717,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20570094",
       "published_at": "2026-12-23T02:00:43+00:00",
-      "revalidated_at": "2026-12-23T17:31:03+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B09LHZNHNF",
@@ -1739,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20563575",
       "published_at": "2026-12-23T01:30:44+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0CLQMNPPF",
@@ -1761,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20575701",
       "published_at": "2026-12-23T01:30:44+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0GP8QD16K",
@@ -1981,7 +1981,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564475",
       "published_at": "2026-12-22T23:45:28+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0FD8NP2DC",
@@ -2003,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20553027",
       "published_at": "2026-12-22T23:30:32+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B019MDJTOI",
@@ -2531,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549934",
       "published_at": "2026-12-22T17:01:00+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B09L48H2QF",
@@ -2553,29 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20570193",
       "published_at": "2026-12-22T17:01:00+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
-    },
-    {
-      "asin": "B0FR6937TP",
-      "title": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2, Game-Key Card)",
-      "title_es": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2, tarjeta de clave de juego)",
-      "headline": null,
-      "post": "Vive la aclamada aventura de rol en esta edición para consola, adaptada para ofrecer una experiencia visual y jugable envolvente. Es un título imprescindible para los seguidores de la saga y los amantes de los RPG de acción 🎮.",
-      "post_en": "Experience the acclaimed role-playing adventure in this console edition, tailored to offer an immersive visual and gameplay experience. It is a must-have title for fans of the saga and action RPG lovers 🎮.",
-      "price_new": 20.0,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 42.9,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71NFLuRBUZL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FR6937TP/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20572887",
-      "published_at": "2026-12-22T17:01:00+00:00",
-      "revalidated_at": "2026-12-23T17:15:54+00:00"
+      "revalidated_at": "2026-12-23T19:16:01+00:00"
     },
     {
       "asin": "B0GXLHV15Q",
