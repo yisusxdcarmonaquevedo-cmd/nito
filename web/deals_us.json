@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-24T18:15:40+00:00",
+  "generated_at": "2026-12-24T18:31:01+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0BCKLVFYK",
+      "title": "Men's Fleece Lined Joggers w/ Zipper Pockets Winter Running Pants w/ Promo Code",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 12.99,
+      "price_old": 32.99,
+      "currency": "USD",
+      "discount_pct": 60.6,
+      "rating": 4.4,
+      "condition": "code",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/712PvHLKPwL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0BCKLVFYK/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20579859",
+      "published_at": "2026-12-24T18:31:01+00:00",
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
+    },
     {
       "asin": "B0812K25J6",
       "title": "3.5-Inch ARM & HAMMER Dog Dental Gorilla Chew Toy (Gorilla)",
@@ -14,11 +36,11 @@
       "price_old": 8.29,
       "currency": "USD",
       "discount_pct": 55.2,
-      "rating": null,
+      "rating": 4.2,
       "condition": "coupon",
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23000205.thumb",
+      "image": "https://m.media-amazon.com/images/I/71T9BuvLr4S._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0812K25J6/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20558553",
@@ -36,11 +58,11 @@
       "price_old": 57.0,
       "currency": "USD",
       "discount_pct": 47.4,
-      "rating": null,
+      "rating": 4.6,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/2/8/0/9/4/450x450/23062467.thumb",
+      "image": "https://m.media-amazon.com/images/I/81h-bD4EtcL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H4RN2RKN/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20583231",
@@ -80,11 +102,11 @@
       "price_old": 115.0,
       "currency": "USD",
       "discount_pct": 30.0,
-      "rating": null,
+      "rating": 4.6,
       "condition": null,
       "code": null,
       "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/3/5/9/0/8/1/7/9/450x450/23003967.thumb",
+      "image": "https://m.media-amazon.com/images/I/71but4-6fsL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0F9JKG7SS/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20560344",
@@ -331,29 +353,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20562228",
       "published_at": "2026-12-24T16:45:58+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
-    },
-    {
-      "asin": "B00JUM3STY",
-      "title": "Hanes Men's EcoSmart Fleece Pullover Hoodie (Deep Forest, Gold)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 6.71,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 80.8,
-      "rating": null,
-      "condition": "prime",
-      "code": null,
-      "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/2/5/5/9/8/9/2/7/450x450/23061519.thumb",
-      "url": "https://amazon.com/dp/B00JUM3STY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20582886",
-      "published_at": "2026-12-24T16:45:58+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0FLDC7CYF",
@@ -375,7 +375,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580819",
       "published_at": "2026-12-24T16:45:58+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0FGCMKF6Q",
@@ -397,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20583753",
       "published_at": "2026-12-24T16:45:58+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B01GVJK3XW",
@@ -617,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20583210",
       "published_at": "2026-12-24T14:45:32+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0H9BYVTHZ",
@@ -749,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556201",
       "published_at": "2026-12-24T12:45:43+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0052EDJ3O",
@@ -947,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20578605",
       "published_at": "2026-12-24T07:01:24+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0H5VT31X8",
@@ -1255,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20579475",
       "published_at": "2026-12-24T04:45:39+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0HGQJS61W",
@@ -1277,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20548242",
       "published_at": "2026-12-24T04:45:39+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0H1T54LC6",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580438",
       "published_at": "2026-12-23T23:01:10+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B00I8GMKXI",
@@ -2091,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20573739",
       "published_at": "2026-12-23T21:00:43+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0DHX7QNXD",
@@ -2179,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20545260",
       "published_at": "2026-12-23T18:45:50+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0HNKDG5GS",
@@ -2201,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20579385",
       "published_at": "2026-12-23T18:45:50+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0012OV5WA",
@@ -2509,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20573622",
       "published_at": "2026-12-23T14:45:48+00:00",
-      "revalidated_at": "2026-12-24T16:31:02+00:00"
+      "revalidated_at": "2026-12-24T18:31:01+00:00"
     },
     {
       "asin": "B0DYJL635D",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B0DHLHBGSF/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20578032",
-      "published_at": "2026-12-23T13:45:46+00:00",
-      "revalidated_at": "2026-12-24T17:00:47+00:00"
-    },
-    {
-      "asin": "B00IJ0ALYS",
-      "title": "DeWALT 20V MAX Cordless Drill + Impact Driver Combo Kit w/ 2x 1.3Ah Batteries",
-      "title_es": "Kit combo de taladro inalámbrico y atornillador de impacto DeWALT 20V MAX",
-      "headline": null,
-      "post": "Este kit combinado de DeWALT incluye un taladro inalámbrico y un atornillador de impacto de 20V junto con dos baterías compactas. Es un conjunto potente y versátil para todo tipo de proyectos de bricolaje y carpintería 🛠️.",
-      "post_en": "This DeWALT combo kit includes a 20V cordless drill and an impact driver along with two compact batteries. It is a powerful and versatile set for all kinds of DIY and woodworking projects 🛠️.",
-      "price_new": 115.95,
-      "price_old": 239.0,
-      "currency": "USD",
-      "discount_pct": 51.5,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81XPDrUh9sL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B00IJ0ALYS/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20566872",
       "published_at": "2026-12-23T13:45:46+00:00",
       "revalidated_at": "2026-12-24T17:00:47+00:00"
     }
