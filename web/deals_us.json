@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-24T16:48:12+00:00",
+  "generated_at": "2026-12-24T17:00:47+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B09HHH2Z9Y",
+      "title": "7.5-Oz Amazon Essentials Unscented Petroleum Jelly Skin Protectant",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 1.77,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 94.9,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Salud, Belleza y Cuidado Personal",
+      "image": "https://slickdeals.net/attachment/5/7/4/5/9/6/3/450x450/23042928.thumb",
+      "url": "https://amazon.com/dp/B09HHH2Z9Y/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20575899",
+      "published_at": "2026-12-24T17:00:47+00:00",
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
+    },
+    {
+      "asin": "B0DD4C7JYQ",
+      "title": "OtterBox Symmetry Cactus Leather Apple Watch Band for 40/41/42mm (Plum Lux)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 7.73,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 77.9,
+      "rating": 4.2,
+      "condition": "prime",
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://m.media-amazon.com/images/I/71nIWe-i5PL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DD4C7JYQ/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20570679",
+      "published_at": "2026-12-24T17:00:47+00:00",
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
+    },
+    {
+      "asin": "B0DJS3PJVX",
+      "title": "1kg SUNLU PETG Filament (Black) + 800g SUNLU Engineering PP Filament",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.29,
+      "price_old": 60.0,
+      "currency": "USD",
+      "discount_pct": 77.8,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Moda y Accesorios",
+      "image": "https://slickdeals.net/attachment/3/9/9/5/4/3/450x450/23062959.thumb",
+      "url": "https://amazon.com/dp/B0DJS3PJVX/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20583363",
+      "published_at": "2026-12-24T17:00:47+00:00",
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
+    },
+    {
+      "asin": "B0D4ZMTSMW",
+      "title": "Dickies Men's Original 874 Work Pants (Various Sizes)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.97,
+      "price_old": 29.99,
+      "currency": "USD",
+      "discount_pct": 50.1,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23058363.thumb",
+      "url": "https://amazon.com/dp/B0D4ZMTSMW/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20581899",
+      "published_at": "2026-12-24T17:00:47+00:00",
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
+    },
+    {
+      "asin": "B0FR6937TP",
+      "title": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2, Game-Key Card)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 20.0,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 42.9,
+      "rating": 4.5,
+      "condition": "prime",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/71NFLuRBUZL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0FR6937TP/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20583267",
+      "published_at": "2026-12-24T17:00:47+00:00",
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
+    },
     {
       "asin": "B01IMDR5Y0",
       "title": "19.5-Oz OGX Radiant Glow + Argan Oil of Morocco Extra Hydrating Body Wash",
@@ -309,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20582952",
       "published_at": "2026-12-24T15:15:41+00:00",
-      "revalidated_at": "2026-12-24T15:15:41+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0H78C37LG",
@@ -375,7 +485,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20581272",
       "published_at": "2026-12-24T13:15:42+00:00",
-      "revalidated_at": "2026-12-24T15:15:41+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0H9YZPYR3",
@@ -397,7 +507,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20552289",
       "published_at": "2026-12-24T13:15:42+00:00",
-      "revalidated_at": "2026-12-24T15:15:41+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B00NR1YQKO",
@@ -419,7 +529,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20557530",
       "published_at": "2026-12-24T13:15:42+00:00",
-      "revalidated_at": "2026-12-24T15:15:41+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0HHQRHC1C",
@@ -551,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555670",
       "published_at": "2026-12-24T11:15:49+00:00",
-      "revalidated_at": "2026-12-24T15:15:41+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0FHF41S5G",
@@ -2157,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551929",
       "published_at": "2026-12-23T15:45:55+00:00",
-      "revalidated_at": "2026-12-24T15:00:40+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0G2SSGJ1Z",
@@ -2333,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20578032",
       "published_at": "2026-12-23T13:45:46+00:00",
-      "revalidated_at": "2026-12-24T15:00:40+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B00IJ0ALYS",
@@ -2355,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20566872",
       "published_at": "2026-12-23T13:45:46+00:00",
-      "revalidated_at": "2026-12-24T15:00:40+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0GYCR5KG4",
@@ -2421,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20574426",
       "published_at": "2026-12-23T12:30:47+00:00",
-      "revalidated_at": "2026-12-24T15:00:40+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B079KVRS9W",
@@ -2443,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549601",
       "published_at": "2026-12-23T12:30:47+00:00",
-      "revalidated_at": "2026-12-24T15:00:40+00:00"
+      "revalidated_at": "2026-12-24T17:00:47+00:00"
     },
     {
       "asin": "B0BMQ6411C",
@@ -2532,116 +2642,6 @@
       "deal_key": "sd:20577150",
       "published_at": "2026-12-23T12:00:52+00:00",
       "revalidated_at": "2026-12-24T15:30:45+00:00"
-    },
-    {
-      "asin": "B0HC5Z5111",
-      "title": "Solar Light Motion Sensor Outdoor, 3000LM 3 Head Security Lights w/ Promo Code",
-      "title_es": "Luz solar de seguridad para exteriores con sensor de movimiento, 3000LM y 3 cabezales",
-      "headline": null,
-      "post": "Este foco solar exterior cuenta con tres cabezales ajustables y un potente sensor de movimiento para iluminar zonas oscuras. Es una solución práctica y eficiente para reforzar la seguridad alrededor de la casa 💡.",
-      "post_en": "This outdoor solar light features three adjustable heads and a powerful motion sensor to illuminate dark areas. It is a practical and efficient solution to enhance security around the house 💡.",
-      "price_new": 19.99,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": null,
-      "condition": "code",
-      "code": "F6LKZ3G7",
-      "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/3/4/4/9/450x450/23035932.thumb",
-      "url": "https://amazon.com/dp/B0HC5Z5111/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20573550",
-      "published_at": "2026-12-23T11:45:44+00:00",
-      "revalidated_at": "2026-12-24T15:46:40+00:00"
-    },
-    {
-      "asin": "B0BTMZSQZ8",
-      "title": "Greenworks - 15\" Pressure Washer Surface Cleaner Attachment",
-      "title_es": "Accesorio limpiador de superficies para hidrolimpiadora Greenworks de 15\"",
-      "headline": null,
-      "post": "Este accesorio de 15 pulgadas está diseñado para limpiar suelos exteriores y terrazas de manera uniforme y rápida con tu hidrolimpiadora. Ayuda a reducir las salpicaduras y optimiza el tiempo de limpieza en patios o entradas 🚿.",
-      "post_en": "This 15-inch attachment is designed to clean outdoor floors and patios evenly and quickly with your pressure washer. It helps reduce splashing and optimizes cleaning time on yards or driveways 🚿.",
-      "price_new": 40.0,
-      "price_old": 80.0,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": null,
-      "condition": null,
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://slickdeals.net/attachment/2/9/0/9/7/3/8/5/450x450/22977255.thumb",
-      "url": "https://amazon.com/dp/B0BTMZSQZ8/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20549733",
-      "published_at": "2026-12-23T11:45:44+00:00",
-      "revalidated_at": "2026-12-24T16:01:02+00:00"
-    },
-    {
-      "asin": "B0GR5WKW9F",
-      "title": "Tecknet Ergonomic Wireless Vertical Mouse w/ Bluetooth 5.0 & 2.4G, 4800 DPI (Black, White or Light Purple)",
-      "title_es": "Ratón vertical inalámbrico ergonómico Tecknet con Bluetooth 5.0 y 2.4G",
-      "headline": null,
-      "post": "Este ratón inalámbrico cuenta con un diseño vertical ergonómico, conectividad dual y hasta 4800 DPI para mayor comodidad. Es una gran alternativa para reducir la fatiga en la muñeca durante largas jornadas frente al ordenador 🖱️.",
-      "post_en": "This wireless mouse features an ergonomic vertical design, dual connectivity, and up to 4800 DPI for enhanced comfort. It is a great alternative to reduce wrist fatigue during long hours at the computer 🖱️.",
-      "price_new": 12.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 62.9,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61o3Syd20YL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GR5WKW9F/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20576037",
-      "published_at": "2026-12-23T10:45:36+00:00",
-      "revalidated_at": "2026-12-24T15:00:40+00:00"
-    },
-    {
-      "asin": "B0F8RCDNH5",
-      "title": "Sonic Racing: CrossWorlds Amazon Exclusive Edition (Xbox Series X or PS5)",
-      "title_es": "Sonic Racing: CrossWorlds - Edición Exclusiva de Amazon para Xbox Series X o PS5",
-      "headline": null,
-      "post": "Esta edición exclusiva para consolas ofrece carreras vertiginosas con tus personajes favoritos del universo Sonic. Es un juego divertido y dinámico, ideal tanto para jugar en solitario como en compañía 🎮.",
-      "post_en": "This exclusive console edition offers fast-paced racing action with your favorite characters from the Sonic universe. It is a fun and dynamic game, ideal for both solo play and multiplayer sessions 🎮.",
-      "price_new": 19.99,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.7,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/81H-neHj0KL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F8RCDNH5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20563068",
-      "published_at": "2026-12-23T10:30:39+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
-    },
-    {
-      "asin": "B0DTZT8VNB",
-      "title": "CRAFTSMAN High-Visibility Folding Utility Knife at Amazon",
-      "title_es": "Cuchillo plegable de alta visibilidad CRAFTSMAN",
-      "headline": null,
-      "post": "Este cuchillo plegable utilitario de CRAFTSMAN cuenta con un diseño de alta visibilidad para localizarlo fácilmente en cualquier caja de herramientas. Es una herramienta práctica y segura, ideal para entusiastas del bricolaje y tareas cotidianas 🛠️.",
-      "post_en": "This CRAFTSMAN folding utility knife features a high-visibility design so you can easily spot it in any toolbox. It is a practical and safe tool, ideal for DIY enthusiasts and everyday tasks 🛠️.",
-      "price_new": 7.98,
-      "price_old": 13.48,
-      "currency": "USD",
-      "discount_pct": 40.8,
-      "rating": 4.6,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/51GyG-ykX9L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DTZT8VNB/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20549460",
-      "published_at": "2026-12-23T10:30:39+00:00",
-      "revalidated_at": "2026-12-24T16:45:58+00:00"
     }
   ]
 }
