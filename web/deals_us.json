@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-24T12:45:43+00:00",
+  "generated_at": "2026-12-24T13:00:44+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0HHQRHC1C",
+      "title": "Hell is Us (Nintendo Switch 2) -",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 30.0,
+      "price_old": 59.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/9/4/6/5/6/8/450x450/23058579.thumb",
+      "url": "https://amazon.com/dp/B0HHQRHC1C/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20581977",
+      "published_at": "2026-12-24T13:00:44+00:00",
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
+    },
     {
       "asin": "B0HDT1ZQGP",
       "title": "Quenteen Women's Lightweight Relaxed Fit Zip Up Hooded Sweatshirt",
@@ -14,11 +36,11 @@
       "price_old": 27.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.1,
       "condition": "code",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/6/7/9/8/5/450x450/22994877.thumb",
+      "image": "https://m.media-amazon.com/images/I/815QBVuOcbL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HDT1ZQGP/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20556201",
@@ -36,11 +58,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 87.2,
-      "rating": null,
+      "rating": 4.7,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/1/5/5/7/3/6/2/450x450/23061693.thumb",
+      "image": "https://m.media-amazon.com/images/I/71EDNv+FNvL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0052EDJ3O/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20582961",
@@ -58,11 +80,11 @@
       "price_old": 69.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 1.6,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/9/4/6/5/6/8/450x450/23058420.thumb",
+      "image": "https://m.media-amazon.com/images/I/71TTR1hin6L._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H6NSVFQ6/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20581941",
@@ -136,28 +158,6 @@
       "revalidated_at": "2026-12-24T11:15:49+00:00"
     },
     {
-      "asin": "B0H83RC29X",
-      "title": "Belle Poque Womens Cable Knit Sweaters Long Sleeve Polo Tops",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 7.5,
-      "price_old": 32.99,
-      "currency": "USD",
-      "discount_pct": 77.3,
-      "rating": null,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23057553.thumb",
-      "url": "https://amazon.com/dp/B0H83RC29X/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20581611",
-      "published_at": "2026-12-24T11:00:42+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
-    },
-    {
       "asin": "B0H8SHCSBB",
       "title": "AMOAMI Chenille Indoor Door Mat (4 colors): 17\"x30\"",
       "title_es": null,
@@ -221,7 +221,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580633",
       "published_at": "2026-12-24T07:15:35+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0G52MJ3C2",
@@ -507,7 +507,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580777",
       "published_at": "2026-12-24T05:15:39+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0076R6L58",
@@ -683,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20579058",
       "published_at": "2026-12-24T03:15:36+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0HJR2ZNS8",
@@ -859,7 +859,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549103",
       "published_at": "2026-12-24T01:30:40+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0DHGGRYZ9",
@@ -881,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20561016",
       "published_at": "2026-12-24T01:30:40+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0GX5PF6R8",
@@ -903,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20556249",
       "published_at": "2026-12-24T01:30:40+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0CY3VP6GW",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20564226",
       "published_at": "2026-12-23T17:38:38+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0F1N1R9ZZ",
@@ -1739,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20551929",
       "published_at": "2026-12-23T15:45:55+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0G2SSGJ1Z",
@@ -1937,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20578032",
       "published_at": "2026-12-23T13:45:46+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B00IJ0ALYS",
@@ -1959,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20566872",
       "published_at": "2026-12-23T13:45:46+00:00",
-      "revalidated_at": "2026-12-24T11:00:42+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0GYCR5KG4",
@@ -2047,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549601",
       "published_at": "2026-12-23T12:30:47+00:00",
-      "revalidated_at": "2026-12-24T10:45:44+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0BMQ6411C",
@@ -2201,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20576037",
       "published_at": "2026-12-23T10:45:36+00:00",
-      "revalidated_at": "2026-12-24T10:45:44+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0F8RCDNH5",
@@ -2333,7 +2333,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549646",
       "published_at": "2026-12-23T09:45:34+00:00",
-      "revalidated_at": "2026-12-24T10:45:44+00:00"
+      "revalidated_at": "2026-12-24T13:00:44+00:00"
     },
     {
       "asin": "B0093CMYRS",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20576832",
       "published_at": "2026-12-23T05:00:53+00:00",
       "revalidated_at": "2026-12-24T11:15:49+00:00"
-    },
-    {
-      "asin": "B088N4CB19",
-      "title": "3-Pack 5.5-Oz Neutrogena Oil-Free Eye Makeup Remover",
-      "title_es": "Neutrogena Desmaquillante de Ojos sin Aceite 5.5 oz (Paquete de 3)",
-      "headline": null,
-      "post": "Este pack de tres desmaquillantes elimina suavemente el maquillaje resistente al agua sin dejar residuos grasos. Es ideal para pieles sensibles y usuarios que usan lentes de contacto 👁️.",
-      "post_en": "This three-pack of makeup removers gently lifts away waterproof makeup without leaving an oily residue. It is ideal for sensitive skin and contact lens wearers 👁️.",
-      "price_new": 9.61,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 72.5,
-      "rating": 4.7,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/81oivjiqZXL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B088N4CB19/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20571432",
-      "published_at": "2026-12-23T04:45:38+00:00",
-      "revalidated_at": "2026-12-24T11:30:47+00:00"
     }
   ]
 }
