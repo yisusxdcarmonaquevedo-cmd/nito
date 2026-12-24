@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-24T07:30:34+00:00",
+  "generated_at": "2026-12-24T07:45:40+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0FGYDGJ3H",
+      "title": "Bose QuietComfort Wireless Bluetooth Over-Ear ANC Headphones (Moonlight Grey)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 124.9,
+      "price_old": 359.0,
+      "currency": "USD",
+      "discount_pct": 65.2,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/4/0/4/0/3/4/4/450x450/23059392.thumb",
+      "url": "https://amazon.com/dp/B0FGYDGJ3H/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20582325",
+      "published_at": "2026-12-24T07:45:40+00:00",
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
+    },
     {
       "asin": "B08LMLT6B1",
       "title": "65-Qt Coleman Classic Series Wheeled Hard Cooler (Rock Grey)",
@@ -102,11 +124,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 68.6,
-      "rating": null,
+      "rating": 4.8,
       "condition": "code",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/3/2/3/5/9/2/4/450x450/22995855.thumb",
+      "image": "https://m.media-amazon.com/images/I/71M6V5+myNL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HMQX9SCV/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20556573",
@@ -224,28 +246,6 @@
       "revalidated_at": "2026-12-24T06:00:49+00:00"
     },
     {
-      "asin": "B0FN6HPVRH",
-      "title": "[Prime] 007 First Light - Legacy Edition (PlayStation 5)",
-      "title_es": "007 First Light - Legacy Edition (PlayStation 5)",
-      "headline": null,
-      "post": "Una edición especial para los aficionados a la acción y las aventuras de espías en consola. Incluye contenido exclusivo para sumergirte de lleno en el universo del agente secreto 🎮.",
-      "post_en": "A special edition for fans of action and spy adventures on console. It includes exclusive content to fully immerse yourself in the secret agent universe 🎮.",
-      "price_new": 99.99,
-      "price_old": 299.99,
-      "currency": "USD",
-      "discount_pct": 66.7,
-      "rating": 4.2,
-      "condition": null,
-      "code": null,
-      "category": "Entretenimiento",
-      "image": "https://m.media-amazon.com/images/I/71AkNQy7LwL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FN6HPVRH/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20581662",
-      "published_at": "2026-12-24T05:45:35+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
-    },
-    {
       "asin": "B0CZ6WCHGF",
       "title": "NIIMBOT D110 Mini Bluetooth Thermal Label Maker Machine w/ Tape (White) -",
       "title_es": "Mini rotuladora térmica Bluetooth NIIMBOT D110 con cinta (Blanco)",
@@ -265,7 +265,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20570517",
       "published_at": "2026-12-24T05:45:35+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0FGJCDL9C",
@@ -881,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20555277",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0BJZ9L5VL",
@@ -903,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580579",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0CPQ5Q4VV",
@@ -925,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580084",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0H8SJ1PHT",
@@ -947,7 +947,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20575827",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B072MR4NRD",
@@ -969,7 +969,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20578221",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0CJZF9XZZ",
@@ -991,7 +991,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20558163",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0HFP2Y1BH",
@@ -1013,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20568411",
       "published_at": "2026-12-24T00:00:50+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B095W26MM8",
@@ -1123,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20573757",
       "published_at": "2026-12-23T22:00:48+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0FP8T2BFH",
@@ -1453,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20578809",
       "published_at": "2026-12-23T18:01:06+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0DBW2YYNK",
@@ -2025,7 +2025,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20549733",
       "published_at": "2026-12-23T11:45:44+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0GR5WKW9F",
@@ -2113,7 +2113,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20575902",
       "published_at": "2026-12-23T10:15:41+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B08K8LSJ48",
@@ -2135,7 +2135,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20573400",
       "published_at": "2026-12-23T10:15:41+00:00",
-      "revalidated_at": "2026-12-24T05:45:35+00:00"
+      "revalidated_at": "2026-12-24T07:45:40+00:00"
     },
     {
       "asin": "B0GTTTW5XH",
@@ -2619,28 +2619,6 @@
       "source": "slickdeals",
       "deal_key": "sd:20555088",
       "published_at": "2026-12-23T03:46:14+00:00",
-      "revalidated_at": "2026-12-24T07:30:34+00:00"
-    },
-    {
-      "asin": "B0F48MH6WK",
-      "title": "Belifu TENS 4-in-1 TENS EMS Relax Custom Frequency+Pulse Muscle Massager",
-      "title_es": "Masajeador muscular Belifu TENS 4 en 1 con frecuencia y pulso personalizables",
-      "headline": null,
-      "post": "Este dispositivo combina tecnología TENS y EMS para aliviar tensiones y relajar los músculos de forma localizada. Es ideal para quienes buscan recuperarse tras la actividad física o aliviar molestias diarias en casa 🧘‍♂️.",
-      "post_en": "This device combines TENS and EMS technology to relieve tension and relax muscles locally. It is ideal for those looking to recover after physical activity or ease daily discomfort at home 🧘‍♂️.",
-      "price_new": 23.97,
-      "price_old": 59.94,
-      "currency": "USD",
-      "discount_pct": 60.0,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "SSY61W1J",
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/81zK0bqP0VL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F48MH6WK/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20574765",
-      "published_at": "2026-12-23T03:30:44+00:00",
       "revalidated_at": "2026-12-24T07:30:34+00:00"
     }
   ]
