@@ -1,8 +1,118 @@
 {
-  "generated_at": "2026-12-27T16:31:02+00:00",
+  "generated_at": "2026-12-27T16:46:07+00:00",
   "market": "us",
   "count": 120,
   "deals": [
+    {
+      "asin": "B0C5GC2XF1",
+      "title": "12-Pack C4 Smart Energy Sugar-Free Energy Drinks, Berry Breeze Variety Pack",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 1.06,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 97.0,
+      "rating": 4.5,
+      "condition": "coupon",
+      "code": null,
+      "category": "Entretenimiento y Oficina",
+      "image": "https://m.media-amazon.com/images/I/81MCU4AUPAL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0C5GC2XF1/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20593860",
+      "published_at": "2026-12-27T16:46:07+00:00",
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
+    },
+    {
+      "asin": "B0CR6QFNWD",
+      "title": "11.5-Oz Hellmann's Chipotle Mayonnaise",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 2.32,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 93.4,
+      "rating": 4.6,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/71d1V9+saPL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CR6QFNWD/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20593875",
+      "published_at": "2026-12-27T16:46:07+00:00",
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
+    },
+    {
+      "asin": "B0DWNDSNKD",
+      "title": "Swiffer Mop & Go Deluxe 2-in-1 Multi-Surface Floor Cleaner (Sweep & Mop Deluxe)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 10.0,
+      "price_old": 22.24,
+      "currency": "USD",
+      "discount_pct": 55.0,
+      "rating": 4.7,
+      "condition": "coupon",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/810jVDP6eXL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DWNDSNKD/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20594583",
+      "published_at": "2026-12-27T16:46:07+00:00",
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
+    },
+    {
+      "asin": "B0D3DWX7SV",
+      "title": "14\" Under Cabinet Lights（2-Pack）Stick-On Wireless Rechargeable Battery 88 LED 3 Color Motion Sensor Dimmable Closet Kitchen Night Light",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 10.0,
+      "price_old": 24.0,
+      "currency": "USD",
+      "discount_pct": 58.3,
+      "rating": 4.2,
+      "condition": null,
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/61yIPxdsUoL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0D3DWX7SV/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20593704",
+      "published_at": "2026-12-27T16:46:07+00:00",
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
+    },
+    {
+      "asin": "B0GKHLQTWC",
+      "title": "Ubisoft The Rogue Prince of Persia (Standard Edition, Nintendo Switch)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 14.95,
+      "price_old": 29.99,
+      "currency": "USD",
+      "discount_pct": 50.2,
+      "rating": 4.8,
+      "condition": "coupon",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/81kKz743WOL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0GKHLQTWC/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20594589",
+      "published_at": "2026-12-27T16:46:07+00:00",
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
+    },
     {
       "asin": "B0C7LM79VW",
       "title": "Silicone Soldering Mat, 13.8 X 9.8 In, 932°F Anti Static Repair Mat - Amazon -$ 4.99",
@@ -309,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20594895",
       "published_at": "2026-12-27T15:00:34+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0BKG5QK4L",
@@ -507,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20594346",
       "published_at": "2026-12-27T13:00:38+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0FF4FFCWH",
@@ -815,7 +925,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20588406",
       "published_at": "2026-12-27T09:00:48+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0FN47MQ3R",
@@ -1013,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20592645",
       "published_at": "2026-12-27T05:15:44+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B00SJFV6NI",
@@ -1035,7 +1145,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20582367",
       "published_at": "2026-12-27T05:15:44+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B08PWZCP1F",
@@ -1057,7 +1167,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20590782",
       "published_at": "2026-12-27T05:00:42+00:00",
-      "revalidated_at": "2026-12-27T14:45:32+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0D1YL9TRK",
@@ -1343,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20578773",
       "published_at": "2026-12-27T01:31:03+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B01BUX7Z6M",
@@ -1365,7 +1475,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20591970",
       "published_at": "2026-12-27T01:15:33+00:00",
-      "revalidated_at": "2026-12-27T14:45:32+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0H1J5V6X3",
@@ -1519,7 +1629,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20567838",
       "published_at": "2026-12-26T23:30:49+00:00",
-      "revalidated_at": "2026-12-27T15:00:34+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0FDSFP7XN",
@@ -1673,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580333",
       "published_at": "2026-12-26T21:30:45+00:00",
-      "revalidated_at": "2026-12-27T14:45:32+00:00"
+      "revalidated_at": "2026-12-27T16:46:07+00:00"
     },
     {
       "asin": "B0D1DN9GR2",
@@ -2532,116 +2642,6 @@
       "deal_key": "sd:20588679",
       "published_at": "2026-12-26T05:00:33+00:00",
       "revalidated_at": "2026-12-27T16:31:02+00:00"
-    },
-    {
-      "asin": "B0HK45T3JX",
-      "title": "LWSFF Upright Bamboo Napkin Holder",
-      "title_es": "Servilletero vertical de bambú LWSFF",
-      "headline": null,
-      "post": "Este servilletero de bambú cuenta con un diseño vertical abierto que facilita el acceso a las servilletas en la mesa o la encimera. Es una opción práctica y elegante para mantener la cocina organizada y ordenada.",
-      "post_en": "This upright bamboo napkin holder features an open vertical design for easy access on your table or countertop. It is a practical and stylish addition to keep your kitchen organized.",
-      "price_new": 6.49,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 81.5,
-      "rating": 4.7,
-      "condition": "code",
-      "code": "ONS308SZ",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71JVvr2tmtL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0HK45T3JX/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20589450",
-      "published_at": "2026-12-26T04:45:32+00:00",
-      "revalidated_at": "2026-12-27T15:43:35+00:00"
-    },
-    {
-      "asin": "B0DJPB7H94",
-      "title": "2 pack Dr.Melaxin Peel Shot Black Rice Ampoule for Pores & Blackheads, 2.7 fl oz",
-      "title_es": "Pack de 2 ampollas Dr.Melaxin Peel Shot con arroz negro para poros y puntos negros, 80 ml",
-      "headline": null,
-      "post": "Este pack doble de ampollas faciales está formulado con extracto de arroz negro para ayudar a limpiar los poros y mejorar la textura de la piel. Es una opción ideal para quienes buscan un cuidado facial diario enfocado en reducir las impurezas de forma suave 🧴.",
-      "post_en": "This two-pack of facial ampoules is formulated with black rice extract to help clear pores and improve skin texture. It is an ideal choice for those looking for daily skincare focused on gently reducing impurities 🧴.",
-      "price_new": 13.5,
-      "price_old": 39.0,
-      "currency": "USD",
-      "discount_pct": 65.4,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61KTR69R5vL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DJPB7H94/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20583813",
-      "published_at": "2026-12-26T04:45:32+00:00",
-      "revalidated_at": "2026-12-27T15:43:35+00:00"
-    },
-    {
-      "asin": "B0CRSLWS81",
-      "title": "Educational Insights Kanoodle Ultimate Champion Brain Teaser Puzzle Game w/ Timer (500 Puzzles)",
-      "title_es": "Educational Insights Kanoodle Ultimate Champion Brain Teaser Puzzle Game w/ Timer (500 Puzzles)",
-      "headline": null,
-      "post": "Este juego de ingenio incluye temporizador y quinientos retos diferentes para poner a prueba la lógica. Es ideal tanto para niños como para adultos que disfrutan resolviendo rompecabezas en cualquier lugar. 🧩",
-      "post_en": "This brain teaser game includes a timer and five hundred different challenges to test your logic. It is ideal for both kids and adults who enjoy solving puzzles on the go. 🧩",
-      "price_new": 12.99,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 62.9,
-      "rating": 4.7,
-      "condition": "prime",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/714h8U8uv6L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0CRSLWS81/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20586462",
-      "published_at": "2026-12-26T04:00:35+00:00",
-      "revalidated_at": "2026-12-27T16:31:02+00:00"
-    },
-    {
-      "asin": "B0FPQT5K89",
-      "title": "2' x 6' AMOAMI Bath Mat (Various Colors)",
-      "title_es": "Alfombrilla de baño AMOAMI de 60x180 cm (Varios colores)",
-      "headline": null,
-      "post": "Esta alfombrilla de baño ofrece una pisada suave y absorbente para salir de la ducha con total comodidad. Cuenta con un diseño antideslizante ideal para mantener el suelo seco y seguro en el baño principal o de invitados 🛁.",
-      "post_en": "This bathroom rug provides a soft and absorbent surface for a comfortable step right out of the shower. It features a non-slip backing designed to keep bathroom floors safe and dry.",
-      "price_new": 24.99,
-      "price_old": 49.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/81ufAgLqyQL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FPQT5K89/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20578086",
-      "published_at": "2026-12-26T03:45:32+00:00",
-      "revalidated_at": "2026-12-27T14:45:32+00:00"
-    },
-    {
-      "asin": "B00HZAX5SM",
-      "title": "Streamlight Stylus Pro 350-Lumen Penlight, Black",
-      "title_es": "Linterna tipo lápiz Streamlight Stylus Pro de 350 lúmenes, negra",
-      "headline": null,
-      "post": "Una linterna compacta en formato tipo bolígrafo que ofrece una potencia de 350 lúmenes con cuerpo de aluminio resistente. Es una herramienta muy práctica para profesionales, técnicos o uso cotidiano en casa 🔦.",
-      "post_en": "A compact pen-style flashlight that delivers 350 lumens of power with a durable aluminum body. It is a very practical tool for professionals, technicians, or everyday use at home.",
-      "price_new": 35.92,
-      "price_old": 109.96,
-      "currency": "USD",
-      "discount_pct": 67.3,
-      "rating": 4.5,
-      "condition": null,
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/61YWnb8QnZL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B00HZAX5SM/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20559273",
-      "published_at": "2026-12-26T03:30:52+00:00",
-      "revalidated_at": "2026-12-27T14:45:32+00:00"
     }
   ]
 }
