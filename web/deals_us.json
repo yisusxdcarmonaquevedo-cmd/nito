@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:15:51+00:00",
+  "generated_at": "2026-12-28T00:30:34+00:00",
   "market": "us",
   "count": 119,
   "deals": [
@@ -221,7 +221,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20574720",
       "published_at": "2026-12-27T22:30:55+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0CYLL8Y89",
@@ -243,7 +243,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20596065",
       "published_at": "2026-12-27T22:30:55+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B09TJVW3HW",
@@ -529,7 +529,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20577360",
       "published_at": "2026-12-27T18:45:46+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0G39G4LL3",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20593860",
       "published_at": "2026-12-27T16:46:07+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0DWNDSNKD",
@@ -727,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20594583",
       "published_at": "2026-12-27T16:46:07+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0D3DWX7SV",
@@ -749,7 +749,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20593704",
       "published_at": "2026-12-27T16:46:07+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0GKHLQTWC",
@@ -771,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20594589",
       "published_at": "2026-12-27T16:46:07+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0C7LM79VW",
@@ -1040,10 +1040,10 @@
     {
       "asin": "B0DPLMLY6K",
       "title": "47-Count Cascade Free & Clear Dishwasher Pods (Lemon Essence)",
-      "title_es": null,
+      "title_es": "Pastillas para lavavajillas Cascade Free & Clear (Esencia de limón)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas 47 pastillas para lavavajillas combinan una potente limpieza sin fragancias ni colorantes artificiales y un toque fresco de limón. Son ideales para quienes buscan una vajilla impecable cuidando la piel sensible. 🍋",
+      "post_en": "These 47 dishwasher pods combine powerful cleaning without dyes or artificial fragrances with a fresh hint of lemon. They are ideal for those looking for spotless dishware while caring for sensitive skin. 🍋",
       "price_new": 8.52,
       "price_old": 14.94,
       "currency": "USD",
@@ -1062,10 +1062,10 @@
     {
       "asin": "B0F9J9G4GF",
       "title": "The North Face Women's Vault Backpack (Various Colors)",
-      "title_es": null,
+      "title_es": "Mochila The North Face Women's Vault (Varios colores)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta mochila para mujer cuenta con un diseño ergonómico y compartimentos específicos para el día a día o excursiones ligeras. Es perfecta para estudiantes y profesionales que priorizan la comodidad en sus desplazamientos. 🎒",
+      "post_en": "This women's backpack features an ergonomic design and dedicated compartments for daily use or light excursions. It is perfect for students and professionals who prioritize comfort on their commutes. 🎒",
       "price_new": 36.19,
       "price_old": 57.0,
       "currency": "USD",
@@ -1079,15 +1079,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20594895",
       "published_at": "2026-12-27T15:00:34+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0BKG5QK4L",
       "title": "Greenworks - 80 Volt 4.0Ah Power Tool Battery",
-      "title_es": null,
+      "title_es": "Batería para herramientas Greenworks de 80 Volt y 4.0Ah",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta batería de alta capacidad ofrece energía constante y de larga duración para toda la gama de herramientas de jardín Greenworks. Es una opción excelente para mantener tus equipos siempre listos en trabajos exigentes. 🔋",
+      "post_en": "This high-capacity battery offers consistent, long-lasting power for the entire range of Greenworks garden tools. It is an excellent choice to keep your equipment always ready for demanding jobs. 🔋",
       "price_new": 146.0,
       "price_old": 290.0,
       "currency": "USD",
@@ -1106,10 +1106,10 @@
     {
       "asin": "B0FHGVC578",
       "title": "Men's Fleece-Lined Winter Sweatpants (Tall Sizes)",
-      "title_es": null,
+      "title_es": "Pantalones de chándal de invierno con forro polar para hombre (Tallas altas)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos cómodos pantalones combinan un suave forro polar interior con un diseño de corte largo ideal para los días más fríos. Están pensados para quienes buscan máxima calidez y confort al estar en casa o al aire libre. 👖",
+      "post_en": "These comfortable sweatpants combine a soft fleece inner lining with a tall fit design ideal for colder days. They are designed for those seeking maximum warmth and comfort at home or outdoors. 👖",
       "price_new": 38.99,
       "price_old": 718.0,
       "currency": "USD",
@@ -1128,10 +1128,10 @@
     {
       "asin": "B0CNDD5BVY",
       "title": "Klein Tools 93MCLG Self-Leveling Laser Level, Mini Cross-Line Level, 50-Ft at Amazon",
-      "title_es": null,
+      "title_es": "Nivel láser autonivelante Klein Tools 93MCLG, mini nivel de líneas cruzadas, 50 pies",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este mini nivel láser compacto proyecta líneas brillantes y precisas hasta 50 pies con función de autonivelación automática. Es una herramienta muy útil tanto para proyectos de bricolaje en casa como para profesionales de la construcción. 📏",
+      "post_en": "This compact mini laser level projects bright and precise lines up to 50 feet with an automatic self-leveling function. It is a very useful tool for both DIY home projects and construction professionals. 📏",
       "price_new": 39.98,
       "price_old": 79.98,
       "currency": "USD",
@@ -1150,10 +1150,10 @@
     {
       "asin": "B0B38KRTV6",
       "title": "De'Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver",
-      "title_es": null,
+      "title_es": "Cafetera espresso automática De'Longhi Magnifica Evo con espumador de leche, color plata",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta cafetera automática prepara café recién molido con solo pulsar un botón e incluye un espumador manual para deliciosos capuchinos. Es perfecta para los amantes del café que quieren disfrutar de calidad de barista en casa. ☕",
+      "post_en": "This automatic coffee maker brews freshly ground coffee at the touch of a button and includes a manual frother for delicious cappuccinos. It is perfect for coffee lovers who want barista-quality drinks at home. ☕",
       "price_new": 549.0,
       "price_old": 899.95,
       "currency": "USD",
@@ -1172,10 +1172,10 @@
     {
       "asin": "B0FB3PF2N9",
       "title": "LISEN 10000mAh MagSafe iPhone & Apple Watch Power Bank at Amazon",
-      "title_es": null,
+      "title_es": "Batería portátil LISEN de 10000mAh compatible con MagSafe para iPhone y Apple Watch",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta batería externa magnética permite cargar de forma inalámbrica tu iPhone y Apple Watch simultáneamente mientras estás fuera. Es un accesorio imprescindible para mantener tus dispositivos con energía todo el día sin cables de por medio. 🔋",
+      "post_en": "This magnetic power bank allows you to wirelessly charge your iPhone and Apple Watch simultaneously while on the go. It is an essential accessory to keep your devices powered all day without tangled cables. 🔋",
       "price_new": 29.99,
       "price_old": 44.99,
       "currency": "USD",
@@ -1194,10 +1194,10 @@
     {
       "asin": "B0B4NVG1J2",
       "title": "Outdoor Plus Men's Sheepskin Leather Wool Lined Touchscreen Driving Gloves",
-      "title_es": null,
+      "title_es": "Guantes de piel de oveja y lana para hombre Outdoor Plus compatibles con pantallas táctiles",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos elegantes guantes de piel cuentan con un cálido forro de lana y tecnología táctil en los dedos para usar el móvil sin quitárselos. Son ideales para proteger tus manos del frío con estilo durante la temporada de invierno. 🧤",
+      "post_en": "These stylish leather gloves feature a warm wool lining and touchscreen-compatible fingertips to use your phone without removing them. They are ideal for protecting your hands from the cold with style during the winter season. 🧤",
       "price_new": 9.99,
       "price_old": 19.99,
       "currency": "USD",
@@ -1216,10 +1216,10 @@
     {
       "asin": "B0CZB74C6Z",
       "title": "16-Fl Oz Dawn Powerwash Dish Spray",
-      "title_es": null,
+      "title_es": "Spray lavavajillas Dawn Powerwash de 16 onzas líquidas",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este spray limpiador disuelve la grasa tres veces más rápido al aplicarlo directamente sin necesidad de agua previa. Es un gran aliado en la cocina para limpiar platos y sartenes con el mínimo esfuerzo. ✨",
+      "post_en": "This cleaning spray dissolves grease three times faster when applied directly without requiring prior water. It is a great kitchen ally to clean plates and pans with minimal effort. ✨",
       "price_new": 2.69,
       "price_old": 4.94,
       "currency": "USD",
@@ -1233,15 +1233,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20594346",
       "published_at": "2026-12-27T13:00:38+00:00",
-      "revalidated_at": "2026-12-27T22:30:55+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0FF4FFCWH",
       "title": "[Prime] 1274-Piece Lumibricks Heritage Tram & Station Modular Building Set w/ Lighting",
-      "title_es": null,
+      "title_es": "Set de construcción modular Lumibricks Heritage Tram & Station de 1274 piezas con iluminación",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este detallado set de construcción incluye 1274 piezas para montar un tranvía y estación clásicos con sistema de iluminación integrado. Es un proyecto de entretenimiento fantástico para entusiastas de los bloques y coleccionistas. 🚋",
+      "post_en": "This detailed building set includes 1274 pieces to assemble a classic tram and station with an integrated lighting system. It is a fantastic entertainment project for block enthusiasts and collectors. 🚋",
       "price_new": 41.99,
       "price_old": 59.99,
       "currency": "USD",
@@ -1260,10 +1260,10 @@
     {
       "asin": "B0BN5LZWR4",
       "title": "Little Tikes First Dishwasher Interactive Pretend Play Toy w/ 14 Accessories",
-      "title_es": null,
+      "title_es": "Lavavajillas de juguete interactivo Little Tikes First Dishwasher con 14 accesorios",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este juguete interactivo incluye 14 accesorios para que los más pequeños disfruten imitando las tareas del hogar. Es ideal para fomentar el juego de rol y la imaginación en niños en edad preescolar 🍽️.",
+      "post_en": "This interactive toy includes 14 accessories so little ones can enjoy imitating household chores. It's great for encouraging role-play and imagination in preschool-aged children 🍽️.",
       "price_new": 44.99,
       "price_old": 77.99,
       "currency": "USD",
@@ -1282,10 +1282,10 @@
     {
       "asin": "B0H15CQHMN",
       "title": "GRACE KARIN Womens Lightweight Cardigan Business Casual Outfits",
-      "title_es": null,
+      "title_es": "Cánrdigan ligero de negocios casual GRACE KARIN para mujer",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una prenda ligera y versátil perfecta para completar un look de oficina o un conjunto diario cómodo. Destaca por su diseño elegante y fácil de combinar con diferentes estilos 🧥.",
+      "post_en": "A lightweight and versatile garment perfect for completing an office look or a comfortable everyday outfit. It stands out for its elegant design and easy pairing with different styles 🧥.",
       "price_new": 10.0,
       "price_old": 29.99,
       "currency": "USD",
@@ -1304,10 +1304,10 @@
     {
       "asin": "B0D8BZDPXB",
       "title": "Bose Quietcomfort Wireless ANC Earbuds (4 Colors)",
-      "title_es": null,
+      "title_es": "Auriculares inalámbricos Bose QuietComfort con cancelación de ruido",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Disfruta de una experiencia de sonido envolvente y una potente cancelación de ruido para aislarte en cualquier lugar. Son perfectos para quienes buscan comodidad y la máxima calidad de audio en su día a día 🎧.",
+      "post_en": "Enjoy an immersive sound experience and powerful noise cancellation to isolate yourself anywhere. They are perfect for those seeking comfort and top-tier audio quality in their daily routine 🎧.",
       "price_new": 79.0,
       "price_old": 179.0,
       "currency": "USD",
@@ -1326,10 +1326,10 @@
     {
       "asin": "B0DY7FCDGX",
       "title": "Athlefit Women's Cork Footbed Clogs w/ Memory Insole & Arch Support (5-11, Various Colors/Styles) from",
-      "title_es": null,
+      "title_es": "Zuecos Athlefit con plantilla de corcho, memoria y soporte de arco para mujer",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estos zuecos combinan una plantilla de espuma viscoelástica con soporte para el arco para ofrecer máxima comodidad al caminar. Son una opción excelente para quienes pasan muchas horas de pie 🥿.",
+      "post_en": "These clogs combine a memory foam footbed with arch support to offer maximum walking comfort. They are an excellent choice for those who spend many hours on their feet 🥿.",
       "price_new": 17.75,
       "price_old": 35.0,
       "currency": "USD",
@@ -1348,10 +1348,10 @@
     {
       "asin": "B07V6V7C9D",
       "title": "Melissa & Doug Dominoes Tabletop Game with 28 Colorful Tiles in Wooden Storage Box",
-      "title_es": null,
+      "title_es": "Juego de mesa Dominoes de Melissa & Doug con 28 fichas y caja de madera",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Un clásico juego de dominó que incluye 28 fichas coloridas y una práctica caja de almacenamiento de madera. Es una alternativa estupenda para compartir momentos de entretenimiento en familia 🎲.",
+      "post_en": "A classic domino game featuring 28 colorful tiles and a convenient wooden storage box. It's a great alternative for sharing entertaining moments with family 🎲.",
       "price_new": 13.06,
       "price_old": 165.0,
       "currency": "USD",
@@ -1370,10 +1370,10 @@
     {
       "asin": "B07GC86X9X",
       "title": "33-Oz Aveeno Stress Relief Moisturizing Body Lotion (Lavender)",
-      "title_es": null,
+      "title_es": "Loción corporal hidratante Aveeno Stress Relief con lavanda (33 oz)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta crema corporal hidrata profundamente la piel mientras aporta un relajante aroma a lavanda. Resulta ideal para la rutina nocturna de cuidado personal y bienestar 🌿.",
+      "post_en": "This body lotion deeply hydrates the skin while providing a relaxing lavender scent. It is ideal for your nighttime personal care and wellness routine 🌿.",
       "price_new": 8.35,
       "price_old": 35.0,
       "currency": "USD",
@@ -1392,10 +1392,10 @@
     {
       "asin": "B0007CXXWS",
       "title": "10.6-Oz Nexxus Medium Hold Volumizing Hair Mousse",
-      "title_es": null,
+      "title_es": "Espuma capilar voluminizadora Nexxus de fijación media (10.6 oz)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una espuma diseñada para aportar volumen y cuerpo al cabello sin apelmazarlo ni dejar residuos rígidos. Es perfecta para lograr peinados duraderos con un acabado natural 💇‍♀️.",
+      "post_en": "A mousse designed to add volume and body to hair without weighing it down or leaving stiff residue. It's perfect for achieving long-lasting hairstyles with a natural finish 💇‍♀️.",
       "price_new": 4.48,
       "price_old": 35.0,
       "currency": "USD",
@@ -1414,10 +1414,10 @@
     {
       "asin": "B0HG158XWW",
       "title": "17x24 Thick Non-Slip Washable Bath Mat w/ Promo Code",
-      "title_es": null,
+      "title_es": "Alfombrilla de baño gruesa antideslizante y lavable (17x24)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una alfombrilla suave, absorbente y con base antideslizante para mayor seguridad al salir de la ducha. Aporta un tacto agradable y funcional a cualquier cuarto de baño 🛁.",
+      "post_en": "A soft, absorbent mat with a non-slip backing for extra safety when stepping out of the shower. It brings a pleasant and functional touch to any bathroom 🛁.",
       "price_new": 9.49,
       "price_old": 29.99,
       "currency": "USD",
@@ -1436,10 +1436,10 @@
     {
       "asin": "B08YZBKZPB",
       "title": "3.5-Oz Dr. Scholl's Ultra-Hydrating Dry & Cracked Foot Repair Cream w/ 25% Urea",
-      "title_es": null,
+      "title_es": "Crema reparadora para pies secos y agrietados Dr. Scholl's con 25% de urea (3.5 oz)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Una fórmula intensiva con un 25% de urea diseñada para suavizar y reparar los talones y pies más resecos. Es muy útil para restaurar la hidratación en pieles ásperas y agrietadas 👣.",
+      "post_en": "An intensive formula with 25% urea designed to soften and repair very dry heels and feet. It's very useful for restoring moisture to rough and cracked skin 👣.",
       "price_new": 3.54,
       "price_old": 35.0,
       "currency": "USD",
@@ -2487,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20581305",
       "published_at": "2026-12-26T17:30:35+00:00",
-      "revalidated_at": "2026-12-27T22:15:38+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0HSNCNYXM",
@@ -2509,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580549",
       "published_at": "2026-12-26T17:15:42+00:00",
-      "revalidated_at": "2026-12-27T22:15:38+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0GY5M9P2W",
@@ -2531,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20590890",
       "published_at": "2026-12-26T17:15:42+00:00",
-      "revalidated_at": "2026-12-27T22:15:38+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B09HTD7R7W",
@@ -2553,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20576958",
       "published_at": "2026-12-26T17:15:42+00:00",
-      "revalidated_at": "2026-12-27T22:15:38+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0GWZPWDR5",
@@ -2575,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20585580",
       "published_at": "2026-12-26T16:45:49+00:00",
-      "revalidated_at": "2026-12-27T22:15:38+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0G3TJGNP2",
@@ -2597,7 +2597,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20591283",
       "published_at": "2026-12-26T16:45:49+00:00",
-      "revalidated_at": "2026-12-27T22:15:38+00:00"
+      "revalidated_at": "2026-12-28T00:30:34+00:00"
     },
     {
       "asin": "B0HGFTF6YM",
