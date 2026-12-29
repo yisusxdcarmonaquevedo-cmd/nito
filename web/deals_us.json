@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:30:37+00:00",
+  "generated_at": "2026-12-29T00:39:28+00:00",
   "market": "us",
   "count": 119,
   "deals": [
@@ -177,7 +177,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20600793",
       "published_at": "2026-12-28T22:45:56+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0HGFFLDYL",
@@ -309,7 +309,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599941",
       "published_at": "2026-12-28T20:45:50+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0F248WNNN",
@@ -771,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599950",
       "published_at": "2026-12-28T18:30:38+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0CFXZFXPH",
@@ -793,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20593134",
       "published_at": "2026-12-28T18:30:38+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0FHHFK5Y8",
@@ -916,11 +916,11 @@
       "price_old": 249.99,
       "currency": "USD",
       "discount_pct": 50.8,
-      "rating": null,
+      "rating": 4.5,
       "condition": "prime",
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/1/1/7/1/5/2/7/450x450/23097702.thumb",
+      "image": "https://m.media-amazon.com/images/I/610DB8Cwm7L._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0CWVX1GNX/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20598132",
@@ -938,11 +938,11 @@
       "price_old": 29.99,
       "currency": "USD",
       "discount_pct": 33.3,
-      "rating": null,
+      "rating": 4.5,
       "condition": null,
       "code": null,
       "category": "Tecnología y Gadgets",
-      "image": "https://slickdeals.net/attachment/9/4/6/5/6/8/450x450/23095248.thumb",
+      "image": "https://m.media-amazon.com/images/I/71WG447FTQL._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0G3B4JP19/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20597151",
@@ -960,11 +960,11 @@
       "price_old": 28.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.6,
       "condition": "code",
       "code": "CSKOJCAX",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/4/6/2/3/8/9/8/450x450/23099652.thumb",
+      "image": "https://m.media-amazon.com/images/I/816tNh2yrML._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FWYGGWJZ/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20598837",
@@ -1079,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580120",
       "published_at": "2026-12-28T16:30:43+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B07TD93FX6",
@@ -1101,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20590518",
       "published_at": "2026-12-28T16:30:43+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0HF8GWF3G",
@@ -1343,7 +1343,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20580894",
       "published_at": "2026-12-28T14:45:57+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0FSRP39J5",
@@ -1436,10 +1436,10 @@
     {
       "asin": "B0F335FNGG",
       "title": "12-Pack 16-Oz C4 Performance Zero Sugar Energy Drinks (Jolly Rancher Peach)",
-      "title_es": null,
+      "title_es": "Pack de 12 bebidas energéticas C4 Performance Zero Sugar (Jolly Rancher Melocotón)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este pack incluye 12 latas de C4 Performance sin azúcar con sabor a melocotón de Jolly Rancher. Es ideal para quienes buscan un extra de energía y concentración durante el entrenamiento o la jornada laboral ⚡.",
+      "post_en": "This pack includes 12 cans of sugar-free C4 Performance energy drinks in Jolly Rancher peach flavor. It is ideal for those looking for an extra boost of energy and focus during workouts or the workday ⚡.",
       "price_new": 14.62,
       "price_old": 35.0,
       "currency": "USD",
@@ -1458,10 +1458,10 @@
     {
       "asin": "B01HLEAJJE",
       "title": "12-Pack 4-Oz Lenny & Larry's Protein Cookie (Birthday Cake)",
-      "title_es": null,
+      "title_es": "Pack de 12 galletas proteicas Lenny & Larry's (Tarta de Cumpleaños)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas galletas combinan un toque dulce con un aporte extra de proteína vegetal en cada porción. Son una opción práctica y deliciosa para disfrutar como snack tras el ejercicio o entre horas 🍪.",
+      "post_en": "These cookies combine a sweet treat with an extra boost of plant-based protein in every serving. They are a practical and delicious option to enjoy as a post-workout snack or between meals 🍪.",
       "price_new": 9.59,
       "price_old": 16.4,
       "currency": "USD",
@@ -1480,10 +1480,10 @@
     {
       "asin": "B0GML8M1VK",
       "title": "62-Count Cascade Free & Clear Unscented Dishwasher Pods",
-      "title_es": null,
+      "title_es": "Pack de 62 cápsulas para lavavajillas Cascade Free & Clear sin perfume",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas cápsulas limpiadoras eliminan la grasa incrustada sin dejar residuos químicos ni fragancias añadidas en la vajilla. Resultan perfectas para hogares que prefieren productos eficaces y libres de aromas artificiales 🍽️.",
+      "post_en": "These dishwasher pods tackle baked-on grease without leaving chemical residues or added fragrances on your dishes. They are perfect for households preferring effective products free of artificial scents 🍽️.",
       "price_new": 13.78,
       "price_old": 35.0,
       "currency": "USD",
@@ -1502,10 +1502,10 @@
     {
       "asin": "B01AGS5Y92",
       "title": "$17.84 AMAZON Smith & Wesson Border Guard SWBG10S 8.3in High Carbon S.S. Folding Knife with 3.5in Serrated Tanto Blade and Aluminum Handle for Outdoor",
-      "title_es": null,
+      "title_es": "Navaja plegable Smith & Wesson Border Guard SWBG10S",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta navaja cuenta con una hoja de acero inoxidable con alto contenido de carbono y un mango de aluminio resistente. Está diseñada para entusiastas de las actividades al aire libre que buscan una herramienta fiable y durajada 🔪.",
+      "post_en": "This folding knife features a high-carbon stainless steel blade and a durable aluminum handle. It is designed for outdoor enthusiasts looking for a reliable and long-lasting utility tool 🔪.",
       "price_new": 17.84,
       "price_old": 60.0,
       "currency": "USD",
@@ -1524,10 +1524,10 @@
     {
       "asin": "B0FG836QRG",
       "title": "33-Lb Digital Kitchen Scale w/ Stainless Steel Platform (Black)",
-      "title_es": null,
+      "title_es": "Balanza de cocina digital de 33 lb con plataforma de acero inoxidable",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta báscula digital cuenta con una amplia plataforma de acero inoxidable para pesar ingredientes con precisión hasta los 33 kg. Es una herramienta muy útil tanto para repostería casera como para la preparación diaria de comidas ⚖️.",
+      "post_en": "This digital scale features a large stainless steel platform to accurately weigh ingredients up to 33 lbs. It is a very useful tool for both home baking and daily meal preparation ⚖️.",
       "price_new": 8.99,
       "price_old": 35.0,
       "currency": "USD",
@@ -1546,10 +1546,10 @@
     {
       "asin": "B0H7BYWCNG",
       "title": "Anker Nano Charger Neo, Dynamic 45W - 65W USB C Charger Block with 65W Max (Various) at Amazon",
-      "title_es": null,
+      "title_es": "Cargador USB-C Anker Nano Neo de 45W a 65W dinámico",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este bloque de carga compacto ofrece hasta 65W de potencia máxima para alimentar rápidamente tus dispositivos compatibles. Es un accesorio excelente para llevar en la mochila y cargar portátiles, tabletas o teléfonos de forma eficiente 🔌.",
+      "post_en": "This compact charging block delivers up to 65W of maximum power to quickly juice up your compatible devices. It is an excellent backpack accessory to efficiently charge laptops, tablets, or phones 🔌.",
       "price_new": 15.99,
       "price_old": 25.99,
       "currency": "USD",
@@ -1563,15 +1563,15 @@
       "source": "slickdeals",
       "deal_key": "sd:20597970",
       "published_at": "2026-12-28T08:45:35+00:00",
-      "revalidated_at": "2026-12-28T22:45:56+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "125019623X",
       "title": "Shadow and Bone Trilogy Boxed Set (3 Books)",
-      "title_es": null,
+      "title_es": "Set de la trilogía Sombra y Hueso (3 libros)",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta colección reúne los tres libros de la aclamada saga de fantasía escrita por Leigh Bardugo. Es el regalo perfecto para los amantes de la lectura juvenil y del género fantástico que deseen adentrarse en este universo 📚.",
+      "post_en": "This collection brings together the three books of the acclaimed fantasy series written by Leigh Bardugo. It is the perfect gift for fans of young adult fiction and fantasy who want to dive into this universe 📚.",
       "price_new": 17.43,
       "price_old": 35.0,
       "currency": "USD",
@@ -1590,10 +1590,10 @@
     {
       "asin": "B0GP91K254",
       "title": "TCL 98\" QM64L QD-Mini LED 4K Smart Fire TV w/ 144Hz",
-      "title_es": null,
+      "title_es": "Smart TV TCL de 98\" QM64L QD-Mini LED 4K Fire TV con 144Hz",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Este televisor de gran formato combina tecnología QD-Mini LED y una tasa de refresco de 144Hz para ofrecer una calidad de imagen sobresaliente. Está pensado para quienes buscan una experiencia de cine y videojuegos inmersiva en casa 📺.",
+      "post_en": "This large-format television combines QD-Mini LED technology and a 144Hz refresh rate to deliver outstanding image quality. It is designed for those looking for an immersive home theater and gaming experience 📺.",
       "price_new": 158.0,
       "price_old": 840.0,
       "currency": "USD",
@@ -1612,10 +1612,10 @@
     {
       "asin": "B001459IEE",
       "title": "18-Oz Aveeno Daily Moisturizing Body Lotion (Fragrance-Free)",
-      "title_es": null,
+      "title_es": "Loción corporal hidratante diaria Aveeno de 18 oz sin fragancia",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Esta crema corporal con avena coloidal natural hidrata la piel seca durante todo el día sin dejar sensación grasa. Es apta para pieles sensibles y recomendada para el cuidado diario de toda la familia 🧴.",
+      "post_en": "This body lotion with natural colloidal oatmeal moisturizes dry skin all day long without feeling greasy. It is suitable for sensitive skin and recommended for the daily care of the whole family 🧴.",
       "price_new": 5.48,
       "price_old": 35.0,
       "currency": "USD",
@@ -1634,10 +1634,10 @@
     {
       "asin": "B07BF299N3",
       "title": "AmazonFresh Go For the Bold, Dark Roast Coffee, Single Serve Cups, 80 Count",
-      "title_es": null,
+      "title_es": "Café en cápsulas AmazonFresh Go For the Bold Tueste Oscuro, 80 unidades",
       "headline": null,
-      "post": null,
-      "post_en": null,
+      "post": "Estas cápsulas monodosis ofrecen un café de tueste oscuro con un perfil de sabor intenso y con cuerpo. Resultan muy prácticas para preparar una taza rápida por las mañanas en cafeteras compatibles ☕.",
+      "post_en": "These single-serve pods offer a dark roast coffee with an intense, full-bodied flavor profile. They are very convenient for brewing a quick cup in the morning with compatible coffee makers ☕.",
       "price_new": 24.44,
       "price_old": 35.79,
       "currency": "USD",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20568282",
       "published_at": "2026-12-28T06:30:34+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B08YS68XG2",
@@ -1739,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20597307",
       "published_at": "2026-12-28T04:45:42+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B073LYNYMZ",
@@ -1783,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20595777",
       "published_at": "2026-12-28T04:30:47+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0H8CLFFD5",
@@ -1805,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20574489",
       "published_at": "2026-12-28T04:30:47+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0CF96HMTX",
@@ -2267,7 +2267,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20574720",
       "published_at": "2026-12-27T22:30:55+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0CYLL8Y89",
@@ -2289,7 +2289,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20596065",
       "published_at": "2026-12-27T22:30:55+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B09TJVW3HW",
@@ -2443,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20567190",
       "published_at": "2026-12-27T20:09:44+00:00",
-      "revalidated_at": "2026-12-28T22:30:43+00:00"
+      "revalidated_at": "2026-12-29T00:39:28+00:00"
     },
     {
       "asin": "B0GH2SV5Z1",
