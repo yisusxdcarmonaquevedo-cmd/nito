@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-30T23:15:46+00:00",
+  "generated_at": "2026-12-30T23:30:58+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0CZMWCRSD",
+      "title": "QINLIANF 5-Outlet 3-Sided Wall Surge Protector w/ 4 USB Ports (2 USB-C), 1680J",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 9.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 71.5,
+      "rating": 4.6,
+      "condition": "prime",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/51s0ETx-BDL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CZMWCRSD/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20606061",
+      "published_at": "2026-12-30T23:30:58+00:00",
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
+    },
     {
       "asin": "B09K79XBBH",
       "title": "2-Pair Schwer Latex Coated Waterproof Winter Work Gloves, Large (Winter Orange, size M-XXL)",
@@ -112,28 +134,6 @@
       "deal_key": "sd:20582727",
       "published_at": "2026-12-30T22:15:45+00:00",
       "revalidated_at": "2026-12-30T22:15:45+00:00"
-    },
-    {
-      "asin": "B0FCDZ893S",
-      "title": "4KG SUNLU Black Matte PLA filament + 4KG refills",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 37.99,
-      "price_old": 90.99,
-      "currency": "USD",
-      "discount_pct": 58.2,
-      "rating": null,
-      "condition": null,
-      "code": null,
-      "category": "Deporte y Fitness",
-      "image": "https://slickdeals.net/attachment/1/2/6/9/1/3/450x450/23130321.thumb",
-      "url": "https://amazon.com/dp/B0FCDZ893S/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20609484",
-      "published_at": "2026-12-30T21:45:41+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
     },
     {
       "asin": "B0GWZGPLN7",
@@ -441,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599944",
       "published_at": "2026-12-30T17:45:58+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0C7Q457BG",
@@ -463,7 +463,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20606388",
       "published_at": "2026-12-30T17:45:58+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B077ZCWFQN",
@@ -617,7 +617,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607774",
       "published_at": "2026-12-30T16:00:55+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0DPHS4174",
@@ -639,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607162",
       "published_at": "2026-12-30T16:00:55+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0FJ8GMK6P",
@@ -793,7 +793,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20606649",
       "published_at": "2026-12-30T14:00:51+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0FH6PT5GC",
@@ -815,7 +815,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607291",
       "published_at": "2026-12-30T14:00:51+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B07KXPDK2H",
@@ -1321,7 +1321,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20585919",
       "published_at": "2026-12-30T04:00:40+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0FN7M2JYQ",
@@ -1585,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20605614",
       "published_at": "2026-12-30T00:15:49+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B002BGGP2S",
@@ -1607,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20605494",
       "published_at": "2026-12-30T00:15:49+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B09KRJR7X7",
@@ -1651,7 +1651,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20590452",
       "published_at": "2026-12-30T00:01:07+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0HGGSVBVJ",
@@ -1673,7 +1673,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20604978",
       "published_at": "2026-12-30T00:01:07+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0H7RLZ9GF",
@@ -1695,7 +1695,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20603691",
       "published_at": "2026-12-30T00:01:07+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0CR6V2WSK",
@@ -1717,7 +1717,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20593731",
       "published_at": "2026-12-30T00:01:07+00:00",
-      "revalidated_at": "2026-12-30T21:45:41+00:00"
+      "revalidated_at": "2026-12-30T23:30:58+00:00"
     },
     {
       "asin": "B0FHH6KBGX",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20601612",
       "published_at": "2026-12-29T11:30:52+00:00",
       "revalidated_at": "2026-12-30T23:15:46+00:00"
-    },
-    {
-      "asin": "B0GXDDFMCG",
-      "title": "Women's Athletic Running Shorts w/ Pockets 2.5\" w/ Promo Code",
-      "title_es": "Pantalones cortos deportivos de running con bolsillos",
-      "headline": null,
-      "post": "Estos shorts deportivos de 2.5 pulgadas incorporan prácticos bolsillos para llevar tus objetos esenciales mientras entrenas. Son ideales para correr, ir al gimnasio o disfrutar de actividades al aire libre 🏃‍♀️.",
-      "post_en": "These 2.5-inch athletic shorts feature practical pockets to carry your essentials while working out. They are ideal for running, hitting the gym, or enjoying outdoor activities 🏃‍♀️.",
-      "price_new": 4.99,
-      "price_old": 9.99,
-      "currency": "USD",
-      "discount_pct": 50.1,
-      "rating": 4.4,
-      "condition": "code",
-      "code": "PROMO",
-      "category": "Deporte y Fitness",
-      "image": "https://m.media-amazon.com/images/I/61vLfaALXdL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GXDDFMCG/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20599803",
-      "published_at": "2026-12-29T11:30:52+00:00",
-      "revalidated_at": "2026-12-30T21:30:42+00:00"
     }
   ]
 }
