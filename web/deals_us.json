@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-12-31T16:30:40+00:00",
+  "generated_at": "2026-12-31T16:45:37+00:00",
   "market": "us",
   "count": 119,
   "deals": [
+    {
+      "asin": "B0GKL1RJXX",
+      "title": "45W GaN Orico 8-in-1 Power Strip w/ 4 AC Outlets & 4 USB Ports, Flat Plug & 5' Cord (Various Colors)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 13.19,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 62.3,
+      "rating": null,
+      "condition": "code",
+      "code": "ORICOPDCA4",
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/3/1/5/9/4/1/5/9/450x450/23134053.thumb",
+      "url": "https://amazon.com/dp/B0GKL1RJXX/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20610924",
+      "published_at": "2026-12-31T16:45:37+00:00",
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
+    },
     {
       "asin": "B00HNSSPHC",
       "title": "1.7-Oz Neutrogena Triple Age Repair SPF 25 Face Moisturizer",
@@ -309,7 +331,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608239",
       "published_at": "2026-12-31T14:45:32+00:00",
-      "revalidated_at": "2026-12-31T14:45:32+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0F3QSJCCD",
@@ -573,7 +595,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20583255",
       "published_at": "2026-12-31T12:45:53+00:00",
-      "revalidated_at": "2026-12-31T14:45:32+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0H4YHG7ZM",
@@ -642,28 +664,6 @@
       "revalidated_at": "2026-12-31T15:01:00+00:00"
     },
     {
-      "asin": "B0045VZV68",
-      "title": "4.4-Oz Roland Foods Skinless & Boneless Sardines in Olive Oil",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 2.55,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 92.7,
-      "rating": 4.3,
-      "condition": "prime",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/819qay1yFML._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0045VZV68/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20610426",
-      "published_at": "2026-12-31T08:45:44+00:00",
-      "revalidated_at": "2026-12-31T14:45:32+00:00"
-    },
-    {
       "asin": "B0DJR92JKJ",
       "title": "7-Oz BISVUA Pistachio Cream Sweet Spread w/ 30% Turkish Pistachios",
       "title_es": null,
@@ -683,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20601105",
       "published_at": "2026-12-31T08:45:44+00:00",
-      "revalidated_at": "2026-12-31T14:45:32+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B001BKRC2M",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607273",
       "published_at": "2026-12-31T08:45:44+00:00",
-      "revalidated_at": "2026-12-31T14:45:32+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0F4X7VSFK",
@@ -1334,11 +1334,11 @@
       "price_old": 39.99,
       "currency": "USD",
       "discount_pct": 60.0,
-      "rating": null,
+      "rating": 4.2,
       "condition": "code",
       "code": "828LC2EH",
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/2/1/7/8/3/1/2/4/450x450/23074272.thumb",
+      "image": "https://m.media-amazon.com/images/I/71Pi-kadCKL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0HQGJHYVB/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20587734",
@@ -1387,7 +1387,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20584248",
       "published_at": "2026-12-31T02:45:35+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0H8X7CLGR",
@@ -1563,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607642",
       "published_at": "2026-12-31T00:45:33+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0GX9V2PHT",
@@ -1585,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608986",
       "published_at": "2026-12-31T00:30:37+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0DK56ZWD4",
@@ -1739,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608362",
       "published_at": "2026-12-31T00:00:57+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0D5NCFLBV",
@@ -1761,7 +1761,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20602791",
       "published_at": "2026-12-31T00:00:57+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0FQ5G3NKS",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607636",
       "published_at": "2026-12-30T22:30:51+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0CRZ5ZQGQ",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608245",
       "published_at": "2026-12-30T22:30:51+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0GWZGPLN7",
@@ -2003,7 +2003,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599854",
       "published_at": "2026-12-30T20:45:45+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0FVFQ1PVH",
@@ -2157,7 +2157,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608344",
       "published_at": "2026-12-30T18:30:45+00:00",
-      "revalidated_at": "2026-12-31T14:30:59+00:00"
+      "revalidated_at": "2026-12-31T16:45:37+00:00"
     },
     {
       "asin": "B0FWHRSHSS",
