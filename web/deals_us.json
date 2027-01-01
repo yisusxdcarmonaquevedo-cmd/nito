@@ -1,8 +1,30 @@
 {
-  "generated_at": "2027-01-01T18:15:42+00:00",
+  "generated_at": "2027-01-01T18:30:51+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0CS39165Y",
+      "title": "Aergiatech 10-Port 120W GaN USB-C Charging Station (White)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 16.99,
+      "price_old": 35.0,
+      "currency": "USD",
+      "discount_pct": 51.5,
+      "rating": 4.4,
+      "condition": "code",
+      "code": "E1LSQCB8",
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/61wcK7yrZZL._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0CS39165Y/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20614497",
+      "published_at": "2027-01-01T18:30:51+00:00",
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
+    },
     {
       "asin": "B0DXFB4FD8",
       "title": "Racokky 3000mAh Rechargeable Magnetic LED Wall Light w/ Remote, Dimming, 3 Color Temperatures & 360° Rotation",
@@ -199,7 +221,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615631",
       "published_at": "2027-01-01T16:31:59+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B00NR1YQHM",
@@ -419,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615046",
       "published_at": "2027-01-01T14:45:29+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B07JVWXR8L",
@@ -620,28 +642,6 @@
       "revalidated_at": "2027-01-01T16:45:39+00:00"
     },
     {
-      "asin": "B0FQ97YZ8V",
-      "title": "12-Pack 11.5-Oz Premier Protein Coffeehouse 30g Protein Shake (Mocha)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 12.96,
-      "price_old": 26.74,
-      "currency": "USD",
-      "discount_pct": 51.5,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71hw6Kx-azL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FQ97YZ8V/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20615106",
-      "published_at": "2027-01-01T12:45:43+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
-    },
-    {
       "asin": "B0G6QNXFG8",
       "title": "LEGO Batman: Legacy of the Dark Knight - Nintendo Switch 2 (Various Options)",
       "title_es": null,
@@ -661,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615049",
       "published_at": "2027-01-01T12:45:43+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B09WW69YRD",
@@ -1123,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613780",
       "published_at": "2027-01-01T05:00:31+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0FW4RXGY9",
@@ -1145,7 +1145,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607939",
       "published_at": "2027-01-01T05:00:31+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0HFKN1Y1S",
@@ -1431,7 +1431,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612679",
       "published_at": "2027-01-01T02:45:36+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B09NX75HRG",
@@ -1453,7 +1453,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20598279",
       "published_at": "2027-01-01T02:45:36+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0HK9X5XDS",
@@ -1607,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609265",
       "published_at": "2027-01-01T00:45:32+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0DNS3W4XR",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20611341",
       "published_at": "2026-12-31T20:32:19+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0GLSPPZJ4",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612571",
       "published_at": "2026-12-31T20:32:19+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0HJCBSWM1",
@@ -2069,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20596053",
       "published_at": "2026-12-31T18:15:45+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0FPCVQM1L",
@@ -2179,7 +2179,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20610924",
       "published_at": "2026-12-31T16:45:37+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B00HNSSPHC",
@@ -2201,7 +2201,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20611707",
       "published_at": "2026-12-31T16:30:40+00:00",
-      "revalidated_at": "2027-01-01T16:15:46+00:00"
+      "revalidated_at": "2027-01-01T18:30:51+00:00"
     },
     {
       "asin": "B0GX1P63N7",
@@ -2620,28 +2620,6 @@
       "deal_key": "sd:20611296",
       "published_at": "2026-12-31T14:00:49+00:00",
       "revalidated_at": "2027-01-01T18:15:42+00:00"
-    },
-    {
-      "asin": "B07XC569XF",
-      "title": "2-Pack 25-Count Neutrogena Hydro Boost Micellar Cleansing & Makeup Remover Wipes w/ Hyaluronic Acid (50 Total)",
-      "title_es": "Pack de 2 paquetes de toallitas desmaquillantes Neutrogena Hydro Boost (50 unidades)",
-      "headline": null,
-      "post": "Estas toallitas combinan una limpieza micelar eficaz con ácido hialurónico para hidratar la piel mientras retiran el maquillaje. Son perfectas para el cuidado diario de todo tipo de pieles.",
-      "post_en": "These wipes combine effective micellar cleansing with hyaluronic acid to hydrate the skin while removing makeup. They are perfect for the daily skincare routine of all skin types.",
-      "price_new": 6.58,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 81.2,
-      "rating": 4.8,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/71Qh+Jl1IWL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B07XC569XF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20610735",
-      "published_at": "2026-12-31T13:30:46+00:00",
-      "revalidated_at": "2027-01-01T17:45:32+00:00"
     }
   ]
 }
