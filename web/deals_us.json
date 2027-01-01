@@ -1,8 +1,30 @@
 {
-  "generated_at": "2027-01-01T01:00:33+00:00",
+  "generated_at": "2027-01-01T01:15:34+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0C8PSMPTH",
+      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC",
+      "title_es": "Auriculares de diadema Beats Studio Pro - Batería de 40h, ANC",
+      "headline": null,
+      "post": "Auriculares circumaurales con cancelación activa de ruido y hasta 40 horas de autonomía. Una opción equilibrada para disfrutar de música o trabajar sin distracciones 🎧.",
+      "post_en": "Over-ear headphones featuring active noise cancellation and up to 40 hours of battery life. A solid choice for enjoying music or working without distractions 🎧.",
+      "price_new": 149.95,
+      "price_old": 299.99,
+      "currency": "USD",
+      "discount_pct": 50.0,
+      "rating": null,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/6/2/0/0/0/9/450x450/23138127.thumb",
+      "url": "https://amazon.com/dp/B0C8PSMPTH/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20612466",
+      "published_at": "2027-01-01T01:15:34+00:00",
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
+    },
     {
       "asin": "B0HSC34TPR",
       "title": "CXK 23g Bluetooth Open Ear Air Conduction Headphones with Noise Reducing Mic and 12H Playtime",
@@ -221,29 +243,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612730",
       "published_at": "2026-12-31T23:15:54+00:00",
-      "revalidated_at": "2026-12-31T23:15:54+00:00"
-    },
-    {
-      "asin": "B0DTRMDXJ5",
-      "title": "Intel Core Ultra 5 225F 10-Core (6P+4E) up to 4.9GHz LGA 1851 Desktop Processor",
-      "title_es": "Procesador de sobremesa Intel Core Ultra 5 225F",
-      "headline": null,
-      "post": "Este procesador cuenta con 10 núcleos y alcanza hasta 4.9 GHz para ofrecer un rendimiento fluido en tareas cotidianas y de juego. Es una opción equilibrada para quienes buscan actualizar su PC de sobremesa con la plataforma LGA 1851 💻.",
-      "post_en": "This processor features 10 cores and reaches up to 4.9 GHz to deliver smooth performance for everyday tasks and gaming. It is a balanced choice for those looking to upgrade their desktop PC with the LGA 1851 platform 💻.",
-      "price_new": 81.99,
-      "price_old": 129.99,
-      "currency": "USD",
-      "discount_pct": 36.9,
-      "rating": 4.4,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61iMaYoZ0sL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0DTRMDXJ5/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20613057",
-      "published_at": "2026-12-31T23:15:54+00:00",
-      "revalidated_at": "2026-12-31T23:15:54+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B09KCCVL9V",
@@ -331,7 +331,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613033",
       "published_at": "2026-12-31T21:15:50+00:00",
-      "revalidated_at": "2026-12-31T23:15:54+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0D7DB4X4Q",
@@ -353,7 +353,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20611698",
       "published_at": "2026-12-31T21:15:50+00:00",
-      "revalidated_at": "2026-12-31T23:15:54+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0D1ZBPB9T",
@@ -661,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607573",
       "published_at": "2026-12-31T17:30:40+00:00",
-      "revalidated_at": "2026-12-31T23:15:54+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0GKL1RJXX",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608875",
       "published_at": "2026-12-31T03:15:45+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0HCX9D1FG",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20610093",
       "published_at": "2026-12-31T03:15:45+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0F7R3HX9S",
@@ -1937,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609499",
       "published_at": "2026-12-31T03:15:45+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0HQGJHYVB",
@@ -1959,7 +1959,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20587734",
       "published_at": "2026-12-31T03:15:45+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0HSNCNYXM",
@@ -2443,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609412",
       "published_at": "2026-12-30T23:00:46+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0FKK9RPV6",
@@ -2465,7 +2465,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607636",
       "published_at": "2026-12-30T22:30:51+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0CRZ5ZQGQ",
@@ -2487,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608245",
       "published_at": "2026-12-30T22:30:51+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0GWZGPLN7",
@@ -2575,7 +2575,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599854",
       "published_at": "2026-12-30T20:45:45+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0FVFQ1PVH",
@@ -2597,7 +2597,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608908",
       "published_at": "2026-12-30T20:45:45+00:00",
-      "revalidated_at": "2026-12-31T23:00:39+00:00"
+      "revalidated_at": "2027-01-01T01:15:34+00:00"
     },
     {
       "asin": "B0GSBXP3XB",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B0GSBXP3XB/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20599293",
-      "published_at": "2026-12-30T20:00:56+00:00",
-      "revalidated_at": "2027-01-01T00:30:42+00:00"
-    },
-    {
-      "asin": "B08W2ZXVD1",
-      "title": "12-Fl Oz Taco Bell Creamy Avocado Ranch Sauce (Various Flavors)",
-      "title_es": "Salsa cremosa de aguacate y rancho Taco Bell (12 fl oz)",
-      "headline": null,
-      "post": "Esta salsa cremosa combina el toque clásico de los aderezos ranch con el sabor del aguacate para realzar tus comidas. Es perfecta para acompañar tacos, burritos o ensaladas en el día a día 🌮.",
-      "post_en": "This creamy sauce combines the classic touch of ranch dressings with the flavor of avocado to enhance your meals. It is perfect for pairing with tacos, burritos, or everyday salads 🌮.",
-      "price_new": 1.59,
-      "price_old": 2.27,
-      "currency": "USD",
-      "discount_pct": 30.0,
-      "rating": 4.4,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/71LcLVYeFGL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B08W2ZXVD1/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20607219",
       "published_at": "2026-12-30T20:00:56+00:00",
       "revalidated_at": "2027-01-01T00:30:42+00:00"
     }
