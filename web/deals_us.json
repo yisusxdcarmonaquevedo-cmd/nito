@@ -1,8 +1,30 @@
 {
-  "generated_at": "2027-01-01T18:30:51+00:00",
+  "generated_at": "2027-01-01T18:45:33+00:00",
   "market": "us",
-  "count": 119,
+  "count": 120,
   "deals": [
+    {
+      "asin": "B0C2YZL9XC",
+      "title": "4-Port Belkin 108W GaN Desktop Charging Station (Black)",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 27.99,
+      "price_old": 89.99,
+      "currency": "USD",
+      "discount_pct": 68.9,
+      "rating": null,
+      "condition": "prime",
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23144910.thumb",
+      "url": "https://amazon.com/dp/B0C2YZL9XC/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20615127",
+      "published_at": "2027-01-01T18:45:33+00:00",
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
+    },
     {
       "asin": "B0CS39165Y",
       "title": "Aergiatech 10-Port 120W GaN USB-C Charging Station (White)",
@@ -36,11 +58,11 @@
       "price_old": 35.0,
       "currency": "USD",
       "discount_pct": 82.9,
-      "rating": null,
+      "rating": 4.5,
       "condition": "code",
       "code": "XZC1UYH2",
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/23149230.thumb",
+      "image": "https://m.media-amazon.com/images/I/61gvzFOv6mL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0DXFB4FD8/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20616720",
@@ -397,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615070",
       "published_at": "2027-01-01T15:00:32+00:00",
-      "revalidated_at": "2027-01-01T16:45:39+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0D8BGGBT7",
@@ -419,7 +441,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20604156",
       "published_at": "2027-01-01T15:00:32+00:00",
-      "revalidated_at": "2027-01-01T16:45:39+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0C9L29ZYS",
@@ -639,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609289",
       "published_at": "2027-01-01T13:00:38+00:00",
-      "revalidated_at": "2027-01-01T16:45:39+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0G6QNXFG8",
@@ -705,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615004",
       "published_at": "2027-01-01T11:00:38+00:00",
-      "revalidated_at": "2027-01-01T16:45:39+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0H9W71CH1",
@@ -718,11 +740,11 @@
       "price_old": 59.99,
       "currency": "USD",
       "discount_pct": 50.0,
-      "rating": null,
+      "rating": 4.5,
       "condition": "prime",
       "code": null,
       "category": "Moda y Accesorios",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23134398.thumb",
+      "image": "https://m.media-amazon.com/images/I/71FeZxic8nL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0H9W71CH1/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20611062",
@@ -749,7 +771,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614089",
       "published_at": "2027-01-01T09:00:39+00:00",
-      "revalidated_at": "2027-01-01T16:45:39+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B09DHT4V8R",
@@ -1563,7 +1585,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613783",
       "published_at": "2027-01-01T01:00:33+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0BTT86DKB",
@@ -1585,7 +1607,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20604354",
       "published_at": "2027-01-01T01:00:33+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0G4Q8X2D6",
@@ -2223,7 +2245,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20601084",
       "published_at": "2026-12-31T16:15:43+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0GKHFVYYX",
@@ -2377,7 +2399,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20611890",
       "published_at": "2026-12-31T15:15:39+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0H35PSXST",
@@ -2399,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20610279",
       "published_at": "2026-12-31T15:01:00+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0CLV3Z3R9",
@@ -2465,7 +2487,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608239",
       "published_at": "2026-12-31T14:45:32+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0F3QSJCCD",
@@ -2487,7 +2509,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20611044",
       "published_at": "2026-12-31T14:30:59+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0FPYPJL2S",
@@ -2509,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607339",
       "published_at": "2026-12-31T14:30:59+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0BYCQ15ND",
@@ -2531,7 +2553,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20610936",
       "published_at": "2026-12-31T14:15:55+00:00",
-      "revalidated_at": "2027-01-01T16:31:59+00:00"
+      "revalidated_at": "2027-01-01T18:45:33+00:00"
     },
     {
       "asin": "B0DZ9QBSTY",
