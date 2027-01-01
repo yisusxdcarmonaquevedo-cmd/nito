@@ -1,8 +1,30 @@
 {
-  "generated_at": "2027-01-01T10:45:33+00:00",
+  "generated_at": "2027-01-01T11:00:38+00:00",
   "market": "us",
-  "count": 120,
+  "count": 119,
   "deals": [
+    {
+      "asin": "B0045W29XK",
+      "title": "6-Pack 28-Oz Cento Organic Certified San Marzano Whole Peeled Tomatoes",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 16.21,
+      "price_old": 35.94,
+      "currency": "USD",
+      "discount_pct": 54.9,
+      "rating": 4.6,
+      "condition": "prime",
+      "code": null,
+      "category": "Hogar y Cocina",
+      "image": "https://m.media-amazon.com/images/I/81Sn2eSEkkL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0045W29XK/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20615004",
+      "published_at": "2027-01-01T11:00:38+00:00",
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
+    },
     {
       "asin": "B0H9W71CH1",
       "title": "50x70-In EDUJIN Wearable Heated Blanket Hoodie (Various Colors)",
@@ -45,7 +67,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614089",
       "published_at": "2027-01-01T09:00:39+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B09DHT4V8R",
@@ -375,7 +397,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614086",
       "published_at": "2027-01-01T05:15:35+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0FN814CXM",
@@ -397,7 +419,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20604534",
       "published_at": "2027-01-01T05:15:35+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0D4215HCX",
@@ -664,28 +686,6 @@
       "revalidated_at": "2027-01-01T09:15:37+00:00"
     },
     {
-      "asin": "B0000536EY",
-      "title": "7-Oz Aveeno Therapeutic Fragrance-Free Shave Gel For Women and Men",
-      "title_es": "Gel de afeitar terapéutico sin fragancia Aveeno de 7 oz para mujeres y hombres",
-      "headline": null,
-      "post": "Este gel de afeitar sin fragancia está diseñado para pieles sensibles, ayudando a prevenir la irritación y los cortes. Es una opción práctica para el cuidado diario tanto de hombres como de mujeres. 🧴",
-      "post_en": "This fragrance-free shaving gel is designed for sensitive skin, helping to prevent irritation and cuts. It is a practical option for daily grooming for both men and women. 🧴",
-      "price_new": 2.46,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 93.0,
-      "rating": 4.7,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud",
-      "image": "https://m.media-amazon.com/images/I/61kWTYS7e6L._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0000536EY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20614053",
-      "published_at": "2027-01-01T03:15:31+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
-    },
-    {
       "asin": "B0BHKQ5QJR",
       "title": "2-Pack 6\" Houseran Flush Cut Wire Cutters",
       "title_es": "Pack de 2 alicates de corte diagonal a ras Houseran de 6 pulgadas",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613759",
       "published_at": "2027-01-01T03:15:31+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0FP26DDJB",
@@ -881,7 +881,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612466",
       "published_at": "2027-01-01T01:15:34+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0HSC34TPR",
@@ -1101,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612730",
       "published_at": "2026-12-31T23:15:54+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B09KCCVL9V",
@@ -1189,7 +1189,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613033",
       "published_at": "2026-12-31T21:15:50+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0D7DB4X4Q",
@@ -1211,7 +1211,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20611698",
       "published_at": "2026-12-31T21:15:50+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0D1ZBPB9T",
@@ -2223,7 +2223,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607273",
       "published_at": "2026-12-31T08:45:44+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0F4X7VSFK",
@@ -2355,7 +2355,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599671",
       "published_at": "2026-12-31T06:45:44+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0GT8KW88Q",
@@ -2377,7 +2377,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608311",
       "published_at": "2026-12-31T06:45:44+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B071JYV6V8",
@@ -2399,7 +2399,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607534",
       "published_at": "2026-12-31T06:45:44+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0HWQC5VTM",
@@ -2531,7 +2531,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608686",
       "published_at": "2026-12-31T05:15:34+00:00",
-      "revalidated_at": "2027-01-01T09:00:39+00:00"
+      "revalidated_at": "2027-01-01T11:00:38+00:00"
     },
     {
       "asin": "B0HKHJND71",
@@ -2618,28 +2618,6 @@
       "url": "https://amazon.com/dp/B0HQCG83N4/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20603682",
-      "published_at": "2026-12-31T04:15:59+00:00",
-      "revalidated_at": "2027-01-01T09:15:37+00:00"
-    },
-    {
-      "asin": "B0B3KYTXNY",
-      "title": "2.6-Oz Neutrogena Makeup Melting Cleansing Balm",
-      "title_es": "Bálsamo limpiador desmaquillante Neutrogena de 2.6 oz",
-      "headline": null,
-      "post": "Este bálsamo disuelve eficazmente el maquillaje resistente sin resecar la piel, dejándola suave y limpia. Es adecuado para todo tipo de pieles y muy práctico en la rutina diaria. 🧴",
-      "post_en": "This balm effectively melts away stubborn makeup without drying out the skin, leaving it soft and clean. It is suitable for all skin types and very practical for your daily routine. 🧴",
-      "price_new": 7.89,
-      "price_old": 35.0,
-      "currency": "USD",
-      "discount_pct": 77.5,
-      "rating": 4.2,
-      "condition": "coupon",
-      "code": null,
-      "category": "Salud, Belleza y Cuidado Personal",
-      "image": "https://m.media-amazon.com/images/I/61YIJr53gVL._SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0B3KYTXNY/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20609736",
       "published_at": "2026-12-31T04:15:59+00:00",
       "revalidated_at": "2027-01-01T09:15:37+00:00"
     }
