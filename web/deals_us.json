@@ -1,8 +1,30 @@
 {
-  "generated_at": "2027-01-01T15:15:30+00:00",
+  "generated_at": "2027-01-01T15:30:33+00:00",
   "market": "us",
-  "count": 120,
+  "count": 118,
   "deals": [
+    {
+      "asin": "B0HGGHNG94",
+      "title": "Apple Mac mini Desktop (2026): M6 Chip, 24GB RAM, 512GB SSD at Amazon",
+      "title_es": null,
+      "headline": null,
+      "post": null,
+      "post_en": null,
+      "price_new": 109.0,
+      "price_old": 869.0,
+      "currency": "USD",
+      "discount_pct": 87.5,
+      "rating": 4.2,
+      "condition": null,
+      "code": null,
+      "category": "Tecnología y Gadgets",
+      "image": "https://m.media-amazon.com/images/I/51NBurcRq2L._AC_SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0HGGHNG94/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20615586",
+      "published_at": "2027-01-01T15:30:33+00:00",
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
+    },
     {
       "asin": "B071CWXLY5",
       "title": "6.5\" ULG Professional Hair Cutting Scissors (Blue)",
@@ -288,28 +310,6 @@
       "deal_key": "sd:20615388",
       "published_at": "2027-01-01T13:46:37+00:00",
       "revalidated_at": "2027-01-01T13:46:37+00:00"
-    },
-    {
-      "asin": "B09WC3DX9Q",
-      "title": "Grand Theft Auto V (PlayStation 5)",
-      "title_es": null,
-      "headline": null,
-      "post": null,
-      "post_en": null,
-      "price_new": 14.97,
-      "price_old": 39.99,
-      "currency": "USD",
-      "discount_pct": 62.6,
-      "rating": 4.6,
-      "condition": "prime",
-      "code": null,
-      "category": "Tecnología y Gadgets",
-      "image": "https://m.media-amazon.com/images/I/71rmY66nqoL._SL1361_.jpg",
-      "url": "https://amazon.com/dp/B09WC3DX9Q/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20615073",
-      "published_at": "2027-01-01T13:30:31+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
     },
     {
       "asin": "B0G8L2WVQJ",
@@ -683,7 +683,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614419",
       "published_at": "2027-01-01T05:45:34+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0H3P825VM",
@@ -705,7 +705,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20604840",
       "published_at": "2027-01-01T05:45:34+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0HCV6WMPB",
@@ -727,7 +727,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20600991",
       "published_at": "2027-01-01T05:45:34+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0GX19663R",
@@ -1057,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20606025",
       "published_at": "2027-01-01T03:45:33+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0HBBWPP47",
@@ -1079,29 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20599974",
       "published_at": "2027-01-01T03:45:33+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
-    },
-    {
-      "asin": "B0F9WXKZ88",
-      "title": "Highmall 2-Player Rechargeable Remote Control Bumper Cars with Light & Sound Racing Set",
-      "title_es": "Set de coches de choque por control remoto recargables para 2 jugadores con luces y sonidos Highmall",
-      "headline": null,
-      "post": "Este juego de coches de choque por control remoto incluye luces, sonidos y dos mandos para competir en casa. Es un entretenimiento muy divertido para jugar en pareja o con amigos 🏎️.",
-      "post_en": "This 2-player remote control bumper car set features lights, sounds, and two controllers for racing at home. It is a very entertaining option to play with friends or family 🏎️.",
-      "price_new": 14.99,
-      "price_old": 29.99,
-      "currency": "USD",
-      "discount_pct": 50.0,
-      "rating": 4.3,
-      "condition": "coupon",
-      "code": null,
-      "category": "Entretenimiento y Oficina",
-      "image": "https://m.media-amazon.com/images/I/71KnQlc0-YL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0F9WXKZ88/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20614242",
-      "published_at": "2027-01-01T03:45:33+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0DP2FYQG3",
@@ -1123,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614044",
       "published_at": "2027-01-01T03:30:34+00:00",
-      "revalidated_at": "2027-01-01T13:16:06+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0BHKQ5QJR",
@@ -1585,7 +1563,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20596647",
       "published_at": "2026-12-31T21:45:46+00:00",
-      "revalidated_at": "2027-01-01T13:30:31+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0HBWK62KN",
@@ -1761,7 +1739,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607228",
       "published_at": "2026-12-31T19:30:29+00:00",
-      "revalidated_at": "2027-01-01T13:16:06+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0753RTVXM",
@@ -1937,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20607573",
       "published_at": "2026-12-31T17:30:40+00:00",
-      "revalidated_at": "2027-01-01T13:16:06+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0GKL1RJXX",
@@ -2069,7 +2047,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20594232",
       "published_at": "2026-12-31T15:45:38+00:00",
-      "revalidated_at": "2027-01-01T13:16:06+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B01N4GAUMR",
@@ -2091,7 +2069,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20606265",
       "published_at": "2026-12-31T15:45:38+00:00",
-      "revalidated_at": "2027-01-01T13:16:06+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0CH4Q2V3G",
@@ -2113,7 +2091,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20601504",
       "published_at": "2026-12-31T15:45:38+00:00",
-      "revalidated_at": "2027-01-01T13:16:06+00:00"
+      "revalidated_at": "2027-01-01T15:30:33+00:00"
     },
     {
       "asin": "B0G6BJ1SJY",
@@ -2620,28 +2598,6 @@
       "deal_key": "sd:20610672",
       "published_at": "2026-12-31T08:15:31+00:00",
       "revalidated_at": "2027-01-01T15:00:32+00:00"
-    },
-    {
-      "asin": "B0GR1K5HK1",
-      "title": "DEWALT 20V MAX 3-Tool Brushless Combo Kit w/ Drill, Impact Driver & Oscillating Tool",
-      "title_es": "Kit combinado DEWALT 20V MAX de 3 herramientas",
-      "headline": null,
-      "post": "Este completo set sin escobillas incluye taladro, atornillador de impacto y herramienta oscilante con baterías compatibles. Es una opción excelente para profesionales y aficionados al bricolaje que buscan potencia y versatilidad. 🛠️",
-      "post_en": "This complete brushless set includes a drill, impact driver, and oscillating tool with compatible batteries. It is an excellent choice for professionals and DIY enthusiasts looking for power and versatility. 🛠️",
-      "price_new": 269.0,
-      "price_old": 399.0,
-      "currency": "USD",
-      "discount_pct": 32.6,
-      "rating": 4.3,
-      "condition": null,
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61E9t2zAfYL._AC_SL1080_.jpg",
-      "url": "https://amazon.com/dp/B0GR1K5HK1/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20586000",
-      "published_at": "2026-12-31T08:15:31+00:00",
-      "revalidated_at": "2027-01-01T15:15:30+00:00"
     }
   ]
 }
