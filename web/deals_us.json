@@ -1,8 +1,30 @@
 {
-  "generated_at": "2027-01-02T03:01:16+00:00",
+  "generated_at": "2027-01-02T03:15:25+00:00",
   "market": "us",
   "count": 119,
   "deals": [
+    {
+      "asin": "B0DW1T1HV7",
+      "title": "Digimon Story: Time Stranger (PlayStation 5)",
+      "title_es": "Digimon Story: Time Stranger (PlayStation 5)",
+      "headline": null,
+      "post": "Sumérgete en una nueva aventura de rol con Digimon Story: Time Stranger para PlayStation 5. Explora mundos digitales y entrena a tus criaturas favoritas en este título ideal para seguidores de la saga. 🎮",
+      "post_en": "Dive into a new role-playing adventure with Digimon Story: Time Stranger for PlayStation 5. Explore digital worlds and train your favorite creatures in this title ideal for fans of the franchise. 🎮",
+      "price_new": 29.93,
+      "price_old": 48.84,
+      "currency": "USD",
+      "discount_pct": 38.7,
+      "rating": 4.8,
+      "condition": "coupon",
+      "code": null,
+      "category": "Entretenimiento",
+      "image": "https://m.media-amazon.com/images/I/81ibT4RqMwL._SL1500_.jpg",
+      "url": "https://amazon.com/dp/B0DW1T1HV7/?tag=amazon0b5e30-20",
+      "source": "slickdeals",
+      "deal_key": "sd:20618001",
+      "published_at": "2027-01-02T03:15:25+00:00",
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
+    },
     {
       "asin": "B0GWHZ15T1",
       "title": "Behome 1000W Portable Handheld Clothes Steamer w/ Ceramic Panel & 6 Modes (Grey)",
@@ -200,28 +222,6 @@
       "deal_key": "sd:20617590",
       "published_at": "2027-01-02T01:45:29+00:00",
       "revalidated_at": "2027-01-02T01:45:29+00:00"
-    },
-    {
-      "asin": "B0GQ6QKPWF",
-      "title": "DEWALT 20V MAX 5-Tool Combo Kit w/ Drill, Impact Driver, Recip Saw, Circ Saw & Multi-Tool (DCK540D1)",
-      "title_es": "Kit combinado de 5 herramientas DEWALT 20V MAX con taladro, atornillador de impacto, sierra recíproca, sierra circular y multiherramienta",
-      "headline": null,
-      "post": "Este completo set inalámbrico de cinco herramientas esenciales es ideal para proyectos de bricolaje y trabajos profesionales en casa. Ofrece la potencia y versatilidad necesarias para perforar, cortar y ensamblar con total comodidad.",
-      "post_en": "This complete cordless set of five essential tools is ideal for DIY projects and professional work around the house. It offers the power and versatility needed to drill, cut, and assemble with total comfort.",
-      "price_new": 349.0,
-      "price_old": 549.0,
-      "currency": "USD",
-      "discount_pct": 36.4,
-      "rating": 4.5,
-      "condition": "prime",
-      "code": null,
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/71GkL2f0zYL._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0GQ6QKPWF/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20608905",
-      "published_at": "2027-01-02T01:30:30+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
     },
     {
       "asin": "B0FR9LK4MT",
@@ -837,7 +837,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20616816",
       "published_at": "2027-01-01T19:46:18+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0H9S2YJXC",
@@ -1255,7 +1255,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615571",
       "published_at": "2027-01-01T15:45:38+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0H44WGX1P",
@@ -1277,7 +1277,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612628",
       "published_at": "2027-01-01T15:45:38+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B071CWXLY5",
@@ -1475,7 +1475,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20612829",
       "published_at": "2027-01-01T14:00:34+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0D78D8415",
@@ -1497,7 +1497,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614833",
       "published_at": "2027-01-01T13:46:37+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0DTKN3H5H",
@@ -1519,7 +1519,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615388",
       "published_at": "2027-01-01T13:46:37+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0G8L2WVQJ",
@@ -1783,7 +1783,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613903",
       "published_at": "2027-01-01T06:15:49+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0GT99W1QT",
@@ -1805,7 +1805,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20603343",
       "published_at": "2027-01-01T06:00:30+00:00",
-      "revalidated_at": "2027-01-02T01:30:30+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B00JUM47WG",
@@ -1871,7 +1871,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20600991",
       "published_at": "2027-01-01T05:45:34+00:00",
-      "revalidated_at": "2027-01-02T01:16:06+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0GX19663R",
@@ -1893,7 +1893,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613774",
       "published_at": "2027-01-01T05:30:40+00:00",
-      "revalidated_at": "2027-01-02T01:16:06+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0D7GV2MQ8",
@@ -1915,7 +1915,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614281",
       "published_at": "2027-01-01T05:30:40+00:00",
-      "revalidated_at": "2027-01-02T01:16:06+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B09HTF54CM",
@@ -1937,7 +1937,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609880",
       "published_at": "2027-01-01T05:30:40+00:00",
-      "revalidated_at": "2027-01-02T01:16:06+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0DT7CW7VR",
@@ -2421,7 +2421,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20604354",
       "published_at": "2027-01-01T01:00:33+00:00",
-      "revalidated_at": "2027-01-02T01:16:06+00:00"
+      "revalidated_at": "2027-01-02T03:15:25+00:00"
     },
     {
       "asin": "B0G4Q8X2D6",
