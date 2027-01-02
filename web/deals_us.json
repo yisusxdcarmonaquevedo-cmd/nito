@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T10:15:41+00:00",
+  "generated_at": "2027-01-02T10:30:48+00:00",
   "market": "us",
-  "count": 119,
+  "count": 118,
   "deals": [
     {
       "asin": "B0DZ254SSR",
@@ -67,7 +67,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20600775",
       "published_at": "2027-01-02T08:45:36+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0HJWVMYC7",
@@ -278,11 +278,11 @@
       "price_old": 119.99,
       "currency": "USD",
       "discount_pct": 66.7,
-      "rating": null,
+      "rating": 4.0,
       "condition": "prime",
       "code": null,
       "category": "Hogar y Cocina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23150505.thumb",
+      "image": "https://m.media-amazon.com/images/I/81+B5gFeVOL._AC_SL1500_.jpg",
       "url": "https://amazon.com/dp/B0FLDNXJ9S/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20617287",
@@ -300,16 +300,16 @@
       "price_old": 15.94,
       "currency": "USD",
       "discount_pct": 74.9,
-      "rating": null,
+      "rating": 4.8,
       "condition": null,
       "code": null,
       "category": "Entretenimiento",
-      "image": "https://slickdeals.net/attachment/1/4/8/5/3/3/0/450x450/23114169.thumb",
+      "image": "https://m.media-amazon.com/images/I/71YPW03XW9L._SL1500_.jpg",
       "url": "https://amazon.com/dp/B0D9MD99GL/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20604144",
       "published_at": "2027-01-02T04:45:50+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B005DYJZFO",
@@ -620,28 +620,6 @@
       "revalidated_at": "2027-01-02T09:30:38+00:00"
     },
     {
-      "asin": "B0FR9LK4MT",
-      "title": "Rechargeable Cordless Desk Lamp w/ Promo Code",
-      "title_es": "Lámpara de escritorio inalámbrica recargable con código promocional",
-      "headline": null,
-      "post": "Esta práctica lámpara portátil sin cables ofrece iluminación ajustable para cualquier espacio de trabajo o mesita de noche. Es ideal para quienes buscan flexibilidad y un diseño moderno en su iluminación diaria 💡.",
-      "post_en": "This convenient wireless portable lamp offers adjustable lighting for any workspace or bedside table. It is ideal for those looking for flexibility and a modern design in their daily lighting 💡.",
-      "price_new": 13.19,
-      "price_old": 21.99,
-      "currency": "USD",
-      "discount_pct": 40.0,
-      "rating": 4.3,
-      "condition": "code",
-      "code": "PROMO",
-      "category": "Hogar y Cocina",
-      "image": "https://m.media-amazon.com/images/I/61lwRQrAR2L._AC_SL1500_.jpg",
-      "url": "https://amazon.com/dp/B0FR9LK4MT/?tag=amazon0b5e30-20",
-      "source": "slickdeals",
-      "deal_key": "sd:20591661",
-      "published_at": "2027-01-02T01:00:35+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
-    },
-    {
       "asin": "B0FPXDW4S1",
       "title": "dowerme Women's Puff Sleeve V-Neck Floral Mini Babydoll Dress (Various)",
       "title_es": "Vestido corto babydoll floral con cuello en V y manga abullonada para mujer de dowerme",
@@ -661,7 +639,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609595",
       "published_at": "2027-01-02T01:00:35+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B09LZ2J6C9",
@@ -683,7 +661,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20609529",
       "published_at": "2027-01-02T01:00:35+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B072QYD2P4",
@@ -762,11 +740,11 @@
       "price_old": 27.99,
       "currency": "USD",
       "discount_pct": 30.0,
-      "rating": null,
+      "rating": 4.4,
       "condition": "code",
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/2/3/4/4/9/450x450/23117820.thumb",
+      "image": "https://m.media-amazon.com/images/I/61vrIlPFG1L._AC_SL1100_.jpg",
       "url": "https://amazon.com/dp/B09MFGZDMS/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20605296",
@@ -784,11 +762,11 @@
       "price_old": 60.0,
       "currency": "USD",
       "discount_pct": 62.7,
-      "rating": null,
+      "rating": 4.6,
       "condition": "prime",
       "code": null,
       "category": "Entretenimiento y Oficina",
-      "image": "https://slickdeals.net/attachment/3/2/8/3/7/2/3/1/450x450/23151174.thumb",
+      "image": "https://m.media-amazon.com/images/I/71lq+f7LxYL._SL1380_.jpg",
       "url": "https://amazon.com/dp/B0C5XWQ7M1/?tag=amazon0b5e30-20",
       "source": "slickdeals",
       "deal_key": "sd:20617707",
@@ -925,7 +903,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20608884",
       "published_at": "2027-01-01T22:45:36+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0D14FH4CY",
@@ -1035,7 +1013,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615721",
       "published_at": "2027-01-01T21:16:43+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0D59X269L",
@@ -1057,7 +1035,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615358",
       "published_at": "2027-01-01T21:16:43+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0GQYZ2T15",
@@ -1079,7 +1057,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20616813",
       "published_at": "2027-01-01T21:01:19+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B094XGVYWZ",
@@ -1101,7 +1079,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615697",
       "published_at": "2027-01-01T21:01:19+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0B56CHMSC",
@@ -1123,7 +1101,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20616900",
       "published_at": "2027-01-01T21:01:19+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0BMKZP8LN",
@@ -1145,7 +1123,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20616795",
       "published_at": "2027-01-01T21:01:19+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0CXXN14R9",
@@ -1321,7 +1299,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20615121",
       "published_at": "2027-01-01T19:15:42+00:00",
-      "revalidated_at": "2027-01-02T08:45:36+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0CBMKRXDX",
@@ -2399,7 +2377,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20613780",
       "published_at": "2027-01-01T05:00:31+00:00",
-      "revalidated_at": "2027-01-02T08:30:35+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0FW4RXGY9",
@@ -2465,7 +2443,7 @@
       "source": "slickdeals",
       "deal_key": "sd:20614236",
       "published_at": "2027-01-01T04:30:30+00:00",
-      "revalidated_at": "2027-01-02T08:30:35+00:00"
+      "revalidated_at": "2027-01-02T10:30:48+00:00"
     },
     {
       "asin": "B0FVD61KK1",
